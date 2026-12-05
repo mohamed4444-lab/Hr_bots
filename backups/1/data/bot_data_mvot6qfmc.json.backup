@@ -1,0 +1,311 @@
+{
+  "welcomes": [
+    "اهليـــن بمزاد غـــزاوي يـــــرحب ب حلوات ✨"
+  ],
+  "welcome_enabled": true,
+  "welcome_color": "#f59e0b",
+  "goodbyes": [
+    "كـــنت منور روم غزاوي 🤍"
+  ],
+  "goodbyes_enabled": true,
+  "goodbye_color": "#ec4899",
+  "periodic_messages": [
+    "أهلاً بكم جميعاً في غرفتنا! استمتعوا بوقتكم 🌟",
+    "هل تبحث عن متعة؟ اكتب 'لو خيروك' أو 'ابدا' لبدء المسابقة التفاعلية! 🎮"
+  ],
+  "periodic_messages_enabled": false,
+  "periodic_interval_minutes": 4,
+  "periodic_interval": 240000,
+  "periodic_color": "#06b6d4",
+  "warp_points": {
+    "vip": {
+      "x": 15.100635528564,
+      "y": 7.5,
+      "z": 11.590549468994
+    },
+    "VIP": {
+      "x": 15.100635528564,
+      "y": 7.5,
+      "z": 11.590549468994
+    },
+    "تحت": {
+      "x": 10.372512817382812,
+      "y": 0.5,
+      "z": 22.15740966796875,
+      "facing": "BackRight",
+      "perm": "a"
+    },
+    "خروج": {
+      "x": 10,
+      "y": 0.60000002384186,
+      "z": 23.989999771118
+    },
+    "الخروج": {
+      "x": 10,
+      "y": 0.60000002384186,
+      "z": 23.989999771118
+    },
+    "hamod4": {
+      "x": 3.3633575439453125,
+      "y": 1.1920928955078125e-7,
+      "z": 9.186325073242188,
+      "facing": "FrontLeft",
+      "perm": "a"
+    }
+  },
+  "fetch_shortcuts": {},
+  "roles": {
+    "h_m_o_": "secondary_admin",
+    "jerusalem_s_m_b": "vip",
+    "6a62cf96e98e9bcad4e1d076": "vip"
+  },
+  "vips": {
+    "jerusalem_s_m_b": true,
+    "6a62cf96e98e9bcad4e1d076": true
+  },
+  "custom_emotes": {
+    "1": "https://high.rs/item?id=idle_layingdown2&type=emote",
+    "2": "https://high.rs/item?id=dance-smoothwalk&type=emote",
+    "3": "https://high.rs/item?id=dance-tiktok8&type=emote",
+    "4": "https://high.rs/item?id=dance-orangejustice&type=emote",
+    "5": "https://high.rs/item?id=emote-flexing&type=emote",
+    "6": "https://high.rs/item?id=emote-collab-tea-left&type=emote",
+    "7": "idle-floorsleeping",
+    "8": "https://high.rs/item?id=idle-toilet&type=emote",
+    "9": "https://high.rs/item?id=sit-open&type=emote",
+    "10": "https://high.rs/item?id=idle-loop-sad&type=emote",
+    "11": "https://high.rs/item?id=dance-touch&type=emote",
+    "12": "https://high.rs/item?id=idle-loop-happy&type=emote",
+    "13": "https://high.rs/item?id=dance-tiktok11&type=emote",
+    "14": "idle-uwu",
+    "15": "emote-teleporting",
+    "16": "dance-breakdance",
+    "17": "idle-loop-annoyed",
+    "18": "dance-tiktok9",
+    "19": "dance-duckwalk",
+    "20": "dance-pinguin",
+    "21": "emote-model",
+    "22": "dance-employee",
+    "23": "idle_singing",
+    "24": "idle-dance-swinging",
+    "27": "emote-threadexchange-star",
+    "30": "emote-adoringfans",
+    "34": "dance-fruity",
+    "40": "idle-hero",
+    "41": "emote-slap",
+    "43": "emote-gravity",
+    "44": "dance-metal",
+    "45": "idle-howl",
+    "46": "emote-snake",
+    "55": "emoji-punch",
+    "58": "emote-gangnam",
+    "59": "emoji-halo",
+    "61": "idle-posh",
+    "63": "emote-stargazer",
+    "68": "emote-gordonshuffle",
+    "78": "https://high.rs/item?id=idle-floorsleeping2&type=emote",
+    "90": "idle-lookup",
+    "91": "dance-shuffle",
+    "92": "emote-float",
+    "93": "emote-cute",
+    "96": "emote-pose10",
+    "97": "emote-frustrated",
+    "98": "emote-bunnyhop",
+    "99": "emote-greedy",
+    "100": "https://high.rs/item?id=emote-solo-tea-left&type=emote",
+    "101": "https://high.rs/item?id=emote-solo-tea-right&type=emote",
+    "103": "emote-zombierun",
+    "104": "dance-russian",
+    "105": "emote-snowball",
+    "106": "emote-spiderman",
+    "107": "emote-sheephop",
+    "108": "emoji-gagging",
+    "109": "emote-hot",
+    "111": "emote-confused",
+    "112": "emoji-naughty",
+    "113": "emote-shrink",
+    "114": "https://high.rs/item?id=idle-enthusiastic&type=emote",
+    "115": "https://high.rs/item?id=emote-modelwalk&type=emote",
+    "116": "https://high.rs/item?id=emote-scuba-dance&type=emote",
+    "117": "https://high.rs/item?id=emote-hairsweep&type=emote",
+    "200": "https://high.rs/item?id=dance-true-heart&type=emote",
+    "جلسة شاي": "https://high.rs/item?id=sit-idle-laidBack&type=emote",
+    "عنكبوت": "https://high.rs/item?id=emote-spiderman&type=emote",
+    "نجم": "https://high.rs/item?id=emote-threadexchange-star&type=emote",
+    "رقم 1": "emote-ghost-idle",
+    "رقم 2": "sit-idle-laidBack",
+    "رقم 3": "emote-sixseven",
+    "كيتار": "https://high.rs/item?id=emote-punkguitar&type=emote",
+    "ارنب": "https://high.rs/item?id=emote-bunnyhop&type=emote",
+    "موديل": "https://high.rs/item?id=emote-modelwalk&type=emote",
+    "سكوبا": "https://high.rs/item?id=emote-scuba-dance&type=emote",
+    ": 20": "https://high.rs/item?id=sit-idle-laidBack&type=emote",
+    ": Scuba dance": "https://high.rs/item?id=emote-scuba-dance&type=emote",
+    "جلسة": "https://high.rs/item?id=emote-collab-tea-left&type=emote",
+    "ريست": "https://high.rs/item?id=sit-open&type=emote",
+    "ريلاكس": "https://high.rs/item?id=idle-floorsleeping2&type=emote",
+    ": 5": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    ": 2": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    ": : 2": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    ": rest": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    "rest": "https://high.rs/item?id=sit-idle-laidBack&type=emote"
+  },
+  "custom_emotes_count": 209,
+  "dance_limit": 199,
+  "math_enabled": true,
+  "suspended": false,
+  "notes": {},
+  "targetRoom67": null,
+  "exit_point": {
+    "x": 10,
+    "y": 0.60000002384186,
+    "z": 23.989999771118
+  },
+  "botHome": null,
+  "last_position": null,
+  "saved_position": null,
+  "fixed_position": null,
+  "zero_gravity_enabled": true,
+  "jails": {
+    "x": 9.5,
+    "y": 0,
+    "z": 2.5,
+    "facing": "FrontLeft"
+  },
+  "jail3_users": {},
+  "commands": {
+    "kick": "طرد",
+    "ban": "حظر",
+    "mute": "كتم",
+    "jail": "سجن",
+    "warp": "انتقل",
+    "get": "اجلب",
+    "swap": "تبديل",
+    "allHere": "الجميع_هنا",
+    "room67": "67",
+    "danceGroup": "رقصوا",
+    "stop": "كفوا",
+    "silent": "تسسوا",
+    "saveHome": "احفظ",
+    "myPosition": "!موقع",
+    "test": "!اختبار",
+    "startTrivia": "ابدا",
+    "heartAll": "قلب",
+    "joke": "نكتة",
+    "wyr": "لو خيروك",
+    "fortune": "حظي",
+    "help": "!help",
+    "followMe": "اتبعني",
+    "stopFollow": "لا تتبعني"
+  },
+  "silent_mode": false,
+  "language": "ar",
+  "visual_effects_enabled": true,
+  "jokes": [],
+  "wyr": [],
+  "triviaQuestions": {},
+  "disabled_features": {},
+  "secondary_admins": {
+    "h_m_o_": {
+      "idOrName": "H_M_O_",
+      "note": "نائب أدمن",
+      "addedAt": "2026-09-15T11:06:16.177Z"
+    }
+  },
+  "max_protection": {
+    "h_m_o_": {
+      "grantedBy": "مالك البوت (من اللوحة)",
+      "time": 1789470376195
+    }
+  },
+  "userXP": {},
+  "custom_user_welcomes": {},
+  "dance_furniture": [],
+  "custom_dance_zones": [],
+  "stop_dance_spots": [],
+  "elevators": [],
+  "bot_name": "bot_rom_mazad",
+  "targeted_welcomes": [],
+  "exclusive_admin_listen": {
+    "userId": "686d5b03b44c34b431b622e9",
+    "username": "H_M_O_",
+    "time": 1789470383332
+  },
+  "zero_gravity": true,
+  "vip_zone": {
+    "x": 15.100635528564,
+    "y": 7.5,
+    "z": 11.590549468994
+  },
+  "vip_zone_guests": {},
+  "vips_details": {
+    "jerusalem_s_m_b": {
+      "username": "jerusalem_s_m_b",
+      "userId": "6a62cf96e98e9bcad4e1d076",
+      "grantedAt": 1789470529818
+    }
+  },
+  "visitors_log": [
+    {
+      "username": "l_jj_10",
+      "userId": "65551753b0cb73d09cf8f996",
+      "time": "١٥‏/٩‏/٢٠٢٦ - ١١:١٠ ص",
+      "ts": 1789470635319
+    },
+    {
+      "username": "MAJD_OMARI",
+      "userId": "6a42faaa3ef54696016a3317",
+      "time": "١٥‏/٩‏/٢٠٢٦ - ١١:٢٠ ص",
+      "ts": 1789471225321
+    },
+    {
+      "username": "moruj0",
+      "userId": "6a44e339726ad11d6f429652",
+      "time": "١٥‏/٩‏/٢٠٢٦ - ١١:٢٣ ص",
+      "ts": 1789471430819
+    },
+    {
+      "username": "XZRZo_oBANX",
+      "userId": "63b7d984f9a6a9504638b59a",
+      "time": "١٥‏/٩‏/٢٠٢٦ - ١١:٢٧ ص",
+      "ts": 1789471665829
+    },
+    {
+      "username": "A7MED06",
+      "userId": "6a8503d774326d9810279ba2",
+      "time": "١٩‏/٩‏/٢٠٢٦ - ٠١:٠١ ص",
+      "ts": 1789779699980
+    },
+    {
+      "username": "A7MED06",
+      "userId": "6a8503d774326d9810279ba2",
+      "time": "١٩‏/٩‏/٢٠٢٦ - ٠١:٠١ ص",
+      "ts": 1789779703484
+    },
+    {
+      "username": "s7v_",
+      "userId": "65949474ae65672ae825312f",
+      "time": "١٩‏/٩‏/٢٠٢٦ - ٠٤:٠١ م",
+      "ts": 1789833674575
+    },
+    {
+      "username": "H_M_O_",
+      "userId": "686d5b03b44c34b431b622e9",
+      "time": "٢٣‏/٩‏/٢٠٢٦ - ٠١:٠٧ م",
+      "ts": 1790168843529
+    },
+    {
+      "username": "ali__1231",
+      "userId": "6a977d5874a9a70c6f8d4577",
+      "time": "٢٣‏/٩‏/٢٠٢٦ - ٠١:٠٧ م",
+      "ts": 1790168875535
+    },
+    {
+      "username": "9HA_",
+      "userId": "618fbda2d982dac8fce457cd",
+      "time": "٢٣‏/٩‏/٢٠٢٦ - ٠١:١٣ م",
+      "ts": 1790169190014
+    }
+  ],
+  "super_admin_commands_allowed": false
+}

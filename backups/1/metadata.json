@@ -1,0 +1,6 @@
+{
+  "name": "Highrise Bot Manager",
+  "description": "Create, customize, and manage real Highrise chat bots with a dark interactive console and dynamic JavaScript runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

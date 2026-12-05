@@ -1,0 +1,71 @@
+{
+  "updatedAt": "2026-12-03T14:26:47.663Z",
+  "employees": {
+    "59f4f2aac4269df496f521e2": {
+      "key": "59f4f2aac4269df496f521e2",
+      "userId": "59f4f2aac4269df496f521e2",
+      "username": "_SMK",
+      "conversationId": "1_on_1:59f4f2aac4269df496f521e2:6a3f5ab5d97beb9ac3facdf5",
+      "grantedAt": "2026-11-28T08:48:26.263Z",
+      "dmNotified": true,
+      "lastNotifiedAt": "2026-11-28T08:48:26.659Z"
+    },
+    "65da72d471e62ce255c8a3a2": {
+      "key": "65da72d471e62ce255c8a3a2",
+      "userId": "65da72d471e62ce255c8a3a2",
+      "username": "janajojo6",
+      "conversationId": "1_on_1:65da72d471e62ce255c8a3a2:6a3f5ab5d97beb9ac3facdf5",
+      "grantedAt": "2026-11-27T17:49:14.487Z",
+      "dmNotified": true,
+      "lastNotifiedAt": "2026-11-27T17:49:14.695Z"
+    },
+    "66253cb45c82a902711aa1c1": {
+      "key": "66253cb45c82a902711aa1c1",
+      "userId": "66253cb45c82a902711aa1c1",
+      "username": "x__il71",
+      "conversationId": "1_on_1:66253cb45c82a902711aa1c1:6a3f5ab5d97beb9ac3facdf5",
+      "grantedAt": "2026-11-27T17:48:42.626Z",
+      "dmNotified": true,
+      "lastNotifiedAt": "2026-11-27T17:48:42.755Z"
+    },
+    "69b0844b8c161c70382dda33": {
+      "key": "69b0844b8c161c70382dda33",
+      "userId": "69b0844b8c161c70382dda33",
+      "username": "najm8918",
+      "conversationId": "1_on_1:69b0844b8c161c70382dda33:6a3f5ab5d97beb9ac3facdf5",
+      "grantedAt": "2026-11-27T17:47:52.256Z",
+      "dmNotified": true,
+      "lastNotifiedAt": "2026-11-27T17:47:52.401Z"
+    },
+    "69cdca3a191158392d744d9a": {
+      "key": "69cdca3a191158392d744d9a",
+      "userId": "69cdca3a191158392d744d9a",
+      "username": "XXB_",
+      "conversationId": "1_on_1:69cdca3a191158392d744d9a:6a3f5ab5d97beb9ac3facdf5",
+      "grantedAt": "2026-11-27T17:47:33.024Z",
+      "dmNotified": true,
+      "lastNotifiedAt": "2026-11-27T17:47:33.157Z"
+    },
+    "6ace47837526f6c67aaefdd1": {
+      "key": "6ace47837526f6c67aaefdd1",
+      "userId": "6ace47837526f6c67aaefdd1",
+      "username": "3.CD",
+      "conversationId": "1_on_1:6a3f5ab5d97beb9ac3facdf5:6ace47837526f6c67aaefdd1",
+      "grantedAt": "2026-11-27T17:48:04.283Z",
+      "dmNotified": true,
+      "lastNotifiedAt": "2026-11-27T17:48:04.882Z"
+    }
+  },
+  "blocked": {
+    "u:foma": {
+      "key": "u:foma",
+      "username": "foma",
+      "blockedAt": "2026-11-26T23:24:49.922Z"
+    }
+  },
+  "revokedEmployees": {},
+  "unblockedUsers": {
+    "mm_130": "2026-12-03T14:26:47.662Z",
+    "u:mm_130": "2026-12-03T14:26:47.662Z"
+  }
+}

@@ -1,0 +1,5506 @@
+[
+  {
+    "id": 1,
+    "name": "أمير السهرة الكلاسيكي",
+    "style": "فخم ورسمي",
+    "gender": "رجالي",
+    "hex": "#1E293B",
+    "summary": "بدلة سهرة سوداء + شعر كحلي مصفف + ساعة ذهبية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-m_33",
+        "active_palette": 21
+      },
+      {
+        "id": "hair_back-m_33",
+        "active_palette": 21
+      },
+      {
+        "id": "eye-m_26b",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-f_06",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 21
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022blackblazershirtopen",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_weddingbubblegrab2022whiteslimpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_westerncountrymusic2021darkleathershoes",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room22019aviators",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room12019chain",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_room12019watch",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "عروس اللؤلؤ الملكية",
+    "style": "فخم ورسمي",
+    "gender": "نسائي",
+    "hex": "#F5D0FE",
+    "summary": "فستان شمبانيا فاخر + تاج لامع + أقراط لؤلؤ",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-n_catcollection2018malecathair",
+        "active_palette": 6
+      },
+      {
+        "id": "hair_back-n_catcollection2018malecathair",
+        "active_palette": 6
+      },
+      {
+        "id": "eye-n_octhrsupport2024almond",
+        "active_palette": 0
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 6
+      },
+      {
+        "id": "dress-n_weddingbubblegrab2022champagnedressslim",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_scanengerhunt2020shinyheels",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_scanengerhunt2020shinytiara_1",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-f_16",
+        "active_palette": 0
+      },
+      {
+        "id": "blush-n_salonshop2018highlight",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "رجل الأعمال التنفيذي",
+    "style": "فخم ورسمي",
+    "gender": "رجالي",
+    "hex": "#475569",
+    "summary": "سترة رسمية بيضاء + نظارة نصف إطار + حقيبة كلاسيك",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-vip_n_03",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-vip_n_03",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 43
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022whiteblazershirtopen",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_skinnyjeans_gray",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_schoolreporterleathershoes",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room12019halfrimblack",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_06",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_room12019messengerbag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "سيدة القصر المخملية",
+    "style": "فخم ورسمي",
+    "gender": "نسائي",
+    "hex": "#DB2777",
+    "summary": "كورسيه سهرة وردي + كعب عالي + حقيبة وردية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-n_basic2018mediumstraightsidebangs",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_basic2018mediumstraightsidebangs",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-f_bronzeshadoweyes",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-f_16",
+        "active_palette": 11
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022shortpinkdressslim",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_dailyjan2017skirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019heelsnude",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_pastelmallcollection2022pinkchoker",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-f_19",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_room12019iphonepink",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "الملك الذهبي المتوج",
+    "style": "فخم ورسمي",
+    "gender": "رجالي",
+    "hex": "#EAB308",
+    "summary": "عباءة ملكية + تاج ذهبي + عصا الملوك",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-n_periodromancegrab2021romanceshorthair",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_back-n_periodromancegrab2021romanceshorthair",
+        "active_palette": 4
+      },
+      {
+        "id": "eye-n_basic2018goldshadow",
+        "active_palette": 4
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 5
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 4
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022blackblazercorsetslim",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_skypassnov2021royalshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_skypassnov2021royalplatforms",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_scanengerhunt2020shinycrown_1",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_skypassnov2021royalcape",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_scanengerhunt2020regalstaff",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "ملكة المساء السوداء",
+    "style": "فخم ورسمي",
+    "gender": "نسائي",
+    "hex": "#0F172A",
+    "summary": "فستان أسود بدون أكتاف + كعب أسود + نظارة لؤلؤ",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-vip_f_02",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-vip_f_02",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-f_brightblueaccenteyes",
+        "active_palette": 10
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 43
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 1
+      },
+      {
+        "id": "dress-f_strapless",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019heelsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_junepearldailies2020glasses",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room12019necklace",
+        "active_palette": 0
+      },
+      {
+        "id": "gloves-n_salonshop2018blacknails",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "الدوق الإنجليزي الفيكتوري",
+    "style": "فخم ورسمي",
+    "gender": "رجالي",
+    "hex": "#7C2D12",
+    "summary": "سترة بنية فاخرة + حذاء ريجينسي + شمعدان",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-m_30",
+        "active_palette": 11
+      },
+      {
+        "id": "hair_back-m_30",
+        "active_palette": 11
+      },
+      {
+        "id": "eye-m_21b",
+        "active_palette": 5
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 11
+      },
+      {
+        "id": "shirt-n_vdaychocolatedarkchocolatejacket",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_vdaychocolatevelvetpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_periodromancegrab2021boots",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_skypassnov2021eyepatch",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_periodromancegrab2021choker",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_periodromancegrab2021candel",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "أميرة الفانكوفر البيضاء",
+    "style": "فخم ورسمي",
+    "gender": "نسائي",
+    "hex": "#E2E8F0",
+    "summary": "فستان أبيض كلاسيك + كعب شمبانيا + تاج اللافندر",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_front-n_juneteenth2022blu3rav3nminitwists",
+        "active_palette": 6
+      },
+      {
+        "id": "hair_back-n_juneteenth2022blu3rav3nminitwists",
+        "active_palette": 6
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 8
+      },
+      {
+        "id": "mouth-f_01",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_octhrsupport2024brashedbrows",
+        "active_palette": 6
+      },
+      {
+        "id": "dress-f_teadress",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_periodromancegrab2021bowshoes",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_virgo2019virgolavandercrown_1",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-f_16",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_diamonddailies2020diamondaura",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "الوزيرة الأنيقة",
+    "style": "فخم ورسمي",
+    "gender": "نسائي",
+    "hex": "#312E81",
+    "summary": "بدلة رسمية متكاملة + ياقة بيضاء + حذاء جلد",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 12
+      },
+      {
+        "id": "hair_front-n_schoolreporterponytailhair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_schoolreporterponytailhair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-f_15b",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_womansday2021Harrisstop",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_weddingbubblegrab2022whiteslimpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_womansday2021Harrisschucks",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room12019halfrimwhite",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_womansday2021GinsburgCollar",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "فارس البلاط الملكي",
+    "style": "فخم ورسمي",
+    "gender": "رجالي",
+    "hex": "#B91C1C",
+    "summary": "عباءة نبلاء + سيف كاتانا ذهبي + شعر كستنائي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-n_periodromancegrab2021romanceshorthair",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_back-n_periodromancegrab2021romanceshorthair",
+        "active_palette": 3
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_dailyquest2024cutbrows",
+        "active_palette": 3
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022pinkblazershirtopen",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tightsweatpantsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_skypassnov2021royalplatforms",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_skypassnov2021royalcape",
+        "active_palette": 0
+      },
+      {
+        "id": "gloves-n_diamonddailies2020ring",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_skypassnov2021katana",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "ديفا السجادة الحمراء",
+    "style": "فخم ورسمي",
+    "gender": "نسائي",
+    "hex": "#9F1239",
+    "summary": "فستان زنبق الماء الفني + جواهر ياقوت + شعر أحمر",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-n_scorpiodailies2019dreads",
+        "active_palette": 12
+      },
+      {
+        "id": "hair_back-n_scorpiodailies2019dreads",
+        "active_palette": 12
+      },
+      {
+        "id": "eye-vipnew_f_04",
+        "active_palette": 1
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 12
+      },
+      {
+        "id": "dress-n_impressionismgrab2020waterlilydress",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_scanengerhunt2020shinyheels",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_julyrubydailies2020rubyglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-n_amethystdailyrewards2020amethystearrings",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_julyrubydailies2020scatteredruby",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "النبيل الفضي الهادئ",
+    "style": "فخم ورسمي",
+    "gender": "رجالي",
+    "hex": "#64748B",
+    "summary": "كورسيه أسود أنيق + بنطال عاجي + شعر فضي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-vip_n_04",
+        "active_palette": 11
+      },
+      {
+        "id": "hair_back-vip_n_04",
+        "active_palette": 11
+      },
+      {
+        "id": "eye-m_20b",
+        "active_palette": 5
+      },
+      {
+        "id": "mouth-f_06",
+        "active_palette": 21
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 11
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022blackblazercorsetslim",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_weddingbubblegrab2022curvywhitelooseslacks",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_westerncountrymusic2021darkleathershoes",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room12019circleframes",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_06",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "أيقونة الموضة الباريسية",
+    "style": "فخم ورسمي",
+    "gender": "نسائي",
+    "hex": "#F43F5E",
+    "summary": "بلوزة فينتاج + قبعة بريه + وشاح فاخر أحمر",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-n_landsalegrab1foxybobhaircut",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_landsalegrab1foxybobhaircut",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-n_womensday2018cleopatraeyes",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_pastelmallcollection2022pastelpout",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_vintagethriftjanuaryskypass2023flowerbellsleeveshirtwhite",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_dailyfallcasualskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019heelsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_septskypass2021beret_1",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room22019scarfred",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_phones2025keychainsimpleheart",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "سيد مصاصي الدماء",
+    "style": "قوث ودارك",
+    "gender": "رجالي",
+    "hex": "#991B1B",
+    "summary": "تيشيرت دماء + بشرة شاحبة + عيون حمراء قرمزية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_front-n_creaturesofthenightparticrwrds2024xeparbadgerbuzzcuthair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_creaturesofthenightparticrwrds2024xeparbadgerbuzzcuthair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-n_julyskypass2022teenagewitcheye",
+        "active_palette": 15
+      },
+      {
+        "id": "mouth-n_gothatlantis2021femmouth",
+        "active_palette": 43
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_vampirebbloodshirtblack",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-novemberdailies2021blackbaggyjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_skypasspunk2021boots",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_dailyquest2025burninglovechain",
+        "active_palette": 0
+      },
+      {
+        "id": "tattoo-n_bpositive2021chestscars",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "أميرة القوث القرمزية",
+    "style": "قوث ودارك",
+    "gender": "نسائي",
+    "hex": "#BE123C",
+    "summary": "تنورة قوث + بوت مسامير شوكي + طوق أسود شائك",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_front-n_gothatlantis2021malehair",
+        "active_palette": 28
+      },
+      {
+        "id": "hair_back-n_gothatlantis2021malehair",
+        "active_palette": 28
+      },
+      {
+        "id": "eye-f_brightpinkaccenteyes",
+        "active_palette": 15
+      },
+      {
+        "id": "mouth-f_06",
+        "active_palette": 40
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 28
+      },
+      {
+        "id": "shirt-n_vampirebbatshirtblack",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_gothanchorstore2022blackminiskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_tricksandtreats02sceventsaleitems2024spikychunkyboots",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_gothanchorstore2022legwarmer",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_jewelriseudc2026set4playerthornynecklaceblack",
+        "active_palette": 0
+      },
+      {
+        "id": "gloves-n_salonshop2018blacknails",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "كاهن الظلام المتمرد",
+    "style": "قوث ودارك",
+    "gender": "رجالي",
+    "hex": "#3F3F46",
+    "summary": "تيشيرت الجحيم + شورت سلاسل بانك + نظارة شمسية سوداء",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_front-n_demonacademiaskypass2022demonshorthair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_demonacademiaskypass2022demonshorthair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_28b",
+        "active_palette": 34
+      },
+      {
+        "id": "mouth-n_amethystdailyrewards2020chainmouth",
+        "active_palette": 40
+      },
+      {
+        "id": "eyebrow-n_dailyquest2024cutbrows",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_weirdstuffsale2022hellshirt",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_skypasspunk2021punkshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_registrationavatars2023gothgirlshoes",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_septskypass2021chainnedsocks",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_taurusdaily2019taurushorns_1",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room12019circleshades",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "حارسة العالم السفلي",
+    "style": "قوث ودارك",
+    "gender": "نسائي",
+    "hex": "#581C87",
+    "summary": "تاج الجماجم والزهور + تنورة أتلانتس + منجل قتالي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 18
+      },
+      {
+        "id": "hair_front-n_catcollection2018femalecathair",
+        "active_palette": 10
+      },
+      {
+        "id": "hair_back-n_catcollection2018femalecathair",
+        "active_palette": 10
+      },
+      {
+        "id": "eyes-n_virgo2019virgoamythesteyes",
+        "active_palette": 12
+      },
+      {
+        "id": "mouth-n_gothatlantis2021femmouth",
+        "active_palette": 14
+      },
+      {
+        "id": "eyebrow-n_30",
+        "active_palette": 10
+      },
+      {
+        "id": "shirt-n_womensmonth2024croptopblack",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_gothluckytoken2020gothombreskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_ultravioletrecolor2026violetshoes",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_sadspring2020floralskullcrown_1",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_marchscavengerhunt2021chainedsickle",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "الدمية الملعونة البيضاء",
+    "style": "قوث ودارك",
+    "gender": "نسائي",
+    "hex": "#881337",
+    "summary": "شعر متدرج أبيض وأسود + قفص صدري دامي + جوارب مخططة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_front-n_basic2018mediumstraightbob",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_back-n_basic2018mediumstraightbob",
+        "active_palette": 0
+      },
+      {
+        "id": "eye-n_animecollection2018whiteeyes",
+        "active_palette": 9
+      },
+      {
+        "id": "mouth-n_animecollection2018teethedmouth",
+        "active_palette": 42
+      },
+      {
+        "id": "eyebrow-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "shirt-n_vampirebbloodshirtwhite",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_gothatlantis2021gothskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_halloweensocialsgiveaway2025shoesblood",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-halloweenskypass2021blackthighhighs",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_pastelgothbubblegrabrecolor2022bat",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "فارس الهالوين الأسود",
+    "style": "قوث ودارك",
+    "gender": "رجالي",
+    "hex": "#EA580C",
+    "summary": "بدلة الهيكل العظمي + بوت يقطين + عصا احتفالية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 36
+      },
+      {
+        "id": "hair_front-vip_f_01",
+        "active_palette": 65
+      },
+      {
+        "id": "hair_back-vip_f_01",
+        "active_palette": 65
+      },
+      {
+        "id": "eye-m_30b",
+        "active_palette": 3
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 40
+      },
+      {
+        "id": "eyebrow-n_17",
+        "active_palette": 65
+      },
+      {
+        "id": "fullsuit-monsterbubblegrab2020skele",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pumpkinboots",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_pumpkinpumpkinhat_3",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_pumpkinpumpkinplush",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "صائد الأشباح الليلي",
+    "style": "قوث ودارك",
+    "gender": "رجالي",
+    "hex": "#1E1B4B",
+    "summary": "هودي داكن + قناع شبح منتصف الليل + رمح مزدوج",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-n_swampcoreskypass2022maschair",
+        "active_palette": 21
+      },
+      {
+        "id": "hair_back-n_swampcoreskypass2022maschair",
+        "active_palette": 21
+      },
+      {
+        "id": "eye-m_15b",
+        "active_palette": 10
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 30
+      },
+      {
+        "id": "eyebrow-n_24",
+        "active_palette": 21
+      },
+      {
+        "id": "shirt-novemberdailies2021blackoversizedsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tightsweatpantsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_timberootslightblack",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_julyskypass2022solemnmaskright",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_marchscavengerhunt2021doubleheadedspear",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "مصاصة الدماء الوردية",
+    "style": "قوث ودارك",
+    "gender": "نسائي",
+    "hex": "#E11D48",
+    "summary": "بدلة مصاص الدماء + خفاش محمول + قرون داكنة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_front-n_landsalegrab1foxybobhaircut",
+        "active_palette": 8
+      },
+      {
+        "id": "hair_back-n_landsalegrab1foxybobhaircut",
+        "active_palette": 8
+      },
+      {
+        "id": "eye-f_12b",
+        "active_palette": 15
+      },
+      {
+        "id": "mouth-f_06",
+        "active_palette": 43
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 8
+      },
+      {
+        "id": "fullsuit-monsterbubblegrab2020vampire",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_registrationavatars2023gothgirlshoes",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_taurusdaily2019taurushorns_1",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_pastelgothbubblegrabrecolor2022bat",
+        "active_palette": 0
+      },
+      {
+        "id": "freckle-n_heartmartgrab2023eyebags",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "متمرد البانك الأحمر",
+    "style": "قوث ودارك",
+    "gender": "رجالي",
+    "hex": "#DC2626",
+    "summary": "سترة تاوروس الجلدية + نظارة بانك حمراء + حذاء ناري",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_front-n_juneteenth2022nikanabeadedboxbraids",
+        "active_palette": 12
+      },
+      {
+        "id": "hair_back-n_juneteenth2022nikanabeadedboxbraids",
+        "active_palette": 12
+      },
+      {
+        "id": "eye-m_06d",
+        "active_palette": 7
+      },
+      {
+        "id": "mouth-n_amethystdailyrewards2020chainmouth",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_pineapplegrab2021_shavedbrow",
+        "active_palette": 12
+      },
+      {
+        "id": "shirt-n_taurusdaily2019leatherjacket",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_taurusdaily2019rippedjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_skypasspunk2021boots",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_skypasspunk2021redshades",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room32019locknecklace",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "ساحرة القمر البنفسجي",
+    "style": "قوث ودارك",
+    "gender": "نسائي",
+    "hex": "#9333EA",
+    "summary": "تنورة أكاديميا + عصا الأمنيات + قطة ساحرة طائرة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-m_36",
+        "active_palette": 10
+      },
+      {
+        "id": "hair_back-m_36",
+        "active_palette": 10
+      },
+      {
+        "id": "eyes-n_virgo2019virgoamythesteyes",
+        "active_palette": 12
+      },
+      {
+        "id": "mouth-f_01",
+        "active_palette": 14
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 10
+      },
+      {
+        "id": "shirt-n_vintagethriftskypasspartthree2022layereddresspurple",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_demonacademiaskypass2022academyskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_wizardboots",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_gothanchorstore2022stripelegwarmer",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_pastelwitchskypass2022cat",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_pastelwitchskypass2022wand",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "شبح البحار الغامض",
+    "style": "قوث ودارك",
+    "gender": "نسائي",
+    "hex": "#0F766E",
+    "summary": "سترة بحار قوث + مرساة عملاقة + قبعة دبابيس",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 18
+      },
+      {
+        "id": "hair_front-n_basic2018mediumstraightsidebangs",
+        "active_palette": 7
+      },
+      {
+        "id": "hair_back-n_basic2018mediumstraightsidebangs",
+        "active_palette": 7
+      },
+      {
+        "id": "eye-n_aquariusdailiesaquamakeup",
+        "active_palette": 29
+      },
+      {
+        "id": "mouth-n_gothatlantis2021femmouth",
+        "active_palette": 20
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 7
+      },
+      {
+        "id": "shirt-n_vampirebbatshirtblack",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_gothatlantis2021gothskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sadspring2020floralcreepers",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_skypasspunk2021buckethat",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_landsalegrabkawaiigothsailor2022sailorjacket",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_aquamarinedailyreward2020aquamarinestones",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "مخلب الذئب الأسود",
+    "style": "قوث ودارك",
+    "gender": "رجالي",
+    "hex": "#27272A",
+    "summary": "سترة خريفي سوداء + ندوب وجه + مخالب دب قتالية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-n_gluttonygrab2020messyboyhair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_gluttonygrab2020messyboyhair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_20b",
+        "active_palette": 3
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 40
+      },
+      {
+        "id": "eyebrow-n_24",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_septf2p2024blackwhitecardigan",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_sadspring2020blossomtornjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_timberootslightblack",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_tricksandtreatsiiudccrewmmdodelrewards2024danoniescars",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_scorpiodailies2019shades",
+        "active_palette": 0
+      },
+      {
+        "id": "tattoo-n_goldilocksgrab2021bearclaws",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "زومبي المختبر الأخضر",
+    "style": "قوث ودارك",
+    "gender": "للجنسين",
+    "hex": "#65A30D",
+    "summary": "بدلة الزومبي الكاملة + بشرة خضراء + ندوب وبقع",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 50
+      },
+      {
+        "id": "hair_front-n_juneteenth2024jbrionneafro",
+        "active_palette": 9
+      },
+      {
+        "id": "hair_back-n_juneteenth2024jbrionneafro",
+        "active_palette": 9
+      },
+      {
+        "id": "eye-m_30b",
+        "active_palette": 30
+      },
+      {
+        "id": "mouth-n_swampcoreskypass2022ogregrin",
+        "active_palette": 37
+      },
+      {
+        "id": "eyebrow-n_13",
+        "active_palette": 9
+      },
+      {
+        "id": "fullsuit-monsterbubblegrab2020zombie",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_swampcoreskypass2022mossysocks",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_mummyplush",
+        "active_palette": 0
+      },
+      {
+        "id": "freckle-n-scaremaze2022staples",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "أسلوب الهيب هوب الأسود",
+    "style": "شارع وكاجوال",
+    "gender": "رجالي",
+    "hex": "#18181B",
+    "summary": "سويتر أسود واسع + جينز باغي + سماعات رأس وقبعة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-n_bhm2018lowfade",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_bhm2018lowfade",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_26b",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_dailyquest2024cutbrows",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-novemberdailies2021blackoversizedsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-novemberdailies2021blackbaggyjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room32019chunkysneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room32019hoodandcapblack_1",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room32019headphones",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_room12019backpack",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "ستريت ستايل الأحمر",
+    "style": "شارع وكاجوال",
+    "gender": "رجالي",
+    "hex": "#EF4444",
+    "summary": "هودي أحمر بقبعة + كارغو حمراء + كوتشي رياضي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 6
+      },
+      {
+        "id": "hair_front-n_skunkdailyrewards2018_skunkhair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_skunkdailyrewards2018_skunkhair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_15b",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_pineapplegrab2021_shavedbrow",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_yeeshirtblack",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_scorpiodailies2019redcargos",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_schoolreporterredsneakers",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room32019hoodandcapred_1",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room32019smallshades",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_room12019watch",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "بنفسجي النوستالجيا",
+    "style": "شارع وكاجوال",
+    "gender": "نسائي",
+    "hex": "#7E22CE",
+    "summary": "سويتر بنفسجي + جينز بنفسجي واسع + حقيبة التسعينات",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-n_novscavengerhunt2020planetbunhair",
+        "active_palette": 10
+      },
+      {
+        "id": "hair_back-n_novscavengerhunt2020planetbunhair",
+        "active_palette": 10
+      },
+      {
+        "id": "eye-f_12b",
+        "active_palette": 8
+      },
+      {
+        "id": "mouth-f_13",
+        "active_palette": 14
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 10
+      },
+      {
+        "id": "shirt-novemberdailies2021purpleoversizedsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-novemberdailies2021purplebaggyjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_scorpiodailies2019sneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_videorewards2021whiteglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_return2classf2ptemplateudc2024putitipu90sbag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "كاجوال الدنيم الأزرق",
+    "style": "شارع وكاجوال",
+    "gender": "نسائي",
+    "hex": "#3B82F6",
+    "summary": "فستان دنيم كلاسيكي + سنيكرز بيضاء + حقيبة كروسبودي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-n_casualteenskypass2021shortcurls",
+        "active_palette": 14
+      },
+      {
+        "id": "hair_back-n_casualteenskypass2021shortcurls",
+        "active_palette": 14
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 0
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 14
+      },
+      {
+        "id": "f_denimdress",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_whitecanvasblue",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room12019dadcapwhite_1",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room22019aviators",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_schoolreporterbag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "الكتيبة العسكرية كاكي",
+    "style": "شارع وكاجوال",
+    "gender": "رجالي",
+    "hex": "#4D7C0F",
+    "summary": "جاكيت تمويه عسكري + كارغو خضراء + قبعة باكت كامو",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 12
+      },
+      {
+        "id": "hair_front-n_copgrab2019butch",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_copgrab2019butch",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-f_06",
+        "active_palette": 5
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_room22109camojacket",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_virgo2019virgopants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_virgo2019virgoworkboots",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room32019buckethatcamo_1",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_copgrab2019copshades",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "فتى التزلج الحضري",
+    "style": "شارع وكاجوال",
+    "gender": "رجالي",
+    "hex": "#0284C7",
+    "summary": "تيشيرت بربطة عنق زرقاء + شورت حمضي + حذاء لوفر",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-n_70s2017short",
+        "active_palette": 5
+      },
+      {
+        "id": "hair_back-n_70s2017short",
+        "active_palette": 5
+      },
+      {
+        "id": "eye-m_21b",
+        "active_palette": 31
+      },
+      {
+        "id": "mouth-n_07",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 5
+      },
+      {
+        "id": "shirt-n_tieteeblue",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_room32019acidwashshortsblue",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_prepsneakers",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room22019headphonesblack_1",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_room12019iphoneblack",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "ملكة الكارديجان الخريفية",
+    "style": "شارع وكاجوال",
+    "gender": "نسائي",
+    "hex": "#92400E",
+    "summary": "كارديجان أوراق الخريف + تنورة كاجوال + بوط جلدي بني",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 25
+      },
+      {
+        "id": "hair_front-vipnew_f_01",
+        "active_palette": 14
+      },
+      {
+        "id": "hair_back-vipnew_f_01",
+        "active_palette": 14
+      },
+      {
+        "id": "eye-f_bronzeshadoweyes",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-f_16",
+        "active_palette": 25
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 14
+      },
+      {
+        "id": "shirt-n_septf2p2024brownwhitecardigan",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_dailyfallcasualskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019kneehighsbrown",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room22019scarfgrey",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_pastelmallcollection2022yellowdeerlybag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "نجم الراب الذهبي",
+    "style": "شارع وكاجوال",
+    "gender": "رجالي",
+    "hex": "#CA8A04",
+    "summary": "سويتر داغوود خردلي + بنطال تان + سلسلة ملكية ذهبية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 33
+      },
+      {
+        "id": "hair_front-n_BHM2019braidswithgoldbeads",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_BHM2019braidswithgoldbeads",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_26b",
+        "active_palette": 4
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 25
+      },
+      {
+        "id": "eyebrow-n_dailyquest2024cutbrows",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_subscribercontentrecolors2024cutecatmaleshirtyellowver",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tanjoggerpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sneakerscanvas_tan",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_videorewards2021yellowglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_skypassnov2021kingschain",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_06",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "ستايل الكروب الأسود",
+    "style": "شارع وكاجوال",
+    "gender": "نسائي",
+    "hex": "#334155",
+    "summary": "كروب توب أسود + جينز باغي + جاكيت خصر قصير",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-n_bhm2018naturalfro",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_bhm2018naturalfro",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-f_12d",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-n_pastelmallcollection2022pastelpout",
+        "active_palette": 21
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_womensmonth2024croptopblack",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-novemberdailies2021blackbaggyjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room32019chunkysneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room12019dadcapblack_1",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_landsalegrab1blackcropjacket",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "طالب الجامعة الكلاسيكي",
+    "style": "شارع وكاجوال",
+    "gender": "رجالي",
+    "hex": "#1D4ED8",
+    "summary": "قميص أزرق طبقات + بنطال ريبورتر + حقيبة ظهر",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_front-m_34",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-m_34",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-n_basic2018malealmonddownturned",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-novemberdailies2021bluelayeredshirts",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_schoolreporterpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_fallbackcampaigngrabtwo2023cuteschoolloafers",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_2016teacherhalfrimglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_schoolreporterbag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "شباب التسعينات الأصفر",
+    "style": "شارع وكاجوال",
+    "gender": "للجنسين",
+    "hex": "#EAB308",
+    "summary": "سويتر أصفر واسع + جينز أسيـد ووش + نظارة صفراء",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-vipnew3_f_07",
+        "active_palette": 5
+      },
+      {
+        "id": "hair_back-vipnew3_f_07",
+        "active_palette": 5
+      },
+      {
+        "id": "eye-m_30b",
+        "active_palette": 1
+      },
+      {
+        "id": "mouth-n_07",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 5
+      },
+      {
+        "id": "shirt-novemberdailies2021yellowoversizedsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_worstdayeverskypass2022acidwashjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pineapplegrab2021checkeredsneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_videorewards2021yellowglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_room32019fannypackyellow",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "مراسل الأخبار الصباحي",
+    "style": "شارع وكاجوال",
+    "gender": "رجالي",
+    "hex": "#71717A",
+    "summary": "سترة أخبار الصباح + بنطال رمادي ضيق + كاميرا قديمة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-m_33",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_back-m_33",
+        "active_palette": 3
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 0
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 3
+      },
+      {
+        "id": "shirt-n_wakeupudcskypass2023dashvipernewspaper",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tightsweatpantsgrey",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_schoolreporterleathershoes",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_vintagethriftjanuaryskypass2023newsboyhatwhite",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_SCSpring2018camera",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_schoolreportercamera",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "أسلوب الدينيم الممزق",
+    "style": "شارع وكاجوال",
+    "gender": "نسائي",
+    "hex": "#EC4899",
+    "summary": "كارديجان الفراشات + جينز مزهر ممزق + صندل فراشة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-n_goldilocksgrab2021bleachedwaves",
+        "active_palette": 5
+      },
+      {
+        "id": "hair_back-n_goldilocksgrab2021bleachedwaves",
+        "active_palette": 5
+      },
+      {
+        "id": "eye-f_15b",
+        "active_palette": 10
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_octhrsupport2024brashedbrows",
+        "active_palette": 5
+      },
+      {
+        "id": "shirt-n_socialmediaitemsapr2025cardigan",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_vintagethriftskypasspartthree2022flowerbellbottoms",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_socialmediaitemsapr2025sandals",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_casualteenskypass2021necklace",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_phones2025keychainsimplebutterfly",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "أميرة الفراولة الباستيل",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#F9A8D4",
+    "summary": "تنورة الفراولة الوردية + شعر وردي طويل + آذان قطة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_front-vipnew3_f_06",
+        "active_palette": 18
+      },
+      {
+        "id": "hair_back-vipnew3_f_06",
+        "active_palette": 18
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 14
+      },
+      {
+        "id": "mouth-n_16",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 18
+      },
+      {
+        "id": "shirt-n_summercurvesudcgrab2024irisestellathiccflowerstop",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_winxudcrwrdsone2024pinkskirtstrawberrys",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019heelspink",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_dailyquestv22024whitestockings",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_subscribercontentrecolors2024catspikeearspinkver",
+        "active_palette": 0
+      },
+      {
+        "id": "blush-n_basic2018blush40",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "كعكة السكر والآيسكريم",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#F472B6",
+    "summary": "شعر الكيك المزين + شورت حلم الفتاة + آيسكريم ذائب",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-n_cupcake2019frostinghair",
+        "active_palette": 18
+      },
+      {
+        "id": "hair_back-n_cupcake2019frostinghair",
+        "active_palette": 18
+      },
+      {
+        "id": "eye-n_octhrsupport2024almond",
+        "active_palette": 13
+      },
+      {
+        "id": "mouth-vip_f_01",
+        "active_palette": 29
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 18
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022shortpinkdressthicc",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_wakeupudcskypass2023ipoppysdreamgirlshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelparadise2026set2sandalspink",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_worstdayeverskypass2022meltingicecreamhat",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_halloweenscavenger2020candyrainaura",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "دب الباستيل الأزرق",
+    "style": "كيوت وباستيل",
+    "gender": "للجنسين",
+    "hex": "#93C5FD",
+    "summary": "شخصية مخملية زرقاء + قبعة غيوم + حقيبة غزال أزرق",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-vip_n_02",
+        "active_palette": 34
+      },
+      {
+        "id": "hair_back-vip_n_02",
+        "active_palette": 34
+      },
+      {
+        "id": "eye-f_brightblueaccenteyes",
+        "active_palette": 0
+      },
+      {
+        "id": "mouth-n_pastelmallcollection2022pastelpout",
+        "active_palette": 19
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 34
+      },
+      {
+        "id": "shirt-n_poppianaspringcollectionudc2024strippedsweatshirtblue",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-f_twirlskirtblue",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_poppianaspringcollectionudc2024smallshoesblue",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_dailyquestv22024whitestockings",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_pastelmallcollection2022bluechoker",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_pastelmallcollection2022bluedeerlybag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "قطة الحليب والبقرة",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#E5E7EB",
+    "summary": "أوفرول بطبعة بقرة + علبة حليب + حقيبة كاليكو",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_front-n_catcollection2018femalecathair",
+        "active_palette": 6
+      },
+      {
+        "id": "hair_back-n_catcollection2018femalecathair",
+        "active_palette": 6
+      },
+      {
+        "id": "eye-n_farmanimal2019barnyardeyes",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_11",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 6
+      },
+      {
+        "id": "fullsuit-n_maydailies2021cowprintoveralls",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_littlemisery2026set1velvetshoeswhite",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_farmanimal2019cowbell",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_plushpartyrewards2023calicocat",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_maydailies2021cowprintmilkcarton",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "خروف السحاب الناعم",
+    "style": "كيوت وباستيل",
+    "gender": "للجنسين",
+    "hex": "#FDF2F8",
+    "summary": "بدلة خروف بيضاء + آذان ناعمة + رفيق قطيفة دافئ",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-vipnew3_f_05",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_back-vipnew3_f_05",
+        "active_palette": 23
+      },
+      {
+        "id": "eye-f_15b",
+        "active_palette": 12
+      },
+      {
+        "id": "mouth-n_16",
+        "active_palette": 29
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 23
+      },
+      {
+        "id": "fullsuit-n_sheepsale2022sheepsuitplain",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sealsdailyrewards2018sealslipper",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_sheepsale2022sheepheadplain_3",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_janskypassCozy2022scarfpup",
+        "active_palette": 0
+      },
+      {
+        "id": "blush-n_basic2018blush22",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "فتاة الماتشا اليابانية",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#86EFAC",
+    "summary": "فستان خضر ناعم + بوبا الماتشا + شعر أنمي بوب نعناعي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-n_animecollection2018haruhihair",
+        "active_palette": 19
+      },
+      {
+        "id": "hair_back-n_animecollection2018haruhihair",
+        "active_palette": 19
+      },
+      {
+        "id": "eye-n_emeralddaily2020emeraldeyes",
+        "active_palette": 16
+      },
+      {
+        "id": "mouth-n_leodailies19kittymouth",
+        "active_palette": 29
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 19
+      },
+      {
+        "id": "shirt-n_tieteegreen",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-f_twirlskirtgreen",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoesgreen",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_peridotdailies2020peridotglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_pastelmallcollection2022greenchoker",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_matchateagrab2021matchabobaplush",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "نجمة اللافندر الحالمة",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#C084FC",
+    "summary": "طقم لافندر باستيل + تاج نباتي + عيون أرجوانية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-vipnew3_f_04",
+        "active_palette": 16
+      },
+      {
+        "id": "hair_back-vipnew3_f_04",
+        "active_palette": 16
+      },
+      {
+        "id": "eyes-n_virgo2019virgoamythesteyes",
+        "active_palette": 8
+      },
+      {
+        "id": "mouth-n_pastelmallcollection2022pastelpout",
+        "active_palette": 33
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 16
+      },
+      {
+        "id": "shirt-novemberdailies2021purplelayeredshirts",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_mayflowersudcskypass2023brixsiforgetmenotmaxiskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_ultravioletrecolor2026violetshoes",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_virgo2019virgolavandercrown_1",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_pastelmallcollection2022purplechoker",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_pastelmallcollection2022purpledeerlybag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "طباخة الدمبلنج الدافئة",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#FDE047",
+    "summary": "سويتر الدمبلنج اللطيف + فنجان شاي فوق الرأس + خدود وردية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-n_2016teacherhair",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_back-n_2016teacherhair",
+        "active_palette": 4
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-n_05",
+        "active_palette": 8
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 4
+      },
+      {
+        "id": "shirt-n_wakeupudcskypass2023tvmlissatrapdumplingtop",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_2016gingerbreadskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_xmassalescollection2020fuzzyreindeer",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_wakeupudcskypass2023lapereauxcupoftea",
+        "active_palette": 0
+      },
+      {
+        "id": "blush-n_basic2018blush22",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "عاشقة الزنبق والأزهار",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#FB7185",
+    "summary": "كيمونو أو فستان أزهار + حقيبة بتلات + ضفيرة زهور",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-n_bhm2021tripplebun",
+        "active_palette": 14
+      },
+      {
+        "id": "hair_back-n_bhm2021tripplebun",
+        "active_palette": 14
+      },
+      {
+        "id": "eye-n_basic2018femalealmonddroopy",
+        "active_palette": 1
+      },
+      {
+        "id": "mouth-n_impressionismgrab2020waterlilymouth",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_octhrsupport2024brashedbrows",
+        "active_palette": 14
+      },
+      {
+        "id": "dress-n_cincodemayoshopandsale2022folkloricdresswithscarf",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sadspring2020floralboots",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_mayflowercrownudc2024feiinefloralbraid",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_mothersday19bouquet",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "أرنوب القمر الوردي",
+    "style": "كيوت وباستيل",
+    "gender": "للجنسين",
+    "hex": "#FDA4AF",
+    "summary": "أذني أرنب طويلة + سويتر دافئ + فم أرنب لطيف",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_front-vipnew3_f_03",
+        "active_palette": 17
+      },
+      {
+        "id": "hair_back-vipnew3_f_03",
+        "active_palette": 17
+      },
+      {
+        "id": "eye-f_15b",
+        "active_palette": 14
+      },
+      {
+        "id": "mouth-n_16",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 17
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022shortpinkdresscurvy",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_weddingbubblegrab2022pinklooseslacks",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_swimwear2018pinkslides",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_tricksandtreats02udcgrabone20242006spookyrabbitears",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_phones2025keychainsimpleheart",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "عسولة الأناناس الصيفية",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#FACC15",
+    "summary": "رومبر الأناناس الأصفر + نظارة صفراء + عصير بينا كولادا",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-n_2016teacherhair",
+        "active_palette": 5
+      },
+      {
+        "id": "hair_back-n_2016teacherhair",
+        "active_palette": 5
+      },
+      {
+        "id": "eye-n_octhrsupport2024almond",
+        "active_palette": 4
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 17
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 5
+      },
+      {
+        "id": "fullsuit-n_pineapplegrab2021pineappleromper",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pineapplegrab2021checkeredsneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_videorewards2021yellowglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_pineapplegrab2021pinacolada",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "أميرة الكيك والشوكولاتة",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#A16207",
+    "summary": "قبعة كعكة + تنورة شوكولاتة بالحليب + هدية شوكولاتة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-vipnew_f_01",
+        "active_palette": 85
+      },
+      {
+        "id": "hair_back-vipnew_f_01",
+        "active_palette": 85
+      },
+      {
+        "id": "eye-f_bronzeshadoweyes",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-f_01",
+        "active_palette": 25
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 85
+      },
+      {
+        "id": "shirt-n_vdaychocolatemilkytop",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_vdaychocolatemilkyskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_vdaychocolatemilkchocolateshoes",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_vdaychocolatecakehat_1",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_vdaychocolatboxofchocolate",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "فرقة الدعم الوردي",
+    "style": "كيوت وباستيل",
+    "gender": "نسائي",
+    "hex": "#F472B6",
+    "summary": "زي الدعم الرسمي الوردي + كاب وردي + حقيبة بريد قلبية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-vipnew3_f_07",
+        "active_palette": 18
+      },
+      {
+        "id": "hair_back-vipnew3_f_07",
+        "active_palette": 18
+      },
+      {
+        "id": "eye-n_octhrsupport2024almond",
+        "active_palette": 14
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_octhrsupport2024brashedbrows",
+        "active_palette": 18
+      },
+      {
+        "id": "shirt-n_octhrsupport2024pinkshirtnskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019heelspink",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_subscribercontentrecolors2024catspikeearspinkver",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_octhrsupport2024whiteheartbag",
+        "active_palette": 0
+      },
+      {
+        "id": "nose-n_octhrsupport2024blushednose",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "رائد الفضاء النيون",
+    "style": "نيون وسايبر",
+    "gender": "للجنسين",
+    "hex": "#A855F7",
+    "summary": "بدلة فضاء بنفسجية نيون + نظارة 2022 + خوذة فضاء",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 39
+      },
+      {
+        "id": "hair_front-vipnew3_m_05",
+        "active_palette": 35
+      },
+      {
+        "id": "hair_back-vipnew3_m_05",
+        "active_palette": 35
+      },
+      {
+        "id": "eye-n_animecollection2018whiteeyes",
+        "active_palette": 29
+      },
+      {
+        "id": "mouth-n_januaryskypassjoetta2023casettemouth",
+        "active_palette": 35
+      },
+      {
+        "id": "eyebrow-vip_n_01",
+        "active_palette": 35
+      },
+      {
+        "id": "fullsuit-n_soydadespacesuitsudc2023purplesuitjustjoke",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoesblue",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_womensday2019tereshkovahelmet_3",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_2022newyearglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_novscavengerhunt2020alienfriend",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "سايبورغ الذراع الآلي",
+    "style": "نيون وسايبر",
+    "gender": "رجالي",
+    "hex": "#06B6D4",
+    "summary": "أطراف إلكترونية + عيون سماوية مضيئة + تيشيرت نيون",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 18
+      },
+      {
+        "id": "hair_front-n_blackhistorymonth2025jbrionnebigcurls",
+        "active_palette": 34
+      },
+      {
+        "id": "hair_back-n_blackhistorymonth2025jbrionnebigcurls",
+        "active_palette": 34
+      },
+      {
+        "id": "eye-m_30b",
+        "active_palette": 29
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 50
+      },
+      {
+        "id": "eyebrow-vip_n_01",
+        "active_palette": 34
+      },
+      {
+        "id": "shirt-n_whiteneontank",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tightsweatpantsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoesblue",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_jangarnet20garnetvisor",
+        "active_palette": 0
+      },
+      {
+        "id": "tattoo-n_bpositive2021prostheticarmrt",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "نينجا الشوريكن الطائر",
+    "style": "نيون وسايبر",
+    "gender": "رجالي",
+    "hex": "#0F172A",
+    "summary": "تسريحة نينجا + شوريكن طائر + قناع أسود قتالي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-n_2016ninjaponytail",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_2016ninjaponytail",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 15
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 40
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_videorewards2021blacksweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_skypasspunk2021punkshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_skypasspunk2021boots",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_covid192020blackmask",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_skypassnov2021katana",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_marchscavengerhunt2021floatingshurikens",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "ديفا السايبربانك الفوشيا",
+    "style": "نيون وسايبر",
+    "gender": "نسائي",
+    "hex": "#EC4899",
+    "summary": "شعر فوشيا حاد + عيون أرجوانية + حقيبة نيون ومؤثر",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-vip_f_04",
+        "active_palette": 8
+      },
+      {
+        "id": "hair_back-vip_f_04",
+        "active_palette": 8
+      },
+      {
+        "id": "eye-f_brightpinkaccenteyes",
+        "active_palette": 13
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 53
+      },
+      {
+        "id": "eyebrow-vip_n_02",
+        "active_palette": 8
+      },
+      {
+        "id": "shirt-n_tieteered",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-f_leatherstudskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoespink",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_gothanchorstore2022stripelegwarmer",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_diamonddailies2020glasses",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_gemini2019geminiaura",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "جيمر الأركيد الكلاسيكي",
+    "style": "نيون وسايبر",
+    "gender": "للجنسين",
+    "hex": "#22C55E",
+    "summary": "أحذية بكسل خضراء + رسالة GG الطائرة + سماعات ألعاب",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_front-vip_f_05",
+        "active_palette": 36
+      },
+      {
+        "id": "hair_back-vip_f_05",
+        "active_palette": 36
+      },
+      {
+        "id": "eye-m_21b",
+        "active_palette": 30
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_13",
+        "active_palette": 36
+      },
+      {
+        "id": "shirt-n_uglysweater2019meijusweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_room32019longtrackshortsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoesgreen",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room22019headphonesblack_1",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_staffgifts2019android",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_gamerskypass2022ggmessage",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "كائن الكواكب السماوي",
+    "style": "نيون وسايبر",
+    "gender": "نسائي",
+    "hex": "#38BDF8",
+    "summary": "تسريحة الكواكب + هالة الأبراج + تنورة قصيرة لامعة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 39
+      },
+      {
+        "id": "hair_front-n_novscavengerhunt2020planetbunhair",
+        "active_palette": 34
+      },
+      {
+        "id": "hair_back-n_novscavengerhunt2020planetbunhair",
+        "active_palette": 34
+      },
+      {
+        "id": "eye-n_aquariusdailiesaquamakeup",
+        "active_palette": 29
+      },
+      {
+        "id": "mouth-n_gothatlantis2021femmouth",
+        "active_palette": 34
+      },
+      {
+        "id": "eyebrow-n_30",
+        "active_palette": 34
+      },
+      {
+        "id": "shirt-n_winxudcrwrdsone2024winxblueshirt",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_colorrun2017bluetutu",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_piscesdaily2019fishtailsneakers",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_sapphiredailies2020sapphiretears",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_libra19libraconstellation",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "حارس المجرة الأخضر",
+    "style": "نيون وسايبر",
+    "gender": "رجالي",
+    "hex": "#10B981",
+    "summary": "جواهر زمردية طائرة + قفازات فضائية + عيون زمردية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 50
+      },
+      {
+        "id": "hair_front-n_BHM2019styledtightcurlhair",
+        "active_palette": 9
+      },
+      {
+        "id": "hair_back-n_BHM2019styledtightcurlhair",
+        "active_palette": 9
+      },
+      {
+        "id": "eye-n_emeralddaily2020emeraldeyes",
+        "active_palette": 30
+      },
+      {
+        "id": "mouth-n_emeralddaily2020donutmouth",
+        "active_palette": 49
+      },
+      {
+        "id": "eyebrow-vip_n_01",
+        "active_palette": 9
+      },
+      {
+        "id": "shirt-n_uglysweater2019growthsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_virgo2019virgopants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_peridotdailies2020peridotsneakers",
+        "active_palette": 0
+      },
+      {
+        "id": "gloves-n_cutealien2017gloves",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_emeralddaily2020emeraldaura",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "روبوت النجوم البنفسجي",
+    "style": "نيون وسايبر",
+    "gender": "للجنسين",
+    "hex": "#8B5CF6",
+    "summary": "بدلة الاختطاف المخملية + هالة نجوم + نظارة أرجوانية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 41
+      },
+      {
+        "id": "hair_front-vip_m_03",
+        "active_palette": 33
+      },
+      {
+        "id": "hair_back-vip_m_03",
+        "active_palette": 33
+      },
+      {
+        "id": "eye-n_basic2018pinkshadow",
+        "active_palette": 12
+      },
+      {
+        "id": "mouth-n_amethystdailyrewards2020chainmouth",
+        "active_palette": 33
+      },
+      {
+        "id": "eyebrow-n_13",
+        "active_palette": 33
+      },
+      {
+        "id": "fullsuit-n_soydadespacesuitsudc2023lapereauxsuit",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoespink",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_wakeupudcskypass2023ethengammer222goldstarrycluster",
+        "active_palette": 0
+      },
+      {
+        "id": "freckle-n_novscavengerhunt2020foreheadjewel",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "شبح الديسكو الساطع",
+    "style": "نيون وسايبر",
+    "gender": "نسائي",
+    "hex": "#D946EF",
+    "summary": "نظارة قوس قزح + حذاء بكسل أصفر + سويتر ملون",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-vip_f_05",
+        "active_palette": 41
+      },
+      {
+        "id": "hair_back-vip_f_05",
+        "active_palette": 41
+      },
+      {
+        "id": "eye-vipnew_f_06",
+        "active_palette": 13
+      },
+      {
+        "id": "mouth-vip_f_01",
+        "active_palette": 53
+      },
+      {
+        "id": "eyebrow-n_30",
+        "active_palette": 41
+      },
+      {
+        "id": "shirt-n_wakeupudcskypass2023goombicolorfulknitsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-f_patternskirtcool",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoesyellow",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_staffgift2019colorwheelhat",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_prideshop2019rainbowfilter",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "سيد البرق الأبيض",
+    "style": "نيون وسايبر",
+    "gender": "رجالي",
+    "hex": "#E0F2FE",
+    "summary": "شعر البرق الأبيض + سويتر أبيض + أحذية ثلجية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-n_blackhistorymonth2025jbrionnebigcurls",
+        "active_palette": 69
+      },
+      {
+        "id": "hair_back-n_blackhistorymonth2025jbrionnebigcurls",
+        "active_palette": 69
+      },
+      {
+        "id": "eye-n_animecollection2018whiteeyes",
+        "active_palette": 31
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 19
+      },
+      {
+        "id": "eyebrow-vip_n_01",
+        "active_palette": 69
+      },
+      {
+        "id": "shirt-n_videorewards2021whitesweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_videorewards2021whitedolphinshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_swimwear2018whiteslides",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_dailyquestv22024whitestockings",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_2022newyearglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-prideshopcollection2022whiteleatherharness",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "أميرا الفيروزية المضيئة",
+    "style": "نيون وسايبر",
+    "gender": "نسائي",
+    "hex": "#14B8A6",
+    "summary": "سويتر فيروزي + حذاء سافاير + عقد فيروزي لامع",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-vipnew_f_02",
+        "active_palette": 7
+      },
+      {
+        "id": "hair_back-vipnew_f_02",
+        "active_palette": 7
+      },
+      {
+        "id": "eye-f_brightblueaccenteyes",
+        "active_palette": 29
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 49
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 7
+      },
+      {
+        "id": "shirt-n_swimwear2018tealhaltertop",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-f_twirlskirtblue",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sapphiredailies2020sapphiresneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_swimwear2018tealglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_decturquoise2020turquoisenecklace",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "القرصان الرقمي الأسود",
+    "style": "نيون وسايبر",
+    "gender": "رجالي",
+    "hex": "#3B82F6",
+    "summary": "عين مغطاة + قناع سايبر + سيف مضاد + حذاء بكسل",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-n_gluttonygrab2020messyboyhair",
+        "active_palette": 35
+      },
+      {
+        "id": "hair_back-n_gluttonygrab2020messyboyhair",
+        "active_palette": 35
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 31
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 40
+      },
+      {
+        "id": "eyebrow-n_dailyquest2024cutbrows",
+        "active_palette": 35
+      },
+      {
+        "id": "shirt-n_tattoodo2020kickoffgiftshirt",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tightsweatpantsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pixelshoesblue",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_skypassnov2021eyepatch",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_septskypass2021facemask_1",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_skypassnov2021katana",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "الأمير العربي بالثوب",
+    "style": "تراثي وخليجي",
+    "gender": "رجالي",
+    "hex": "#F5F5F4",
+    "summary": "ثوب عربي كلاسيك + كوفية عربية + مسبحة حمراء",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-m_33",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-m_33",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_26b",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 1
+      },
+      {
+        "id": "dress-n_ramadancollection2018jubbah",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_westerncountrymusic2021darkleathershoes",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadanitems2022keffiyeh",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_room12019watch",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_ramadanitems2022tasbih",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "شيخ الوقار بالطاقية",
+    "style": "تراثي وخليجي",
+    "gender": "رجالي",
+    "hex": "#D6D3D1",
+    "summary": "ثوب أبيض رسمي + طاقية تقليدية + لحية وشعر فضي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-m_30",
+        "active_palette": 11
+      },
+      {
+        "id": "hair_back-m_30",
+        "active_palette": 11
+      },
+      {
+        "id": "eye-m_21b",
+        "active_palette": 43
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 5
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 11
+      },
+      {
+        "id": "dress-n_ramadancollection2018jubbah",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room12019sandalsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadan19skullcap_1",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room12019circleframes",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_ramadanitems2022tasbih",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "أميرة العباءة البنفسجية",
+    "style": "تراثي وخليجي",
+    "gender": "نسائي",
+    "hex": "#7E22CE",
+    "summary": "عباءة بنفسجية محتشمة + حجاب كحلي + أقراط لؤلؤ",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-n_catcollection2018malecathair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_catcollection2018malecathair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-n_womensday2018cleopatraeyes",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-f_16",
+        "active_palette": 13
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 1
+      },
+      {
+        "id": "dress-n_ramadancollection2018purplerobe",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019heelsnude",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadancollection2018purplehijab3_3",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room12019necklace",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-f_16",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "سيدة العباءة البيضاء",
+    "style": "تراثي وخليجي",
+    "gender": "نسائي",
+    "hex": "#F8FAFC",
+    "summary": "فستان رمضان أبيض ناصع + حجاب أبيض + حقيبة كلاسيك",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-vip_f_02",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-vip_f_02",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-f_15b",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-f_01",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 2
+      },
+      {
+        "id": "dress-f_ramadan19whitedress",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_videorewards2021whitesandals",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadan19whitehijab_3",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_06",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_phones2025keychainsimplewhite",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "إطلالة الخوخ الرمضانية",
+    "style": "تراثي وخليجي",
+    "gender": "نسائي",
+    "hex": "#FDBA74",
+    "summary": "عباءة مقلمة أنيقة + حجاب خوخي ناعم + كعب نود",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-n_basic2018mediumstraightsidebangs",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_basic2018mediumstraightsidebangs",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-f_bronzeshadoweyes",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_pastelmallcollection2022pastelpout",
+        "active_palette": 25
+      },
+      {
+        "id": "eyebrow-n_octhrsupport2024brashedbrows",
+        "active_palette": 2
+      },
+      {
+        "id": "dress-n_ramadancollection2018striprobe",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019heelsnude",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadan19peachhijab_3",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-f_19",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "الوردة الشرقية المحتشمة",
+    "style": "تراثي وخليجي",
+    "gender": "نسائي",
+    "hex": "#F472B6",
+    "summary": "فستان رمضان بنفسجي + حجاب وردي + حذاء ماري جين ذهبي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-n_schoolreporterponytailhair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_schoolreporterponytailhair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-n_octhrsupport2024almond",
+        "active_palette": 43
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 11
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 1
+      },
+      {
+        "id": "dress-f_ramadan19purpledress",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_skypassnov2021royalplatforms",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadancollection2018pinkhijab_3",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_room12019iphonepink",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "أناقة الحجاب الزيتي",
+    "style": "تراثي وخليجي",
+    "gender": "نسائي",
+    "hex": "#4D7C0F",
+    "summary": "تنورة طبقات تراثية + حجاب كاكي + سكارف دافئ",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-n_catcollection2018malecathair",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_catcollection2018malecathair",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-f_13",
+        "active_palette": 5
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022whiteblazershirtopen",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_philippineday2019filipinodress",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019kneehighsbrown",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadancollection2018greenhijab_3",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_pastelmallcollection2022greendeerlybag",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "سفير الأصالة بالكوفي",
+    "style": "تراثي وخليجي",
+    "gender": "رجالي",
+    "hex": "#B45309",
+    "summary": "كوفي تراثي + صدرية كلاسيكية + بنطال تان + ساعة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 12
+      },
+      {
+        "id": "hair_front-mothersday2020_messymommyhair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-mothersday2020_messymommyhair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_26b",
+        "active_palette": 43
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_vesthoboshirtbrown",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tanjoggerpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_timberootslightbrown",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadancollection2018kufi_1",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_room12019watch",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "حكيم الصحراء الذهبي",
+    "style": "تراثي وخليجي",
+    "gender": "رجالي",
+    "hex": "#D97706",
+    "summary": "كوفية عربية + عصا ملكية + طقم صحراوي ذهبي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-n_blackhistorymonth2022thickcoilskiana",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_blackhistorymonth2022thickcoilskiana",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-n_womensday2018cleopatraeyes",
+        "active_palette": 4
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 5
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_summerstapleagustdailyitems2024keithgoldietanktop",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_weddingbubblegrab2022curvywhitelooseslacks",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sandals",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_ramadanitems2022keffiyeh",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_room12019chain",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_scanengerhunt2020regalstaff",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "سيدة التراث الأفريقي",
+    "style": "تراثي وخليجي",
+    "gender": "نسائي",
+    "hex": "#EA580C",
+    "summary": "ضفائر خرز ذهبي + تنورة كينتي طويلة + أقراط ذهبية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 69
+      },
+      {
+        "id": "hair_front-n_BHM2019braidswithgoldbeads",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_BHM2019braidswithgoldbeads",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-f_bronzeshadoweyes",
+        "active_palette": 43
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 25
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_summerstapleagustdailyitems2024keithgoldietanktop",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_blackhistorymonth2022kenteskirtkiana",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room12019sandalsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_febdailies2021africanprintsocks",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-n_room12019goldhoops",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "كابتن فريق كرة القدم",
+    "style": "صيفي ورياضي",
+    "gender": "رجالي",
+    "hex": "#2563EB",
+    "summary": "تيشيرت رياضي أزرق + شورت كرة قدم + حذاء ملاعب",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-n_bhm2018lowfade",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_bhm2018lowfade",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-m_15b",
+        "active_palette": 0
+      },
+      {
+        "id": "mouth-n_07",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_tracksuits2018tank",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_soccershop2018blueshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_soccershop2018bluecleats",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_soccershop2018whistle",
+        "active_palette": 0
+      },
+      {
+        "id": "gloves-n_soccershop2018blackgloves",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_soccershop2018soccerball",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "حارس المرمى الناري",
+    "style": "صيفي ورياضي",
+    "gender": "رجالي",
+    "hex": "#DC2626",
+    "summary": "قميص رياضي أحمر + شورت رياضي + قفازات حارس وكرت أحمر",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-vip_f_01",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_back-vip_f_01",
+        "active_palette": 3
+      },
+      {
+        "id": "eye-m_30b",
+        "active_palette": 3
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_24",
+        "active_palette": 3
+      },
+      {
+        "id": "shirt-n_tieteered",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_room32019trackpantsred",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_soccershop2018redcleats",
+        "active_palette": 0
+      },
+      {
+        "id": "gloves-n_soccershop2018greengloves",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_soccershop2018redcard",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "نجمة الشاطئ الوردي",
+    "style": "صيفي ورياضي",
+    "gender": "نسائي",
+    "hex": "#F472B6",
+    "summary": "قميص شاطئ وردي + نظارة شمسية + شورت سباحة وقبعة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-n_goldilocksgrab2021bleachedwaves",
+        "active_palette": 5
+      },
+      {
+        "id": "hair_back-n_goldilocksgrab2021bleachedwaves",
+        "active_palette": 5
+      },
+      {
+        "id": "eye-f_15b",
+        "active_palette": 10
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_octhrsupport2024brashedbrows",
+        "active_palette": 5
+      },
+      {
+        "id": "shirt-n_swimwear2018pinkbeachshirt",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_swimwear2018pinkshorttrunks",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_videorewards2021whitesandals",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_swimwear2018hat_1-HatUpper",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_swimwear2018pinkglasses",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "بطل السباحة والغوص",
+    "style": "صيفي ورياضي",
+    "gender": "رجالي",
+    "hex": "#0EA5E9",
+    "summary": "شورت بحر فيروزي + قناع غوص + قميص شاطئ أبيض",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-n_casualteenskypass2021shortcurls",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_back-n_casualteenskypass2021shortcurls",
+        "active_palette": 4
+      },
+      {
+        "id": "eye-m_21b",
+        "active_palette": 29
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 4
+      },
+      {
+        "id": "shirt-n_swimwear2018whitebeachshirt",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_swimwear2018tealshorttrunks",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sandals",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_xmasgift2019markodivingmask_1",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_staffgifts2019SUPpaddle",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "فتاة البطيخ المنعشة",
+    "style": "صيفي ورياضي",
+    "gender": "نسائي",
+    "hex": "#EF4444",
+    "summary": "تيشيرت بطيخ صيفي + شورت رياضي + حذاء بطيخ هاي توب",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-n_pineapplegrab2021pineappleupdo",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_pineapplegrab2021pineappleupdo",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 1
+      },
+      {
+        "id": "mouth-vip_f_01",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_watermelonrewards2017watermelonprinttee",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_videorewards2021reddolphinshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_watermelonrewards2017melonhightops",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_SCSpring2018glasses",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_pineapplegrab2021pineapplepop",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "عداءة الصباح الرياضية",
+    "style": "صيفي ورياضي",
+    "gender": "نسائي",
+    "hex": "#64748B",
+    "summary": "تانك توب أبيض + شورت سبورت + كوتشي رياضي وباندا",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_front-n_pineapplegrab2021pineappleupdo",
+        "active_palette": 14
+      },
+      {
+        "id": "hair_back-n_pineapplegrab2021pineappleupdo",
+        "active_palette": 14
+      },
+      {
+        "id": "eye-n_octhrsupport2024almond",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-n_07",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 14
+      },
+      {
+        "id": "shirt-n_videorewards2021whitetanktop",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_schoolbsportspantsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_septskypass2021athletickicks",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room12019headbandwhite_1",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_copgrab2019copshades",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "لاعب الباسكت الحضري",
+    "style": "صيفي ورياضي",
+    "gender": "رجالي",
+    "hex": "#111827",
+    "summary": "تيشيرت رياضي أسود + شورت رياضي + سنيكرز بيضاء",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 69
+      },
+      {
+        "id": "hair_front-n_bhmudc2023xstarduztblackpowerburstfade",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_bhmudc2023xstarduztblackpowerburstfade",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_26b",
+        "active_palette": 43
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_dailyquest2024cutbrows",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_videorewards2021blacktanktop",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_room22019sportshortsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_tracksuits2018slides",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_room12019headbandblack_1",
+        "active_palette": 0
+      },
+      {
+        "id": "watch-n_room12019watch",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "متزلجة الجليد الشتوية",
+    "style": "صيفي ورياضي",
+    "gender": "نسائي",
+    "hex": "#38BDF8",
+    "summary": "قميص ندف الثلج + بنطال ثلجي + نظارة تزلج زرقاء",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-vip_f_04",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_back-vip_f_04",
+        "active_palette": 22
+      },
+      {
+        "id": "eye-f_brightblueaccenteyes",
+        "active_palette": 10
+      },
+      {
+        "id": "mouth-f_01",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 22
+      },
+      {
+        "id": "shirt-n_winterrewards2017snowflakeraglan",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_sweater2016iceknitpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_sweater2016bluestripeysocks",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_2016snowboardgogglesblue",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_2016fallnavyscarf",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "راعية الكاوبوي الصحراوية",
+    "style": "صيفي ورياضي",
+    "gender": "نسائي",
+    "hex": "#B45309",
+    "summary": "جاكيت طباعة بقرة + جينز كاوبوي + بوط كاوبوي مزخرف",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-n_goldilocksgrab2021bleachedwaves",
+        "active_palette": 83
+      },
+      {
+        "id": "hair_back-n_goldilocksgrab2021bleachedwaves",
+        "active_palette": 83
+      },
+      {
+        "id": "eye-f_bronzeshadoweyes",
+        "active_palette": 2
+      },
+      {
+        "id": "mouth-f_16",
+        "active_palette": 5
+      },
+      {
+        "id": "eyebrow-n_20",
+        "active_palette": 83
+      },
+      {
+        "id": "shirt-n_westerncountrymusic2021cowprintjacket",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_westerncountrymusic2021patternedjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_westerncountrymusic2021cowboypatternedboots",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_westerncountrymusic2021featherearrings_1",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_westerncountrymusic2021whitepatternedguitar",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "فارس الجبال البني",
+    "style": "صيفي ورياضي",
+    "gender": "رجالي",
+    "hex": "#78350F",
+    "summary": "تيشيرت أحمر مكشكش + بنطال جلد كاوبوي + بوط داكن",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-n_70s2017short",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-n_70s2017short",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_westerncountrymusic2021redfrilledshirt",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_westerncountrymusic2021leatherbootcutpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_westerncountrymusic2021darkcowboypatternedboots",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_room22019aviators",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "فراشة الربيع الصفراء",
+    "style": "صيفي ورياضي",
+    "gender": "نسائي",
+    "hex": "#FDE047",
+    "summary": "فستان ديكسي صيفي + تاج زهور + عباد الشمس",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 24
+      },
+      {
+        "id": "hair_front-n_juneteenth2022blu3rav3nminitwists",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_back-n_juneteenth2022blu3rav3nminitwists",
+        "active_palette": 4
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 1
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 17
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 4
+      },
+      {
+        "id": "shirt-n_summerstapleagustdailyitems2024myrchdixiedress",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-f_greenfloralskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_socialmediaitemsapr2025sandals",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_mayflowercrownudc2024feiinefloralbraid",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_phones2025keychainsimplesunflower",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "نجم التزلج الشتوي",
+    "style": "صيفي ورياضي",
+    "gender": "رجالي",
+    "hex": "#FB923C",
+    "summary": "هودي دافئ + بنطال شتوي أزرق + نظارة تزلج برتقالية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-vip_f_01",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_back-vip_f_01",
+        "active_palette": 26
+      },
+      {
+        "id": "eye-m_21b",
+        "active_palette": 6
+      },
+      {
+        "id": "mouth-n_07",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 26
+      },
+      {
+        "id": "shirt-n_uglysweaterbubblegrab2020squarepatternsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_uglysweaterbubblegrab2020snowmanpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room22019slidesblack",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_2016snowboardgogglesorange",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_2016snowboardscarforange",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "بطلة الصالة الخضراء",
+    "style": "صيفي ورياضي",
+    "gender": "نسائي",
+    "hex": "#16A34A",
+    "summary": "قميص رياضي + شورت أخضر مريح + كوتشي رياضي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_front-n_2016teacherhair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_2016teacherhair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-f_12d",
+        "active_palette": 1
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 8
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_tracksuits2018tank",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_soccershop2018greenshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_peridotdailies2020peridotsneakers",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_stpatricksshop2021shamrockbeanie",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_stpatricksshop2021shamrockshake",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "طالب الأنمي المتميز",
+    "style": "فانتازيا وأنمي",
+    "gender": "رجالي",
+    "hex": "#1E40AF",
+    "summary": "شعر أنمي فوضوي + تنورة/بنطال أكاديمي + لوفر مدرسي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_front-n_juneteenth2024jbrionneafro",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_juneteenth2024jbrionneafro",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-m_30b",
+        "active_palette": 11
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 1
+      },
+      {
+        "id": "shirt-n_uglysweater2019hekomusweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_schoolreporterpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_fallbackcampaigngrabtwo2023cuteschoolloafers",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_2016teacherhalfrimglasses",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_room12019backpack",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "طالبة الأنمي الكاوايي",
+    "style": "فانتازيا وأنمي",
+    "gender": "نسائي",
+    "hex": "#DB2777",
+    "summary": "تنورة مطوية زرقاء + جوارب طويلة + بوب أنمي كستنائي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-n_animecollection2018haruhihair",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_back-n_animecollection2018haruhihair",
+        "active_palette": 3
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 31
+      },
+      {
+        "id": "mouth-n_leodailies19kittymouth",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_09",
+        "active_palette": 3
+      },
+      {
+        "id": "shirt-n_uglysweater2019camibeansweater",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_schoolbfoldskirtblue",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_poppianaspringcollectionudc2024smallshoesblue",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_dailyquestv22024whitestockings",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_matchateagrab2021matchapocky",
+        "active_palette": 0
+      },
+      {
+        "id": "blush-n_basic2018blush22",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "الساحر الأزرق الحكيم",
+    "style": "فانتازيا وأنمي",
+    "gender": "رجالي",
+    "hex": "#4338CA",
+    "summary": "رداء الساحر + بوط السحر + قناع وعين غامضة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-vip_n_01",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_back-vip_n_01",
+        "active_palette": 22
+      },
+      {
+        "id": "eye-n_julyskypass2022teenagewitcheye",
+        "active_palette": 12
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 33
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 22
+      },
+      {
+        "id": "shirt-n_wizardrobe",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_tightsweatpantsblack",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_wizardboots",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_wizardfacemask_1",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_pastelwitchskypass2022wand",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_aquamarinedailyreward2020aquamarinestones",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "حورية أتلانتس البحرية",
+    "style": "فانتازيا وأنمي",
+    "gender": "نسائي",
+    "hex": "#0D9488",
+    "summary": "وشوم أتلانتس + خياشيم ملونة + ريش وزمرد عائم",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 39
+      },
+      {
+        "id": "hair_front-n_gothatlantis2021malehair",
+        "active_palette": 7
+      },
+      {
+        "id": "hair_back-n_gothatlantis2021malehair",
+        "active_palette": 7
+      },
+      {
+        "id": "eye-n_aquariusdailiesaquamakeup",
+        "active_palette": 29
+      },
+      {
+        "id": "mouth-n_gothatlantis2021femmouth",
+        "active_palette": 49
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 7
+      },
+      {
+        "id": "shirt-n_swimwear2018tealbikinitop",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_gothatlantis2021gothskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_piscesdaily2019fishtailsneakers",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_mermaidcoreudcskypass2023hritemblobfish",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_aquamarinedailyreward2020aquamarinestones",
+        "active_palette": 0
+      },
+      {
+        "id": "tattoo-n_gothatlantis2021atlanteanmarks",
+        "active_palette": 0
+      },
+      {
+        "id": "blush-n_gothatlantis2021facetattoo",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "القطة السوداء اللطيفة",
+    "style": "فانتازيا وأنمي",
+    "gender": "للجنسين",
+    "hex": "#1F2937",
+    "summary": "بدلة القطة السوداء + آذان قطة بنية + ذيل ونظارة قطة",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_front-n_catcollection2018femalecathair",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_back-n_catcollection2018femalecathair",
+        "active_palette": 1
+      },
+      {
+        "id": "eye-f_12b",
+        "active_palette": 4
+      },
+      {
+        "id": "mouth-n_11",
+        "active_palette": 10
+      },
+      {
+        "id": "eyebrow-n_05",
+        "active_palette": 1
+      },
+      {
+        "id": "fullsuit-monsterbubblegrab2020cat",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_swimwear2018blackslides",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_subscribercontentrecolors2024catspikeearsbrownver",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_catcollection2018catsunglasses",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "أميـرة الجليد الياقوتية",
+    "style": "فانتازيا وأنمي",
+    "gender": "نسائي",
+    "hex": "#38BDF8",
+    "summary": "نظارة ندفة الثلج + هالة الياقوت + فستان سهرة أبيض",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_front-n_catcollection2018malecathair",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_back-n_catcollection2018malecathair",
+        "active_palette": 22
+      },
+      {
+        "id": "eye-f_brightblueaccenteyes",
+        "active_palette": 10
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 19
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 22
+      },
+      {
+        "id": "dress-f_teadress",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_littlemisery2026set1velvetshoeswhite",
+        "active_palette": 0
+      },
+      {
+        "id": "glasses-n_decemberskypass2021snowflakes",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_sapphiredailies2020seaheart",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_sapphiredailies2020sapphirestones",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "محارب التنين القرمزي",
+    "style": "فانتازيا وأنمي",
+    "gender": "رجالي",
+    "hex": "#B91C1C",
+    "summary": "جاكيت عام التنين + قرون ثور + قوس وسهام ذهبية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 4
+      },
+      {
+        "id": "hair_front-n_octhrsupport2024halfgrabshort",
+        "active_palette": 12
+      },
+      {
+        "id": "hair_back-n_octhrsupport2024halfgrabshort",
+        "active_palette": 12
+      },
+      {
+        "id": "eye-m_16b",
+        "active_palette": 15
+      },
+      {
+        "id": "mouth-n_13",
+        "active_palette": 0
+      },
+      {
+        "id": "eyebrow-n_28",
+        "active_palette": 12
+      },
+      {
+        "id": "shirt-n_subscribercontentrecolors2024cutecatmaleshirtredver",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_scorpiodailies2019redcargos",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_timberootslightblack",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_lunarnewyearaltics2024dragonjacket",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_sagdailies2019arrow",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_sagdailies2019arrows",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "مهرج الكرنفال السعيد",
+    "style": "فانتازيا وأنمي",
+    "gender": "للجنسين",
+    "hex": "#F59E0B",
+    "summary": "حواجب مسرحية + قناع احتفالي + صولجان الكرنفال",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-vip_f_05",
+        "active_palette": 26
+      },
+      {
+        "id": "hair_back-vip_f_05",
+        "active_palette": 26
+      },
+      {
+        "id": "eye-m_30b",
+        "active_palette": 13
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_17",
+        "active_palette": 26
+      },
+      {
+        "id": "shirt-n_uglysweater2019kotaspicesweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_septemberdailies2017yelloworangestripepants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_pineapplegrab2021checkeredsneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_martigras2017beads",
+        "active_palette": 0
+      },
+      {
+        "id": "handbag-n_martigras2017jesterstaff",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "المقنع السري في الغابة",
+    "style": "فانتازيا وأنمي",
+    "gender": "رجالي",
+    "hex": "#15803D",
+    "summary": "قبعة ثعلب الغابة + تنسيق غابات شتوي + عيون ذهبية",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 25
+      },
+      {
+        "id": "hair_front-n_swampcoreskypass2022maschair",
+        "active_palette": 3
+      },
+      {
+        "id": "hair_back-n_swampcoreskypass2022maschair",
+        "active_palette": 3
+      },
+      {
+        "id": "eye-m_20b",
+        "active_palette": 4
+      },
+      {
+        "id": "mouth-n_19",
+        "active_palette": 5
+      },
+      {
+        "id": "eyebrow-n_24",
+        "active_palette": 3
+      },
+      {
+        "id": "shirt-n_uglysweater2019growthsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_sweater2016forestknitpants",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_timberootslightbrown",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_septemberdailies2017foxhood_1",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_aprilscavengerhunt2021foxy",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "النجم الكوري الحديث",
+    "style": "فانتازيا وأنمي",
+    "gender": "رجالي",
+    "hex": "#6366F1",
+    "summary": "قميص كوري مخطط + قناع HR الكوري + حلق وأقراط",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 1
+      },
+      {
+        "id": "hair_front-n_demonacademiaskypass2022demonshorthair",
+        "active_palette": 11
+      },
+      {
+        "id": "hair_back-n_demonacademiaskypass2022demonshorthair",
+        "active_palette": 11
+      },
+      {
+        "id": "eye-m_06d",
+        "active_palette": 7
+      },
+      {
+        "id": "mouth-n_21",
+        "active_palette": 21
+      },
+      {
+        "id": "eyebrow-n_dailyquest2024cutbrows",
+        "active_palette": 11
+      },
+      {
+        "id": "shirt-novemberdailies2021blackoversizedsweater",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-novemberdailies2021blackbaggyjeans",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_room32019chunkysneaks",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_septskypass2021piercedcap_1",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_septskypass2021facemask_1",
+        "active_palette": 0
+      },
+      {
+        "id": "earrings-n_diamonddailies2020earring",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "ملاك السماء البيضاء",
+    "style": "فانتازيا وأنمي",
+    "gender": "نسائي",
+    "hex": "#F8FAFC",
+    "summary": "توب أبيض ناصع + تنورة غيوم + حذاء أجنحة الملاك",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 0
+      },
+      {
+        "id": "hair_front-vipnew3_f_02",
+        "active_palette": 22
+      },
+      {
+        "id": "hair_back-vipnew3_f_02",
+        "active_palette": 22
+      },
+      {
+        "id": "eye-f_15b",
+        "active_palette": 0
+      },
+      {
+        "id": "mouth-f_01",
+        "active_palette": 29
+      },
+      {
+        "id": "eyebrow-n_octhrsupport2024brashedbrows",
+        "active_palette": 22
+      },
+      {
+        "id": "shirt-n_whiteneontank",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_dailyfallcasualskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_offdutyangels2026set1angelshoesblack",
+        "active_palette": 0
+      },
+      {
+        "id": "sock-n_dailyquestv22024whitestockings",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_wingsofash2026set2mothantennawhite",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_janskypassCozy2022cozystringlights",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "نجمة الأعياد الشتوية",
+    "style": "فانتازيا وأنمي",
+    "gender": "نسائي",
+    "hex": "#DC2626",
+    "summary": "سويتر شتوي بالفيونكة + أضواء كوزي + وشاح احتفالي",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 23
+      },
+      {
+        "id": "hair_front-vipnew3_f_01",
+        "active_palette": 2
+      },
+      {
+        "id": "hair_back-vipnew3_f_01",
+        "active_palette": 2
+      },
+      {
+        "id": "eye-f_09b",
+        "active_palette": 1
+      },
+      {
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "active_palette": 18
+      },
+      {
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "active_palette": 2
+      },
+      {
+        "id": "shirt-n_toygift2017giftsweatergreenred",
+        "active_palette": 0
+      },
+      {
+        "id": "skirt-n_sweater2016giftbowskirt",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_xmassalescollection2020fuzzyreindeer",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_xmassalescollection2020scarf",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_janskypassCozy2022cozystringlights",
+        "active_palette": 0
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "أسطورة المجرة الذهبية",
+    "style": "فانتازيا وأنمي",
+    "gender": "للجنسين",
+    "hex": "#F59E0B",
+    "summary": "كورسيه احتفالي + شارة نجمة + هالة الماس ومفاجآت",
+    "items": [
+      {
+        "id": "body-flesh",
+        "active_palette": 27
+      },
+      {
+        "id": "hair_front-m_35",
+        "active_palette": 83
+      },
+      {
+        "id": "hair_back-m_35",
+        "active_palette": 83
+      },
+      {
+        "id": "eye-n_basic2018goldshadow",
+        "active_palette": 4
+      },
+      {
+        "id": "mouth-f_03",
+        "active_palette": 25
+      },
+      {
+        "id": "eyebrow-n_30",
+        "active_palette": 83
+      },
+      {
+        "id": "shirt-n_weddingbubblegrab2022whiteblazercorsetslim",
+        "active_palette": 0
+      },
+      {
+        "id": "pants-n_skypassnov2021royalshorts",
+        "active_palette": 0
+      },
+      {
+        "id": "shoes-n_skypassnov2021royalplatforms",
+        "active_palette": 0
+      },
+      {
+        "id": "hat-n_scanengerhunt2020shinycrown_1",
+        "active_palette": 0
+      },
+      {
+        "id": "necklace-n_seasonpass2026set3giftsnecklace",
+        "active_palette": 0
+      },
+      {
+        "id": "bag-n_diamonddailies2020diamondaura",
+        "active_palette": 0
+      }
+    ]
+  }
+]

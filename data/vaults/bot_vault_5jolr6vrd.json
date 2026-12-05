@@ -1,0 +1,1961 @@
+{
+  "welcomes": [
+    "<#ffd700> Q.10 وصل الاونر القطري 😎 ⚠️"
+  ],
+  "welcome_enabled": true,
+  "welcome_color": "#f59e0b",
+  "goodbyes": [
+    "<#E6CCFF>𝑮<#D9B3FF>𝒐<#CC99FF>𝒐<#BF80FF>𝒅<#B366FF>𝒃<#A64DFF>𝒚<#9933FF>𝒆 <#8C1AFF>𝑼<#8000FF>𝒔<#7300E6>𝒆<#6600CC>𝒓 @username"
+  ],
+  "goodbyes_enabled": true,
+  "goodbye_color": "#ec4899",
+  "periodic_messages": [
+    "أهلاً بكم جميعاً في غرفتنا! استمتعوا بوقتكم 🌟",
+    "هل تبحث عن متعة؟ اكتب 'لو خيروك' أو 'ابدا' لبدء المسابقة التفاعلية! 🎮"
+  ],
+  "periodic_messages_enabled": false,
+  "periodic_interval_minutes": 4,
+  "periodic_interval": 240000,
+  "periodic_color": "#06b6d4",
+  "warp_points": {
+    "VIP": {
+      "x": 8.5,
+      "y": 19.25,
+      "z": 27.010000228882,
+      "facing": "FrontRight"
+    },
+    "vip": {
+      "x": 8.5,
+      "y": 19.25,
+      "z": 27.010000228882,
+      "facing": "FrontRight"
+    },
+    "vip1": {
+      "x": 8.5,
+      "y": 19.25,
+      "z": 27.010000228882,
+      "facing": "FrontRight"
+    },
+    "فل": {
+      "x": 11.007071495056,
+      "y": 0.25,
+      "z": 21.507070541382,
+      "perm": "روم",
+      "facing": "FrontLeft"
+    },
+    "@q.10": {
+      "x": 6.0001997947693,
+      "y": 0,
+      "z": 27.509998321533,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "vip 1": {
+      "x": 8.5,
+      "y": 19.25,
+      "z": 27.010000228882,
+      "facing": "FrontRight"
+    },
+    "بوت": {
+      "x": 11,
+      "y": 0.25,
+      "z": 29.489999771118,
+      "perm": "a",
+      "facing": "BackLeft"
+    },
+    "تحت": {
+      "x": 6.5100002288818,
+      "y": 0,
+      "z": 18.5,
+      "facing": "FrontLeft",
+      "perm": "a"
+    },
+    "سجن": {
+      "x": 3.507071018219,
+      "y": 1,
+      "z": 20.507070541382,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "فوق": {
+      "x": 15.557224273682,
+      "y": 8.5,
+      "z": 27.202583312988,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "@saudi_1": {
+      "x": 6.0001997947693,
+      "y": 0,
+      "z": 27.509998321533,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "تجمع": {
+      "x": 3.3752555847168,
+      "y": 0,
+      "z": 25.910270690918,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "تحت 1": {
+      "x": 11.492928504944,
+      "y": 0.25,
+      "z": 1.007071018219,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "جلسه": {
+      "x": 16.992929458618,
+      "y": 8.5,
+      "z": 24.507070541382,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "فوقق": {
+      "x": 15.706947326660156,
+      "y": 19,
+      "z": 13.003040313720703,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "قعده": {
+      "x": 16.270877838134766,
+      "y": 8.5,
+      "z": 3.3328475952148438,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "كوفي": {
+      "x": 8.308685302734375,
+      "y": 8.734542846679688,
+      "z": 26.0000057220459,
+      "facing": "BackLeft",
+      "perm": "a"
+    },
+    "مجلس": {
+      "x": 16.425376892089844,
+      "y": 8.5,
+      "z": 2.634754180908203,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "كراسي": {
+      "x": 6.507071018219,
+      "y": 0,
+      "z": 22.492929458618,
+      "perm": "a",
+      "facing": "BackLeft"
+    },
+    "الة سحب": {
+      "x": 15.992928504944,
+      "y": 0,
+      "z": 2.507071018219,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "سجن هنا": {
+      "x": 8.5069990158081,
+      "y": 0,
+      "z": 21.00714302063,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "فوق ثاني": {
+      "x": 15.102252960205078,
+      "y": 8.5,
+      "z": 14.378948211669922,
+      "perm": "a",
+      "facing": "FrontRight"
+    },
+    "مجلس بنات": {
+      "x": 9.479270935058594,
+      "y": 8.75,
+      "z": 26.57455062866211,
+      "perm": "a",
+      "facing": "BackRight"
+    },
+    "وزير خليفة": {
+      "x": 17.334257125854,
+      "y": 15.75,
+      "z": 29.474769592285,
+      "perm": "a",
+      "facing": "BackRight"
+    },
+    "منطقة admin": {
+      "x": 15.492540359497,
+      "y": 26.25,
+      "z": 26.5,
+      "facing": "FrontLeft",
+      "perm": "a"
+    },
+    "q.10": {
+      "x": 7.5,
+      "y": 19.25,
+      "z": 26.989999771118,
+      "facing": "BackLeft",
+      "perm": "a"
+    },
+    "tree": {
+      "x": 6.3918418884277,
+      "y": 8.75,
+      "z": 26.449237823486,
+      "facing": "BackLeft",
+      "perm": "a"
+    }
+  },
+  "vip_zones": {
+    "1": {
+      "num": "1",
+      "name": "vip 1",
+      "x": 8.5,
+      "y": 19.25,
+      "z": 27.010000228882,
+      "facing": "FrontRight",
+      "createdAt": 1795895996715,
+      "createdBy": "Q.10"
+    }
+  },
+  "custom_dance_zones": [
+    {
+      "x": 2.507071018219,
+      "y": 0,
+      "z": 25.992929458618,
+      "isBox": false,
+      "radius": 1.5,
+      "isFloorWide": false
+    },
+    {
+      "x": 3.4900000095367,
+      "y": 0.25,
+      "z": 0.5,
+      "isBox": false,
+      "radius": 1.2,
+      "isFloorWide": false
+    },
+    {
+      "x": 3.5070004463196,
+      "y": 0,
+      "z": 25.507141113281,
+      "isBox": false,
+      "radius": 1.2,
+      "isFloorWide": false
+    },
+    {
+      "x": 9.630020141601562,
+      "y": 0,
+      "z": 22.967037200927734,
+      "isBox": false,
+      "radius": 1.2,
+      "isFloorWide": false
+    },
+    {
+      "x": 10.992928504944,
+      "y": 0.25,
+      "z": 29.492929458618,
+      "isBox": false,
+      "radius": 1.2,
+      "isFloorWide": false
+    },
+    {
+      "x": 9.2543869018555,
+      "y": 0,
+      "z": 21.091724395752,
+      "radius": 1.2,
+      "isFloorWide": false,
+      "isBox": false
+    },
+    {
+      "x": 7.5,
+      "y": 19.25,
+      "z": 26.989999771118,
+      "radius": 1.2,
+      "isFloorWide": false,
+      "isBox": false
+    },
+    {
+      "x": 13.788650512695312,
+      "y": 0,
+      "z": 20.64061737060547,
+      "radius": 1.2,
+      "isFloorWide": false,
+      "isBox": false
+    },
+    {
+      "x": 5.154335021972656,
+      "y": 0,
+      "z": 22.65041732788086,
+      "radius": 1.2,
+      "isFloorWide": false,
+      "isBox": false
+    }
+  ],
+  "stop_dance_spots": [
+    {
+      "x": 9.506667137146,
+      "y": 0.003333380445838,
+      "z": 19.506666183472,
+      "radius": 2
+    }
+  ],
+  "dance_furniture": [],
+  "elevators": [
+    {
+      "x": 10.5,
+      "y": 0.25,
+      "z": 26.510000228882,
+      "name": "طابق_الاول",
+      "facing": "FrontRight"
+    }
+  ],
+  "fetch_shortcuts": {},
+  "auto_kick_enabled": true,
+  "auto_kick_list": {},
+  "roles": {
+    "3.cd": "admin",
+    "q.10": "admin",
+    "un222": "admin",
+    "saudi_1": "admin",
+    "omar___p": "admin",
+    "l.o.t.u.s": "admin",
+    "www.highrise.net": "secondary_admin",
+    "61097ed83a96959592d3bd11": "admin",
+    "668b903869f49cc5e3010563": "secondary_admin",
+    "671749fc754fb547c420ee93": "admin",
+    "6739273a3b9e86b3e1d1f170": "admin",
+    "6ace47837526f6c67aaefdd1": "admin"
+  },
+  "secondary_admins": {
+    "www.highrise.net": {
+      "role": "room_owner",
+      "userId": "668b903869f49cc5e3010563",
+      "addedAt": "2026-11-27T22:51:32.203Z",
+      "addedBy": "Room Owner Auto Assignment",
+      "idOrName": "www.highrise.net"
+    }
+  },
+  "vips": {},
+  "vip_floor_only": {
+    "q.10": {
+      "username": "q.10",
+      "userId": null,
+      "grantedBy": "www.highrise.net",
+      "grantedAt": 1795892995136,
+      "floorOnly": true
+    },
+    "y0mn": {
+      "userId": "6801e751dccf84f8fcfa1bb2",
+      "username": "y0mn",
+      "floorOnly": true,
+      "grantedAt": 1795825565250,
+      "grantedBy": "Q.10"
+    },
+    "un222": {
+      "userId": "6ace84e75dbfb47ca32af189",
+      "username": "un222",
+      "floorOnly": true,
+      "grantedAt": 1795820680699,
+      "grantedBy": "Q.10"
+    },
+    "myr_75": {
+      "userId": "6b063159d0b07c25a4b2d8b6",
+      "username": "myr_75",
+      "floorOnly": true,
+      "grantedAt": 1795830220752,
+      "grantedBy": "Q.10"
+    },
+    "s._974": {
+      "userId": "6b0979609ef90a31a4115f4c",
+      "username": "s._974",
+      "floorOnly": true,
+      "grantedAt": 1795830225250,
+      "grantedBy": "Q.10"
+    },
+    "al_non_": {
+      "userId": "66d6f4ab711cd2331b57286e",
+      "username": "al_non_",
+      "floorOnly": true,
+      "grantedAt": 1795849532194,
+      "grantedBy": "Q.10"
+    },
+    "saudi_1": {
+      "userId": "6739273a3b9e86b3e1d1f170",
+      "username": "saudi_1",
+      "floorOnly": true,
+      "grantedAt": 1795820655200,
+      "grantedBy": "Q.10"
+    },
+    "omar___p": {
+      "userId": "671749fc754fb547c420ee93",
+      "username": "omar___p",
+      "floorOnly": true,
+      "grantedAt": 1795855018713,
+      "grantedBy": "Q.10"
+    },
+    "l.o.t.u.s": {
+      "userId": "66d0680767e6e6bd08f64bf4",
+      "username": "l.o.t.u.s",
+      "floorOnly": true,
+      "grantedAt": 1795823089751,
+      "grantedBy": "www.highrise.net"
+    },
+    "x._nikku_.x": {
+      "userId": "651c78b8ae8e8b989da3896a",
+      "username": "x._nikku_.x",
+      "floorOnly": true,
+      "grantedAt": 1795823023755,
+      "grantedBy": "www.highrise.net"
+    },
+    "651c78b8ae8e8b989da3896a": {
+      "userId": "651c78b8ae8e8b989da3896a",
+      "username": "x._nikku_.x",
+      "floorOnly": true,
+      "grantedAt": 1795823023755,
+      "grantedBy": "www.highrise.net"
+    },
+    "66d0680767e6e6bd08f64bf4": {
+      "userId": "66d0680767e6e6bd08f64bf4",
+      "username": "l.o.t.u.s",
+      "floorOnly": true,
+      "grantedAt": 1795823089751,
+      "grantedBy": "www.highrise.net"
+    },
+    "66d6f4ab711cd2331b57286e": {
+      "userId": "66d6f4ab711cd2331b57286e",
+      "username": "al_non_",
+      "floorOnly": true,
+      "grantedAt": 1795849532194,
+      "grantedBy": "Q.10"
+    },
+    "671749fc754fb547c420ee93": {
+      "userId": "671749fc754fb547c420ee93",
+      "username": "omar___p",
+      "floorOnly": true,
+      "grantedAt": 1795855018713,
+      "grantedBy": "Q.10"
+    },
+    "6739273a3b9e86b3e1d1f170": {
+      "userId": "6739273a3b9e86b3e1d1f170",
+      "username": "saudi_1",
+      "floorOnly": true,
+      "grantedAt": 1795820655200,
+      "grantedBy": "Q.10"
+    },
+    "6801e751dccf84f8fcfa1bb2": {
+      "userId": "6801e751dccf84f8fcfa1bb2",
+      "username": "y0mn",
+      "floorOnly": true,
+      "grantedAt": 1795825565250,
+      "grantedBy": "Q.10"
+    },
+    "6ace84e75dbfb47ca32af189": {
+      "userId": "6ace84e75dbfb47ca32af189",
+      "username": "un222",
+      "floorOnly": true,
+      "grantedAt": 1795820680699,
+      "grantedBy": "Q.10"
+    },
+    "6b063159d0b07c25a4b2d8b6": {
+      "userId": "6b063159d0b07c25a4b2d8b6",
+      "username": "myr_75",
+      "floorOnly": true,
+      "grantedAt": 1795830220752,
+      "grantedBy": "Q.10"
+    },
+    "6b0979609ef90a31a4115f4c": {
+      "userId": "6b0979609ef90a31a4115f4c",
+      "username": "s._974",
+      "floorOnly": true,
+      "grantedAt": 1795830225250,
+      "grantedBy": "Q.10"
+    }
+  },
+  "admins": {
+    "3.cd": true,
+    "q.10": true,
+    "un222": true,
+    "saudi_1": true,
+    "omar___p": true,
+    "l.o.t.u.s": true,
+    "61097ed83a96959592d3bd11": true,
+    "671749fc754fb547c420ee93": true,
+    "6739273a3b9e86b3e1d1f170": true,
+    "6ace47837526f6c67aaefdd1": true
+  },
+  "revoked_admins": {
+    "psp_1": {
+      "time": 1795828671253,
+      "userId": "6ade54c33af0d7b9129ba609",
+      "username": "psp_1",
+      "revokedBy": "www.highrise.net"
+    },
+    "6ade54c33af0d7b9129ba609": {
+      "time": 1795828671253,
+      "userId": "6ade54c33af0d7b9129ba609",
+      "username": "psp_1",
+      "revokedBy": "www.highrise.net"
+    }
+  },
+  "room_moderators": {
+    "q.10": {
+      "userId": "61097ed83a96959592d3bd11",
+      "username": "q.10",
+      "detectedAt": 1795819919318
+    },
+    "un222": {
+      "userId": "6ace84e75dbfb47ca32af189",
+      "username": "un222",
+      "detectedAt": 1795819886426
+    },
+    "saudi_1": {
+      "userId": "6739273a3b9e86b3e1d1f170",
+      "username": "saudi_1",
+      "detectedAt": 1795819886546
+    },
+    "omar___p": {
+      "userId": "671749fc754fb547c420ee93",
+      "username": "omar___p",
+      "detectedAt": 1795819886906
+    },
+    "l.o.t.u.s": {
+      "userId": "66d0680767e6e6bd08f64bf4",
+      "username": "l.o.t.u.s",
+      "detectedAt": 1795819886316
+    }
+  },
+  "room_owner_id": "668b903869f49cc5e3010563",
+  "room_owner_username": "www.highrise.net",
+  "custom_emotes": {
+    "1": "https://high.rs/item?id=emote-snake&type=emote",
+    "2": "https://high.rs/item?id=emote-heartshape&type=emote",
+    "3": "https://high.rs/item?id=emote-heartfingers&type=emote",
+    "4": "https://high.rs/item?id=emote-hug&type=emote",
+    "5": "https://high.rs/item?id=emoji-eyeroll&type=emote",
+    "6": "https://high.rs/item?id=emote-float&type=emote",
+    "7": "https://high.rs/item?id=emote-embarrassed&type=emote",
+    "8": "https://high.rs/item?id=emote-telekinesis&type=emote",
+    "9": "https://high.rs/item?id=dance-sexy&type=emote",
+    "10": "https://high.rs/item?id=idle-fighter&type=emote",
+    "11": "https://high.rs/item?id=emote-puppet&type=emote",
+    "12": "https://high.rs/item?id=dance-pinguin&type=emote",
+    "13": "https://high.rs/item?id=dance-creepypuppet&type=emote",
+    "14": "https://high.rs/item?id=emote-maniac&type=emote",
+    "15": "https://high.rs/item?id=emote-sleigh&type=emote",
+    "16": "https://high.rs/item?id=emote-energyball&type=emote",
+    "17": "https://high.rs/item?id=idle_singing&type=emote",
+    "18": "https://high.rs/item?id=emote-cute&type=emote",
+    "19": "https://high.rs/item?id=emote-frog&type=emote",
+    "20": "https://high.rs/item?id=dance-tiktok9&type=emote",
+    "21": "https://high.rs/item?id=dance-weird&type=emote",
+    "22": "https://high.rs/item?id=emote-pose7&type=emote",
+    "23": "https://high.rs/item?id=dance-tiktok10&type=emote",
+    "24": "https://high.rs/item?id=emote-pose8&type=emote",
+    "25": "https://high.rs/item?id=idle-dance-casual&type=emote",
+    "26": "https://high.rs/item?id=emote-pose3&type=emote",
+    "27": "https://high.rs/item?id=emote-pose1&type=emote",
+    "28": "https://high.rs/item?id=emote-pose5&type=emote",
+    "29": "https://high.rs/item?id=emote-cutey&type=emote",
+    "30": "https://high.rs/item?id=emote-zombierun&type=emote",
+    "31": "https://high.rs/item?id=emote-punkguitar&type=emote",
+    "32": "https://high.rs/item?id=emote-fashionista&type=emote",
+    "33": "https://high.rs/item?id=emote-gravity&type=emote",
+    "34": "https://high.rs/item?id=dance-wrong&type=emote",
+    "35": "https://high.rs/item?id=dance-icecream&type=emote",
+    "36": "https://high.rs/item?id=idle-uwu&type=emote",
+    "37": "https://high.rs/item?id=idle-dance-tiktok4&type=emote",
+    "38": "https://high.rs/item?id=dance-anime&type=emote",
+    "39": "https://high.rs/item?id=emote-shy2&type=emote",
+    "40": "https://high.rs/item?id=dance-kawai&type=emote",
+    "41": "https://high.rs/item?id=idle-wild&type=emote",
+    "42": "https://high.rs/item?id=emote-pose6&type=emote",
+    "43": "https://high.rs/item?id=emote-iceskating&type=emote",
+    "44": "https://high.rs/item?id=emote-celebrationstep&type=emote",
+    "45": "https://high.rs/item?id=emote-creepycute&type=emote",
+    "46": "https://high.rs/item?id=emote-pose10&type=emote",
+    "47": "https://high.rs/item?id=emote-frustrated&type=emote",
+    "48": "https://high.rs/item?id=sit-relaxed&type=emote",
+    "49": "https://high.rs/item?id=sit-open&type=emote",
+    "50": "https://high.rs/item?id=emote-slap&type=emote",
+    "51": "https://high.rs/item?id=emote-stargaze&type=emote",
+    "52": "https://high.rs/item?id=emote-boxer&type=emote",
+    "53": "https://high.rs/item?id=emote-headblowup&type=emote",
+    "54": "https://high.rs/item?id=emote-shrink&type=emote",
+    "55": "https://high.rs/item?id=idle-dance-tiktok7&type=emote",
+    "56": "https://high.rs/item?id=emote-pose9&type=emote",
+    "57": "https://high.rs/item?id=emote-teleporting&type=emote",
+    "58": "https://high.rs/item?id=idle-guitar&type=emote",
+    "59": "https://high.rs/item?id=dance-touch&type=emote",
+    "60": "https://high.rs/item?id=emote-gift&type=emote",
+    "61": "https://high.rs/item?id=dance-employee&type=emote",
+    "62": "https://high.rs/item?id=dance-tiktok11&type=emote",
+    "63": "https://high.rs/item?id=emote-kissing&type=emote",
+    "64": "https://high.rs/item?id=emote-cutesalute&type=emote",
+    "65": "https://high.rs/item?id=emote-salute&type=emote",
+    "66": "https://high.rs/item?id=emote-fail3&type=emote",
+    "67": "https://high.rs/item?id=idle_tough&type=emote",
+    "68": "https://high.rs/item?id=emote-theatrical-test&type=emote",
+    "69": "https://high.rs/item?id=run-vertical&type=emote",
+    "70": "https://high.rs/item?id=walk-vertical&type=emote",
+    "71": "https://high.rs/item?id=emote-receive-disappointed&type=emote",
+    "72": "https://high.rs/item?id=emote-confused2&type=emote",
+    "73": "https://high.rs/item?id=mining-mine&type=emote",
+    "74": "https://high.rs/item?id=mining-fail&type=emote",
+    "75": "https://high.rs/item?id=mining-success&type=emote",
+    "76": "https://high.rs/item?id=fishing-pull&type=emote",
+    "77": "https://high.rs/item?id=fishing-idle&type=emote",
+    "78": "https://high.rs/item?id=fishing-pull-small&type=emote",
+    "79": "https://high.rs/item?id=fishing-cast&type=emote",
+    "80": "https://high.rs/item?id=dance-hipshake&type=emote",
+    "81": "https://high.rs/item?id=dance-fruity&type=emote",
+    "82": "https://high.rs/item?id=dance-tiktok14&type=emote",
+    "83": "https://high.rs/item?id=dance-cheerleader&type=emote",
+    "84": "https://high.rs/item?id=emote-looping&type=emote",
+    "85": "https://high.rs/item?id=idle-floating&type=emote",
+    "86": "https://high.rs/item?id=emote-howl&type=emote",
+    "87": "https://high.rs/item?id=dance-wild&type=emote",
+    "88": "https://high.rs/item?id=idle-howl&type=emote",
+    "89": "https://high.rs/item?id=emote-trampoline&type=emote",
+    "90": "https://high.rs/item?id=emote-stargazer&type=emote",
+    "91": "https://high.rs/item?id=emote-launch&type=emote",
+    "92": "https://high.rs/item?id=emote-holding-hot-cocoa&type=emote",
+    "93": "https://high.rs/item?id=emote-mittens&type=emote",
+    "94": "https://high.rs/item?id=emote-pose-stand1&type=emote",
+    "95": "https://high.rs/item?id=emote-pose-sit&type=emote",
+    "96": "https://high.rs/item?id=emote-pose-goth1&type=emote",
+    "97": "https://high.rs/item?id=emote-pose-goth2&type=emote",
+    "98": "https://high.rs/item?id=emote-bloomify-pose1&type=emote",
+    "99": "https://high.rs/item?id=emote-pose-goth3&type=emote",
+    "100": "https://high.rs/item?id=emote-bloomify-pose2&type=emote",
+    "101": "https://high.rs/item?id=emote-bloomify-pose3&type=emote",
+    "102": "https://high.rs/item?id=emote-sugarbite-pose2&type=emote",
+    "103": "https://high.rs/item?id=emote-sugarbite-pose1&type=emote",
+    "104": "https://high.rs/item?id=emote-sugarbite-pose3&type=emote",
+    "105": "https://high.rs/item?id=emote-punkandlaces-pose1&type=emote",
+    "106": "https://high.rs/item?id=emote-punkandlaces-pose3&type=emote",
+    "107": "https://high.rs/item?id=emote-punkandlaces-pose2&type=emote",
+    "108": "https://high.rs/item?id=emote-offdutyangels-backoff&type=emote",
+    "109": "https://high.rs/item?id=emote-offdutyangels-comehere&type=emote",
+    "110": "https://high.rs/item?id=emote-collab-celebrate-right&type=emote",
+    "111": "https://high.rs/item?id=emote-kawaiipose&type=emote",
+    "112": "https://high.rs/item?id=emote-shy&type=emote",
+    "113": "https://high.rs/item?id=emote-tired&type=emote",
+    "114": "https://high.rs/item?id=emote-celebrate&type=emote",
+    "115": "https://high.rs/item?id=emote-kissing-bound&type=emote",
+    "116": "https://high.rs/item?id=emote-coolguy&type=emote",
+    "117": "https://high.rs/item?id=emote-rifle-throw&type=emote",
+    "118": "https://high.rs/item?id=emote-swing-net-3&type=emote",
+    "119": "https://high.rs/item?id=emote-swing-sneak-Idle&type=emote",
+    "120": "https://high.rs/item?id=emote-swing-celebrate&type=emote",
+    "121": "https://high.rs/item?id=emote-swing-net-2&type=emote",
+    "122": "https://high.rs/item?id=sit-idle-sleep&type=emote",
+    "123": "https://high.rs/item?id=emote-swing-net&type=emote",
+    "124": "https://high.rs/item?id=emote-yoga-treePose&type=emote",
+    "125": "https://high.rs/item?id=emote-yoga-warrior2&type=emote",
+    "126": "https://high.rs/item?id=emote-pose-stand2&type=emote",
+    "127": "https://high.rs/item?id=emote-yoga-warrior3&type=emote",
+    "128": "https://high.rs/item?id=emote-rainstruck-fail&type=emote",
+    "129": "https://high.rs/item?id=emote-rainstruck-success&type=emote",
+    "130": "https://high.rs/item?id=emote-sixseven&type=emote",
+    "131": "https://high.rs/item?id=emote-meditate-idle&type=emote",
+    "132": "https://high.rs/item?id=emote-scuba-dance&type=emote",
+    "133": "https://high.rs/item?id=emote-wink-star&type=emote",
+    "134": "https://high.rs/item?id=emote-solo-pumpkindance-left&type=emote",
+    "135": "https://high.rs/item?id=emote-cloud-idle&type=emote",
+    "136": "https://high.rs/item?id=emote-collab-pumpkindance-left&type=emote",
+    "137": "https://high.rs/item?id=emote-jumpscared1&type=emote",
+    "138": "https://high.rs/item?id=emote-jumpscared3&type=emote",
+    "139": "https://high.rs/item?id=emote-jumpscared2&type=emote",
+    "140": "https://high.rs/item?id=emote-summoning&type=emote",
+    "141": "https://high.rs/item?id=idle_zombie&type=emote",
+    "142": "https://high.rs/item?id=idle_layingdown&type=emote",
+    "143": "https://high.rs/item?id=idle_layingdown2&type=emote",
+    "144": "https://high.rs/item?id=idle-sleep&type=emote",
+    "145": "https://high.rs/item?id=idle-sad&type=emote",
+    "146": "https://high.rs/item?id=idle-loop-tired&type=emote",
+    "147": "https://high.rs/item?id=idle-posh&type=emote",
+    "148": "https://high.rs/item?id=idle-loop-tapdance&type=emote",
+    "149": "https://high.rs/item?id=idle-loop-sitfloor&type=emote",
+    "150": "https://high.rs/item?id=idle-loop-sad&type=emote",
+    "151": "https://high.rs/item?id=idle-loop-shy&type=emote",
+    "152": "https://high.rs/item?id=idle-loop-happy&type=emote",
+    "153": "https://high.rs/item?id=idle-loop-annoyed&type=emote",
+    "154": "https://high.rs/item?id=idle-lookup&type=emote",
+    "155": "https://high.rs/item?id=idle-loop-aerobics&type=emote",
+    "156": "https://high.rs/item?id=idle-hero&type=emote",
+    "157": "https://high.rs/item?id=idle-floorsleeping2&type=emote",
+    "158": "https://high.rs/item?id=idle-dance-headbobbing&type=emote",
+    "159": "https://high.rs/item?id=idle-floorsleeping&type=emote",
+    "160": "https://high.rs/item?id=idle-angry&type=emote",
+    "161": "https://high.rs/item?id=emote-afk-idle&type=emote",
+    "162": "https://high.rs/item?id=emote-sicklycute-sing-slow&type=emote",
+    "163": "https://high.rs/item?id=emote-sicklycute-sing-fast&type=emote",
+    "164": "https://high.rs/item?id=emote-yes&type=emote",
+    "165": "https://high.rs/item?id=emote-wings&type=emote",
+    "166": "https://high.rs/item?id=emote-think&type=emote",
+    "167": "https://high.rs/item?id=emote-wave&type=emote",
+    "168": "https://high.rs/item?id=emote-theatrical&type=emote",
+    "169": "https://high.rs/item?id=emote-tapdance&type=emote",
+    "170": "https://high.rs/item?id=emote-superpunch&type=emote",
+    "171": "https://high.rs/item?id=emote-superrun&type=emote",
+    "172": "https://high.rs/item?id=emote-sumo&type=emote",
+    "173": "https://high.rs/item?id=emote-suckthumb&type=emote",
+    "174": "https://high.rs/item?id=emote-snowball&type=emote",
+    "175": "https://high.rs/item?id=emote-splitsdrop&type=emote",
+    "176": "https://high.rs/item?id=emote-snowangel&type=emote",
+    "177": "https://high.rs/item?id=emote-secrethandshake&type=emote",
+    "178": "https://high.rs/item?id=emote-ropepull&type=emote",
+    "179": "https://high.rs/item?id=emote-sad&type=emote",
+    "180": "https://high.rs/item?id=emote-roll&type=emote",
+    "181": "https://high.rs/item?id=emote-rofl&type=emote",
+    "182": "https://high.rs/item?id=emote-rainbow&type=emote",
+    "183": "https://high.rs/item?id=emote-robot&type=emote",
+    "184": "https://high.rs/item?id=emote-proposing&type=emote",
+    "185": "https://high.rs/item?id=emote-peekaboo&type=emote",
+    "186": "https://high.rs/item?id=emote-panic&type=emote",
+    "187": "https://high.rs/item?id=emote-peace&type=emote",
+    "188": "https://high.rs/item?id=emote-no&type=emote",
+    "189": "https://high.rs/item?id=emote-ninjarun&type=emote",
+    "190": "https://high.rs/item?id=emote-monster_fail&type=emote",
+    "191": "https://high.rs/item?id=emote-nightfever&type=emote",
+    "192": "https://high.rs/item?id=emote-model&type=emote",
+    "193": "https://high.rs/item?id=emote-modelwalk&type=emote",
+    "194": "https://high.rs/item?id=emote-laughing2&type=emote",
+    "195": "https://high.rs/item?id=emote-levelup&type=emote",
+    "196": "https://high.rs/item?id=emote-laughing&type=emote",
+    "197": "https://high.rs/item?id=emote-kiss&type=emote",
+    "198": "https://high.rs/item?id=emote-jumpb&type=emote",
+    "199": "https://high.rs/item?id=emote-kicking&type=emote",
+    "200": "https://high.rs/item?id=emote-judochop&type=emote",
+    "201": "https://high.rs/item?id=emote-jetpack&type=emote",
+    "202": "https://high.rs/item?id=emote-hot&type=emote",
+    "203": "https://high.rs/item?id=emote-hugyourself&type=emote",
+    "204": "https://high.rs/item?id=emote-hello&type=emote",
+    "205": "https://high.rs/item?id=emote-harlemshake&type=emote",
+    "206": "https://high.rs/item?id=emote-handstand&type=emote",
+    "207": "https://high.rs/item?id=emote-happy&type=emote",
+    "208": "https://high.rs/item?id=emote-greedy&type=emote",
+    "209": "https://high.rs/item?id=emote-gordonshuffle&type=emote",
+    "210": "https://high.rs/item?id=emote-gangnam&type=emote",
+    "211": "https://high.rs/item?id=emote-ghost-idle&type=emote",
+    "212": "https://high.rs/item?id=emote-fainting&type=emote",
+    "213": "https://high.rs/item?id=emote-fail2&type=emote",
+    "214": "https://high.rs/item?id=emote-exasperatedb&type=emote",
+    "215": "https://high.rs/item?id=emote-fail1&type=emote",
+    "216": "https://high.rs/item?id=emote-exasperated&type=emote",
+    "217": "https://high.rs/item?id=emote-elbowbump&type=emote",
+    "218": "https://high.rs/item?id=emote-disappear&type=emote",
+    "219": "https://high.rs/item?id=emote-disco&type=emote",
+    "220": "https://high.rs/item?id=emote-deathdrop&type=emote",
+    "221": "https://high.rs/item?id=emote-death2&type=emote",
+    "222": "https://high.rs/item?id=emote-dab&type=emote",
+    "223": "https://high.rs/item?id=emote-death&type=emote",
+    "224": "https://high.rs/item?id=emote-curtsy&type=emote",
+    "225": "https://high.rs/item?id=emote-confused&type=emote",
+    "226": "https://high.rs/item?id=emote-charging&type=emote",
+    "227": "https://high.rs/item?id=emote-cold&type=emote",
+    "228": "https://high.rs/item?id=emote-bunnyhop&type=emote",
+    "229": "https://high.rs/item?id=emote-bow&type=emote",
+    "230": "https://high.rs/item?id=emote-baseball&type=emote",
+    "231": "https://high.rs/item?id=emote-boo&type=emote",
+    "232": "https://high.rs/item?id=emote-apart&type=emote",
+    "233": "https://high.rs/item?id=emoji-thumbsup&type=emote",
+    "234": "https://high.rs/item?id=emoji-sneeze&type=emote",
+    "235": "https://high.rs/item?id=emoji-there&type=emote",
+    "236": "https://high.rs/item?id=emoji-smirking&type=emote",
+    "237": "https://high.rs/item?id=emoji-sick&type=emote",
+    "238": "https://high.rs/item?id=emoji-punch&type=emote",
+    "239": "https://high.rs/item?id=emoji-scared&type=emote",
+    "240": "https://high.rs/item?id=emoji-pray&type=emote",
+    "241": "https://high.rs/item?id=emoji-poop&type=emote",
+    "242": "https://high.rs/item?id=emoji-mind-blown&type=emote",
+    "243": "https://high.rs/item?id=emoji-naughty&type=emote",
+    "244": "https://high.rs/item?id=emoji-lying&type=emote",
+    "245": "https://high.rs/item?id=emoji-halo&type=emote",
+    "246": "https://high.rs/item?id=emoji-give-up&type=emote",
+    "247": "https://high.rs/item?id=emoji-hadoken&type=emote",
+    "248": "https://high.rs/item?id=emoji-gagging&type=emote",
+    "249": "https://high.rs/item?id=emoji-dizzy&type=emote",
+    "250": "https://high.rs/item?id=emoji-clapping&type=emote",
+    "251": "https://high.rs/item?id=emoji-crying&type=emote",
+    "252": "https://high.rs/item?id=emoji-celebrate&type=emote",
+    "253": "https://high.rs/item?id=emoji-arrogance&type=emote",
+    "254": "https://high.rs/item?id=dance-voguehands&type=emote",
+    "255": "https://high.rs/item?id=emoji-angry&type=emote",
+    "256": "https://high.rs/item?id=dance-tiktok8&type=emote",
+    "257": "https://high.rs/item?id=dance-tiktok2&type=emote",
+    "258": "https://high.rs/item?id=dance-singleladies&type=emote",
+    "259": "https://high.rs/item?id=dance-smoothwalk&type=emote",
+    "260": "https://high.rs/item?id=dance-shoppingcart&type=emote",
+    "261": "https://high.rs/item?id=dance-russian&type=emote",
+    "262": "https://high.rs/item?id=dance-orangejustice&type=emote",
+    "263": "https://high.rs/item?id=dance-pennywise&type=emote",
+    "264": "https://high.rs/item?id=dance-metal&type=emote",
+    "265": "https://high.rs/item?id=dance-macarena&type=emote",
+    "266": "https://high.rs/item?id=dance-duckwalk&type=emote",
+    "267": "https://high.rs/item?id=dance-handsup&type=emote",
+    "268": "https://high.rs/item?id=dance-blackpink&type=emote",
+    "269": "https://high.rs/item?id=dance-aerobics&type=emote",
+    "270": "https://high.rs/item?id=dance-jinglebell&type=emote",
+    "271": "https://high.rs/item?id=emote-hyped&type=emote",
+    "272": "https://high.rs/item?id=idle-nervous&type=emote",
+    "273": "https://high.rs/item?id=idle-toilet&type=emote",
+    "274": "https://high.rs/item?id=emote-astronaut&type=emote",
+    "275": "https://high.rs/item?id=emote-attention&type=emote",
+    "276": "https://high.rs/item?id=dance-zombie&type=emote",
+    "277": "https://high.rs/item?id=emoji-ghost&type=emote",
+    "278": "https://high.rs/item?id=emote-swordfight&type=emote",
+    "279": "https://high.rs/item?id=emote-hearteyes&type=emote",
+    "280": "https://high.rs/item?id=emote-timejump&type=emote",
+    ": 2": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    ": 5": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    ": 20": "https://high.rs/item?id=sit-idle-laidBack&type=emote",
+    "rest": "https://high.rs/item?id=sit-idle-laidBack&type=emote",
+    ": : 2": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    ": rest": "https://high.rs/item?id=sit-idle-cute&type=emote",
+    "نجم": "https://high.rs/item?id=emote-threadexchange-star&type=emote",
+    "نوم": "https://high.rs/item?id=idle_layingdown&type=emote",
+    "ارنب": "https://high.rs/item?id=emote-bunnyhop&type=emote",
+    "جلسة": "https://high.rs/item?id=emote-collab-tea-left&type=emote",
+    "جوست": "https://high.rs/item?id=emote-ghost-idle&type=emote",
+    "رقم 1": "emote-ghost-idle",
+    "رقم 2": "sit-idle-laidBack",
+    "رقم 3": "emote-sixseven",
+    "ريست": "https://high.rs/item?id=sit-open&type=emote",
+    "سولو": "emote-solo-pumpkindance-left",
+    "كواي": "https://high.rs/item?id=dance-kawai&type=emote",
+    "سكوبا": "https://high.rs/item?id=emote-scuba-dance&type=emote",
+    "كيتار": "https://high.rs/item?id=emote-punkguitar&type=emote",
+    "موديل": "https://high.rs/item?id=emote-modelwalk&type=emote",
+    "ريلاكس": "https://high.rs/item?id=idle-floorsleeping2&type=emote",
+    "عنكبوت": "https://high.rs/item?id=emote-spiderman&type=emote",
+    ": Scuba dance": "https://high.rs/item?id=emote-scuba-dance&type=emote",
+    "جلسة شاي": "https://high.rs/item?id=sit-idle-laidBack&type=emote",
+    "ريست مزورة": "https://high.rs/item?id=sit-relaxed&type=emote"
+  },
+  "custom_emote_durations": {
+    "emote-snake": 4.2,
+    "emote-heartshape": 5.7,
+    "emote-heartfingers": 3.5,
+    "emote-hug": 3,
+    "emoji-eyeroll": 2.5,
+    "emote-float": 7.6,
+    "emote-embarrassed": 6.9,
+    "emote-telekinesis": 9.1,
+    "dance-sexy": 11.8,
+    "idle-fighter": 16.7,
+    "emote-puppet": 15.8,
+    "dance-pinguin": 10.3,
+    "dance-creepypuppet": 5.4,
+    "emote-maniac": 4,
+    "emote-sleigh": 10.6,
+    "emote-energyball": 6.7,
+    "idle_singing": 9.3,
+    "emote-cute": 2.8,
+    "emote-frog": 13.6,
+    "dance-tiktok9": 11,
+    "dance-weird": 20.6,
+    "emote-pose7": 3.5,
+    "dance-tiktok10": 7,
+    "emote-pose8": 4.3,
+    "idle-dance-casual": 8.3,
+    "emote-pose3": 4,
+    "emote-pose1": 1.8,
+    "emote-pose5": 3.7,
+    "emote-cutey": 2.2,
+    "emote-zombierun": 8.2,
+    "emote-punkguitar": 8.2,
+    "emote-fashionista": 4.6,
+    "emote-gravity": 8,
+    "dance-wrong": 11.4,
+    "dance-icecream": 5.8,
+    "idle-uwu": 24.3,
+    "idle-dance-tiktok4": 14.6,
+    "dance-anime": 7.3,
+    "emote-shy2": 4.3,
+    "dance-kawai": 9.2,
+    "idle-wild": 26.1,
+    "emote-pose6": 4.5,
+    "emote-iceskating": 6.5,
+    "emote-celebrationstep": 2.5,
+    "emote-creepycute": 6.8,
+    "emote-pose10": 3,
+    "emote-frustrated": 5.1,
+    "sit-relaxed": 29.1,
+    "sit-open": 25.5,
+    "emote-slap": 2.2,
+    "emote-stargaze": 0.6,
+    "emote-boxer": 6.1,
+    "emote-headblowup": 10.8,
+    "emote-shrink": 8.2,
+    "idle-dance-tiktok7": 12.5,
+    "emote-pose9": 3.5,
+    "emote-teleporting": 11,
+    "idle-guitar": 13,
+    "dance-touch": 10.8,
+    "emote-gift": 4,
+    "dance-employee": 6,
+    "dance-tiktok11": 8.7,
+    "emote-kissing": 4.5,
+    "emote-cutesalute": 1.9,
+    "emote-salute": 2.5,
+    "emote-fail3": 6.2,
+    "idle_tough": 26.2,
+    "emote-theatrical-test": 10.36,
+    "run-vertical": 0.5,
+    "walk-vertical": 0.5,
+    "emote-receive-disappointed": 4.8,
+    "emote-confused2": 6.6,
+    "mining-mine": 2.5,
+    "mining-fail": 2.3,
+    "mining-success": 2,
+    "fishing-pull": 0.5,
+    "fishing-idle": 15.5,
+    "fishing-pull-small": 0.5,
+    "fishing-cast": 1,
+    "dance-hipshake": 11.5,
+    "dance-fruity": 17.1,
+    "dance-tiktok14": 10,
+    "dance-cheerleader": 11,
+    "emote-looping": 8.1,
+    "idle-floating": 25.6,
+    "emote-howl": 9.5,
+    "dance-wild": 19.5,
+    "idle-howl": 9.5,
+    "emote-trampoline": 14.5,
+    "emote-stargazer": 6,
+    "emote-launch": 7.9,
+    "emote-holding-hot-cocoa": 3.37,
+    "emote-mittens": 2.67,
+    "emote-pose-stand1": 3.5,
+    "emote-pose-sit": 5.5,
+    "emote-pose-goth1": 9.5,
+    "emote-pose-goth2": 9.5,
+    "emote-bloomify-pose1": 6,
+    "emote-pose-goth3": 9.5,
+    "emote-bloomify-pose2": 7,
+    "emote-bloomify-pose3": 3.5,
+    "emote-sugarbite-pose2": 10.1,
+    "emote-sugarbite-pose1": 10,
+    "emote-sugarbite-pose3": 10,
+    "emote-punkandlaces-pose1": 3,
+    "emote-punkandlaces-pose3": 3,
+    "emote-punkandlaces-pose2": 3,
+    "emote-offdutyangels-backoff": 5.3,
+    "emote-offdutyangels-comehere": 5.3,
+    "emote-collab-celebrate-right": 14.5,
+    "emote-kawaiipose": 6.5,
+    "emote-shy": 4,
+    "emote-tired": 3.9,
+    "emote-celebrate": 3.4,
+    "emote-kissing-bound": 5.3,
+    "emote-coolguy": 3.5,
+    "emote-rifle-throw": 6.1,
+    "emote-swing-net-3": 1.5,
+    "emote-swing-sneak-Idle": 2,
+    "emote-swing-celebrate": 1.1,
+    "emote-swing-net-2": 2,
+    "sit-idle-sleep": 16.8,
+    "emote-swing-net": 2.1,
+    "emote-yoga-treePose": 4.5,
+    "emote-yoga-warrior2": 4.5,
+    "emote-pose-stand2": 4.5,
+    "emote-yoga-warrior3": 5,
+    "emote-rainstruck-fail": 6,
+    "emote-rainstruck-success": 5,
+    "emote-sixseven": 4.2,
+    "emote-meditate-idle": 14.5,
+    "emote-scuba-dance": 8,
+    "emote-wink-star": 6.5,
+    "emote-solo-pumpkindance-left": 7.5,
+    "emote-cloud-idle": 14.5,
+    "emote-collab-pumpkindance-left": 7.5,
+    "emote-jumpscared1": 7.5,
+    "emote-jumpscared3": 2.5,
+    "emote-jumpscared2": 6.5,
+    "emote-summoning": 6.5,
+    "idle_zombie": 28.3,
+    "idle_layingdown": 24.1,
+    "idle_layingdown2": 21,
+    "idle-sleep": 22.1,
+    "idle-sad": 23.9,
+    "idle-loop-tired": 21.5,
+    "idle-posh": 21.4,
+    "idle-loop-tapdance": 5.8,
+    "idle-loop-sitfloor": 21.2,
+    "idle-loop-sad": 5.6,
+    "idle-loop-shy": 16,
+    "idle-loop-happy": 18.3,
+    "idle-loop-annoyed": 16.6,
+    "idle-lookup": 21.8,
+    "idle-loop-aerobics": 8,
+    "idle-hero": 21.4,
+    "idle-floorsleeping2": 16.8,
+    "idle-dance-headbobbing": 24.9,
+    "idle-floorsleeping": 13.4,
+    "idle-angry": 24.9,
+    "emote-afk-idle": 9.5,
+    "emote-sicklycute-sing-slow": 9.5,
+    "emote-sicklycute-sing-fast": 10.5,
+    "emote-yes": 1.4,
+    "emote-wings": 12.6,
+    "emote-think": 3.2,
+    "emote-wave": 2,
+    "emote-theatrical": 8.1,
+    "emote-tapdance": 10.6,
+    "emote-superpunch": 3.3,
+    "emote-superrun": 5.8,
+    "emote-sumo": 10.4,
+    "emote-suckthumb": 3.7,
+    "emote-snowball": 4.1,
+    "emote-splitsdrop": 4,
+    "emote-snowangel": 5,
+    "emote-secrethandshake": 3.4,
+    "emote-ropepull": 8.3,
+    "emote-sad": 4.9,
+    "emote-roll": 3.1,
+    "emote-rofl": 5.8,
+    "emote-rainbow": 2.3,
+    "emote-robot": 7.1,
+    "emote-proposing": 3.8,
+    "emote-peekaboo": 3.1,
+    "emote-panic": 2.4,
+    "emote-peace": 5.3,
+    "emote-no": 1.8,
+    "emote-ninjarun": 4.3,
+    "emote-monster_fail": 4.1,
+    "emote-nightfever": 5,
+    "emote-model": 5.4,
+    "emote-modelwalk": 9.5,
+    "emote-laughing2": 4.6,
+    "emote-levelup": 5.6,
+    "emote-laughing": 2,
+    "emote-kiss": 1.9,
+    "emote-jumpb": 3.1,
+    "emote-kicking": 4.4,
+    "emote-judochop": 1.9,
+    "emote-jetpack": 16.3,
+    "emote-hot": 3.9,
+    "emote-hugyourself": 4.5,
+    "emote-hello": 2,
+    "emote-harlemshake": 13.1,
+    "emote-handstand": 3.5,
+    "emote-happy": 3,
+    "emote-greedy": 3.7,
+    "emote-gordonshuffle": 7.6,
+    "emote-gangnam": 6.8,
+    "emote-ghost-idle": 19.1,
+    "emote-fainting": 17.9,
+    "emote-fail2": 6,
+    "emote-exasperatedb": 2.2,
+    "emote-fail1": 5.1,
+    "emote-exasperated": 1.9,
+    "emote-elbowbump": 3.3,
+    "emote-disappear": 5.7,
+    "emote-disco": 4.9,
+    "emote-deathdrop": 3.3,
+    "emote-death2": 4.4,
+    "emote-dab": 2.2,
+    "emote-death": 6.1,
+    "emote-curtsy": 1.7,
+    "emote-confused": 7.6,
+    "emote-charging": 7.1,
+    "emote-cold": 3.2,
+    "emote-bunnyhop": 11.9,
+    "emote-bow": 2.3,
+    "emote-baseball": 6.8,
+    "emote-boo": 4,
+    "emote-apart": 4.3,
+    "emoji-thumbsup": 1.8,
+    "emoji-sneeze": 2.5,
+    "emoji-there": 1.6,
+    "emoji-smirking": 4.3,
+    "emoji-sick": 4.6,
+    "emoji-punch": 1.3,
+    "emoji-scared": 2.5,
+    "emoji-pray": 4,
+    "emoji-poop": 4.3,
+    "emoji-mind-blown": 1.9,
+    "emoji-naughty": 3.8,
+    "emoji-lying": 5.8,
+    "emoji-halo": 5.3,
+    "emoji-give-up": 4.9,
+    "emoji-hadoken": 2.2,
+    "emoji-gagging": 5.2,
+    "emoji-dizzy": 3.6,
+    "emoji-clapping": 1.7,
+    "emoji-crying": 3.2,
+    "emoji-celebrate": 2.5,
+    "emoji-arrogance": 6.4,
+    "dance-voguehands": 8.7,
+    "emoji-angry": 5.9,
+    "dance-tiktok8": 9.7,
+    "dance-tiktok2": 9.5,
+    "dance-singleladies": 20.7,
+    "dance-smoothwalk": 6.2,
+    "dance-shoppingcart": 3.2,
+    "dance-russian": 9.1,
+    "dance-orangejustice": 6,
+    "dance-pennywise": 0.5,
+    "dance-metal": 14.6,
+    "dance-macarena": 11.2,
+    "dance-duckwalk": 11.2,
+    "dance-handsup": 21.8,
+    "dance-blackpink": 5.9,
+    "dance-aerobics": 8.3,
+    "dance-jinglebell": 10.1,
+    "emote-hyped": 6.5,
+    "idle-nervous": 22.1,
+    "idle-toilet": 31.4,
+    "emote-astronaut": 13.9,
+    "emote-attention": 3.9,
+    "dance-zombie": 12.4,
+    "emoji-ghost": 3,
+    "emote-swordfight": 4.8,
+    "emote-hearteyes": 3.5,
+    "emote-timejump": 3,
+    "سولو": 7.5
+  },
+  "custom_emotes_count": 305,
+  "dance_limit": 280,
+  "dance_time_offset": -0.5,
+  "math_enabled": true,
+  "suspended": false,
+  "notes": {
+    "q.10": [
+      "مراجعة"
+    ]
+  },
+  "userXP": {},
+  "targetRoom67": null,
+  "exit_point": null,
+  "botHome": {
+    "x": 4.8106498718262,
+    "y": 8.6562156677246,
+    "z": 25.999994277954,
+    "facing": "FrontRight",
+    "savedAt": "2026-11-28T20:45:13.267Z"
+  },
+  "last_position": {
+    "x": 4.8106498718262,
+    "y": 8.6562156677246,
+    "z": 25.999994277954,
+    "facing": "FrontRight",
+    "savedAt": "2026-11-28T20:45:13.267Z"
+  },
+  "saved_position": {
+    "x": 4.8106498718262,
+    "y": 8.6562156677246,
+    "z": 25.999994277954,
+    "facing": "FrontRight",
+    "savedAt": "2026-11-28T20:45:13.267Z"
+  },
+  "fixed_position": {
+    "x": 4.8106498718262,
+    "y": 8.6562156677246,
+    "z": 25.999994277954,
+    "facing": "FrontRight",
+    "savedAt": "2026-11-28T20:45:13.267Z"
+  },
+  "zero_gravity_enabled": true,
+  "jails": {
+    "x": 9.5,
+    "y": 0,
+    "z": 2.5,
+    "facing": "FrontLeft"
+  },
+  "jail3_users": {},
+  "commands": {
+    "ban": "حظر",
+    "get": "اجلب",
+    "wyr": "لو خيروك",
+    "help": "!help",
+    "jail": "سجن",
+    "joke": "نكتة",
+    "kick": "طرد",
+    "mute": "كتم",
+    "stop": "كفوا",
+    "swap": "تبديل",
+    "test": "!اختبار",
+    "warp": "انتقل",
+    "room67": "67",
+    "silent": "تسسوا",
+    "allHere": "الجميع_هنا",
+    "fortune": "حظي",
+    "followMe": "اتبعني",
+    "heartAll": "قلب",
+    "saveHome": "احفظ",
+    "danceGroup": "رقصوا",
+    "myPosition": "!موقع",
+    "stopFollow": "لا تتبعني",
+    "startTrivia": "ابدا"
+  },
+  "silent_mode": false,
+  "language": "ar",
+  "visual_effects_enabled": true,
+  "jokes": [],
+  "wyr": [],
+  "triviaQuestions": {},
+  "created_by_user_id": "66c2a4052d63a040f54fc7b6",
+  "created_by_username": "Sb_3",
+  "_rev": 672,
+  "name": "Sb_3",
+  "bot_name": "Q.10.B0T",
+  "realName": "Q.10.B0T",
+  "vip_zone": {
+    "num": "1",
+    "name": "vip 1",
+    "x": 8.5,
+    "y": 19.25,
+    "z": 27.010000228882,
+    "facing": "FrontRight",
+    "createdAt": 1795895996715,
+    "createdBy": "Q.10"
+  },
+  "room_name": "شارع الحب 💋❤️",
+  "_updatedAt": 1796044511398,
+  "bot_user_id": "6b0a07a4df012716034be297",
+  "saved_outfit": [
+    {
+      "id": "body-flesh",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 2
+    },
+    {
+      "id": "hair_front-n_catcollection2018femalecathair",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 1
+    },
+    {
+      "id": "hair_back-n_catcollection2018femalecathair",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 1
+    },
+    {
+      "id": "eye-f_12b",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 4
+    },
+    {
+      "id": "mouth-n_11",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 10
+    },
+    {
+      "id": "eyebrow-n_05",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 1
+    },
+    {
+      "id": "fullsuit-monsterbubblegrab2020cat",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 0
+    },
+    {
+      "id": "shoes-n_swimwear2018blackslides",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 0
+    },
+    {
+      "id": "hat-n_subscribercontentrecolors2024catspikeearsbrownver",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 0
+    },
+    {
+      "id": "glasses-n_catcollection2018catsunglasses",
+      "type": "clothing",
+      "amount": 1,
+      "account_bound": false,
+      "active_palette": 0
+    }
+  ],
+  "visitors_log": [
+    {
+      "username": "www.highrise.net",
+      "userId": "668b903869f49cc5e3010563",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٦:٥٤ م",
+      "ts": 1795892086333
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٦:٥٨ م",
+      "ts": 1795892326258
+    },
+    {
+      "username": "KR0ZEN",
+      "userId": "69b47b954e0088c764c491e2",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٦:٥٩ م",
+      "ts": 1795892379755
+    },
+    {
+      "username": "texaa0",
+      "userId": "684c286619b0247be2f3b37b",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٠٤ م",
+      "ts": 1795892682268
+    },
+    {
+      "username": "Rdibdjdh",
+      "userId": "6afcae222dadb312697ebe64",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٠٧ م",
+      "ts": 1795892865137
+    },
+    {
+      "username": "RemoRatile4",
+      "userId": "6b0981916e3c22f51c53611c",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٠٩ م",
+      "ts": 1795892955141
+    },
+    {
+      "username": "www.highrise.net",
+      "userId": "668b903869f49cc5e3010563",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٠٩ م",
+      "ts": 1795892956135
+    },
+    {
+      "username": "ALONE_____54",
+      "userId": "68e2867a12cbcbb57bee4129",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٠٩ م",
+      "ts": 1795892991650
+    },
+    {
+      "username": "liz2210",
+      "userId": "647bf010eed870bb13d47f18",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٠٩ م",
+      "ts": 1795892995131
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:١٠ م",
+      "ts": 1795893042138
+    },
+    {
+      "username": "XRIO5",
+      "userId": "6a33aad2100cff63b10aacc6",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:١٦ م",
+      "ts": 1795893394385
+    },
+    {
+      "username": "Lol_loooll",
+      "userId": "64777100ab80ce96a21df5e7",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:١٩ م",
+      "ts": 1795893595882
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٢٠ م",
+      "ts": 1795893636381
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٢٠ م",
+      "ts": 1795893637381
+    },
+    {
+      "username": "s._974",
+      "userId": "6b0979609ef90a31a4115f4c",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٢٢ م",
+      "ts": 1795893754077
+    },
+    {
+      "username": "s._974",
+      "userId": "6b0979609ef90a31a4115f4c",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٢٢ م",
+      "ts": 1795893754580
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٥٧ م",
+      "ts": 1795895878769
+    },
+    {
+      "username": "Saudi_1",
+      "userId": "6739273a3b9e86b3e1d1f170",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٧:٥٩ م",
+      "ts": 1795895949717
+    },
+    {
+      "username": "LucifeR_112",
+      "userId": "628f8bc7ec143d9ea2eccc3d",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠١ م",
+      "ts": 1795896095280
+    },
+    {
+      "username": "cursed.doll",
+      "userId": "6b00b8c8fbcae9683b482257",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٢ م",
+      "ts": 1795896151283
+    },
+    {
+      "username": "l.o.t.u.s",
+      "userId": "66d0680767e6e6bd08f64bf4",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٣ م",
+      "ts": 1795896190718
+    },
+    {
+      "username": "ijvx",
+      "userId": "674b28ae2139e089a9de9aff",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٣ م",
+      "ts": 1795896215266
+    },
+    {
+      "username": "shell_shock",
+      "userId": "6a8b290bff3be967a6fa7478",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٤ م",
+      "ts": 1795896252263
+    },
+    {
+      "username": "Al_l1",
+      "userId": "66db5969bb7ace195ff9d8aa",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٤ م",
+      "ts": 1795896281263
+    },
+    {
+      "username": "7law",
+      "userId": "6810f783438aacb392a6b974",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٥ م",
+      "ts": 1795896332264
+    },
+    {
+      "username": "Linascot",
+      "userId": "6b04a9c59f9ffd10b50ca72b",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٦ م",
+      "ts": 1795896391716
+    },
+    {
+      "username": "TN.SAS",
+      "userId": "647adb8c508db4150ff264db",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٦ م",
+      "ts": 1795896401266
+    },
+    {
+      "username": "xxentany",
+      "userId": "6b0ae076337735117d6d10bc",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٧ م",
+      "ts": 1795896429892
+    },
+    {
+      "username": "KOOLT_6",
+      "userId": "6b0b344f0db5ce96163d63c1",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٠٧ م",
+      "ts": 1795896460266
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:١١ م",
+      "ts": 1795896701766
+    },
+    {
+      "username": "XRIO5",
+      "userId": "6a33aad2100cff63b10aacc6",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:١٢ م",
+      "ts": 1795896754018
+    },
+    {
+      "username": "www.highrise.net",
+      "userId": "668b903869f49cc5e3010563",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:١٣ م",
+      "ts": 1795896812767
+    },
+    {
+      "username": "www.highrise.net",
+      "userId": "668b903869f49cc5e3010563",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:١٥ م",
+      "ts": 1795896936268
+    },
+    {
+      "username": "Saudi_1",
+      "userId": "6739273a3b9e86b3e1d1f170",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:١٧ م",
+      "ts": 1795897066766
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢١ م",
+      "ts": 1795897281768
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢١ م",
+      "ts": 1795897282269
+    },
+    {
+      "username": "alisay6",
+      "userId": "6a665f21aa1399f6d805851a",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢١ م",
+      "ts": 1795897315269
+    },
+    {
+      "username": "foxylux1",
+      "userId": "6af8ab891262bac3a6dbc767",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٢ م",
+      "ts": 1795897341265
+    },
+    {
+      "username": "rosiee72",
+      "userId": "6aa0d151d1c7d1d775b10322",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٢ م",
+      "ts": 1795897361274
+    },
+    {
+      "username": "TokeyMcSmokes",
+      "userId": "68b4e208df6072c5bfbf7ff8",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٣ م",
+      "ts": 1795897382267
+    },
+    {
+      "username": "Xx_Zander_x_X",
+      "userId": "687c10d132491b6dfc2fe789",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٣ م",
+      "ts": 1795897400266
+    },
+    {
+      "username": "x.Rue.xx",
+      "userId": "64eb19bf1dbb86c9a51cd37e",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٣ م",
+      "ts": 1795897406766
+    },
+    {
+      "username": "mahdiar_mk",
+      "userId": "651d7aad30bb5f51a06a7d90",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٣ م",
+      "ts": 1795897409273
+    },
+    {
+      "username": "Cosmicmenace",
+      "userId": "6ae55ef16d71120ae057b0bd",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٤ م",
+      "ts": 1795897457267
+    },
+    {
+      "username": "namreetakaur10",
+      "userId": "684b1d4729eda0e8e96ccf27",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٤ م",
+      "ts": 1795897477763
+    },
+    {
+      "username": "BestAlt",
+      "userId": "6a9440631399eb1f8c6ca603",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٥ م",
+      "ts": 1795897523767
+    },
+    {
+      "username": "blanche1313",
+      "userId": "62e445e84be1ea7919f62439",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٥ م",
+      "ts": 1795897528766
+    },
+    {
+      "username": "Ava._.46",
+      "userId": "688dd2ac39473a137ac1c455",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٥ م",
+      "ts": 1795897549767
+    },
+    {
+      "username": "VICKYurx",
+      "userId": "6479dcf046dc3b5d58de4841",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٦ م",
+      "ts": 1795897592268
+    },
+    {
+      "username": "Chiys",
+      "userId": "62fbdb061dbfd7044b55ba13",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٦ م",
+      "ts": 1795897606280
+    },
+    {
+      "username": "genocyber",
+      "userId": "6a344d29017c6bf90af8365a",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٦ م",
+      "ts": 1795897613767
+    },
+    {
+      "username": "martina_lux",
+      "userId": "676c31941336e06e4e2dd48d",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٧ م",
+      "ts": 1795897643860
+    },
+    {
+      "username": "M0_0M87",
+      "userId": "6af5b4bf8176e90d117c44c1",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٨ م",
+      "ts": 1795897684765
+    },
+    {
+      "username": "saffiulina",
+      "userId": "671cfe8c5a031c566eaadbed",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٨ م",
+      "ts": 1795897698765
+    },
+    {
+      "username": "lowtidee",
+      "userId": "6aae72cee55c6db4d5c11c2d",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٨ م",
+      "ts": 1795897727764
+    },
+    {
+      "username": "BestAlt",
+      "userId": "6a9440631399eb1f8c6ca603",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٩ م",
+      "ts": 1795897754266
+    },
+    {
+      "username": "Iceebe",
+      "userId": "6a7de6daac73fd7bcb39ffde",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٢٩ م",
+      "ts": 1795897757766
+    },
+    {
+      "username": "aaround",
+      "userId": "6a4cf972c9abf9067bb54ea6",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٠ م",
+      "ts": 1795897802811
+    },
+    {
+      "username": "E_nvy",
+      "userId": "6a98083202eb414e671e430b",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٠ م",
+      "ts": 1795897815767
+    },
+    {
+      "username": "_Glizzylord_",
+      "userId": "5c0bf96aaa9c85465bb0d10d",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٠ م",
+      "ts": 1795897823276
+    },
+    {
+      "username": "dast_ne_dast",
+      "userId": "6b020236a8c8901634200b1b",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٠ م",
+      "ts": 1795897840784
+    },
+    {
+      "username": "lola_psinova",
+      "userId": "618e98ddcb22966160698047",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣١ م",
+      "ts": 1795897860264
+    },
+    {
+      "username": "Z.Fei",
+      "userId": "6ae519e778d5e24af5588613",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣١ م",
+      "ts": 1795897883267
+    },
+    {
+      "username": "Lolzyzz",
+      "userId": "6ab9e6edd8c5b96141679ba7",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٢ م",
+      "ts": 1795897945270
+    },
+    {
+      "username": "zd8e",
+      "userId": "59f4f3d49ebfce7dfa9e83fa",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٣ م",
+      "ts": 1795897993765
+    },
+    {
+      "username": "M0_0M87",
+      "userId": "6af5b4bf8176e90d117c44c1",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٣ م",
+      "ts": 1795898032769
+    },
+    {
+      "username": "Emadjod",
+      "userId": "634bcf419fbe0406c4221fb5",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٣ م",
+      "ts": 1795898032771
+    },
+    {
+      "username": "lorelinevprt",
+      "userId": "6a5e17b0ca42c4c1ba4477e6",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٤ م",
+      "ts": 1795898075268
+    },
+    {
+      "username": "Yudistira_",
+      "userId": "6a5b4062b013042fceefe1ee",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٤ م",
+      "ts": 1795898096803
+    },
+    {
+      "username": "amirreza1233",
+      "userId": "6599120b449e50444435a876",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٥ م",
+      "ts": 1795898101267
+    },
+    {
+      "username": "danitanani070",
+      "userId": "6ad82b0e38e189ab78cc0928",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٥ م",
+      "ts": 1795898101803
+    },
+    {
+      "username": "lotus_luvs_cats",
+      "userId": "6af09e72000b779535bf5f66",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٥ م",
+      "ts": 1795898108280
+    },
+    {
+      "username": "Iris_Aria17",
+      "userId": "6aaa54eb450b22961d75e856",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٥ م",
+      "ts": 1795898138264
+    },
+    {
+      "username": "SpadeShoplifting_junior",
+      "userId": "6a5f84e30e583d587d61177f",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٥ م",
+      "ts": 1795898142767
+    },
+    {
+      "username": "9Nila",
+      "userId": "6a1849cc8dceca32b0059bec",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٥ م",
+      "ts": 1795898149764
+    },
+    {
+      "username": "Redjia",
+      "userId": "5f75f62c5e1be99199f7adc5",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٦ م",
+      "ts": 1795898169307
+    },
+    {
+      "username": "Iceebe",
+      "userId": "6a7de6daac73fd7bcb39ffde",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٦ م",
+      "ts": 1795898175853
+    },
+    {
+      "username": "MaddySavage",
+      "userId": "63fdf737495b76a38ff140f1",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٦ م",
+      "ts": 1795898196980
+    },
+    {
+      "username": "NinaYaBusiness",
+      "userId": "6abbbf0385120f5db61662b1",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٦ م",
+      "ts": 1795898214896
+    },
+    {
+      "username": "Krishna_4y",
+      "userId": "6ae85ac0e73558b6e94ebcfb",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٧ م",
+      "ts": 1795898256267
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٧ م",
+      "ts": 1795898273778
+    },
+    {
+      "username": "la_star_des_riches",
+      "userId": "6a5e781ebd92aa33a448871d",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٧ م",
+      "ts": 1795898276772
+    },
+    {
+      "username": "TapedGigabyte",
+      "userId": "6b007a3ddca0ca69661f4589",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٨ م",
+      "ts": 1795898317267
+    },
+    {
+      "username": "www.highrise.net",
+      "userId": "668b903869f49cc5e3010563",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٩ م",
+      "ts": 1795898348296
+    },
+    {
+      "username": "softstardustdreams",
+      "userId": "6b09f01adf012716034b5797",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٩ م",
+      "ts": 1795898367414
+    },
+    {
+      "username": "Ahmet9283",
+      "userId": "6aede8f4d4bad39faa5bbbd1",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٣٩ م",
+      "ts": 1795898397767
+    },
+    {
+      "username": "Langisa",
+      "userId": "6a75e8ea23762753fc5ab71c",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٠ م",
+      "ts": 1795898401266
+    },
+    {
+      "username": "www.highrise.net",
+      "userId": "668b903869f49cc5e3010563",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٠ م",
+      "ts": 1795898413267
+    },
+    {
+      "username": "Q.10",
+      "userId": "61097ed83a96959592d3bd11",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤١ م",
+      "ts": 1795898472765
+    },
+    {
+      "username": "moonskylover",
+      "userId": "69fa78be5be2826beb4f772b",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤١ م",
+      "ts": 1795898486765
+    },
+    {
+      "username": "Redjia",
+      "userId": "5f75f62c5e1be99199f7adc5",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٢ م",
+      "ts": 1795898528767
+    },
+    {
+      "username": "la_star_des_riches",
+      "userId": "6a5e781ebd92aa33a448871d",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٣ م",
+      "ts": 1795898605295
+    },
+    {
+      "username": "satharieI",
+      "userId": "6b00596ba64cc4489e1b256a",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٤ م",
+      "ts": 1795898675266
+    },
+    {
+      "username": "Redjiaty",
+      "userId": "5fdce75c9d30a7b7210084fb",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٥ م",
+      "ts": 1795898705767
+    },
+    {
+      "username": "ElizabethG252",
+      "userId": "601980215ab1e8340a00ec7c",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٦ م",
+      "ts": 1795898760763
+    },
+    {
+      "username": "3.CD",
+      "userId": "6ace47837526f6c67aaefdd1",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٤٨ م",
+      "ts": 1795898934767
+    },
+    {
+      "username": "Saudi_1",
+      "userId": "6739273a3b9e86b3e1d1f170",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٥٠ م",
+      "ts": 1795899056265
+    },
+    {
+      "username": "maylie2221",
+      "userId": "6afb61f7bd1505afb23bad03",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٥٢ م",
+      "ts": 1795899130275
+    },
+    {
+      "username": "www.highrise.net",
+      "userId": "668b903869f49cc5e3010563",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٥٤ م",
+      "ts": 1795899274264
+    },
+    {
+      "username": "MikazaDePapel",
+      "userId": "694c18d61042a327b663eafa",
+      "time": "٢٨‏/١١‏/٢٠٢٦ - ٠٨:٥٤ م",
+      "ts": 1795899299266
+    }
+  ],
+  "zero_gravity": true,
+  "max_protection": {
+    "3.cd": {
+      "time": 1795828725254,
+      "grantedBy": "www.highrise.net",
+      "grantedById": "668b903869f49cc5e3010563"
+    },
+    "q.10": {
+      "time": 1795829315489,
+      "grantedBy": "Q.10",
+      "grantedById": "61097ed83a96959592d3bd11"
+    },
+    "y0mn": {
+      "time": 1795825729257,
+      "grantedBy": "Q.10",
+      "grantedById": "61097ed83a96959592d3bd11"
+    },
+    "un222": {
+      "time": 1795855164720,
+      "grantedBy": "Q.10",
+      "grantedById": "61097ed83a96959592d3bd11"
+    },
+    "al_non_": {
+      "time": 1795849787191,
+      "grantedBy": "Q.10",
+      "grantedById": "61097ed83a96959592d3bd11"
+    },
+    "saudi_1": {
+      "time": 1795828743251,
+      "grantedBy": "www.highrise.net",
+      "grantedById": "668b903869f49cc5e3010563"
+    },
+    "omar___p": {
+      "time": 1795820925201,
+      "grantedBy": "Q.10",
+      "grantedById": "61097ed83a96959592d3bd11"
+    },
+    "l.o.t.u.s": {
+      "time": 1795820913203,
+      "grantedBy": "Q.10",
+      "grantedById": "61097ed83a96959592d3bd11"
+    },
+    "www.highrise.net": {
+      "time": 1795819892203,
+      "grantedBy": "Room Owner Authority"
+    }
+  },
+  "vip_zone_guests": {},
+  "active_bot_dance": {
+    "isRandom": true,
+    "speed": 4750
+  },
+  "_emote_dur_fix_v4": true,
+  "_emote_dur_sub_v2": true,
+  "repeat_mode_active": true,
+  "_emote_dur_sub_1s_v5": true,
+  "_emote_dur_sub_1s_v6": true,
+  "active_player_dances": {},
+  "custom_user_welcomes": {},
+  "_emote_dur_add_05s_v7": true,
+  "_emote_dur_sub_025_v1": true,
+  "repeat_mode_admin_only": true,
+  "is_pulled_to_custom_spot": false,
+  "super_admin_commands_allowed": true,
+  "exclusive_admin_listen": {
+    "userId": "61097ed83a96959592d3bd11",
+    "username": "Q.10",
+    "time": 1795898929265
+  },
+  "_removed_mm130_autokick_v1": true
+}

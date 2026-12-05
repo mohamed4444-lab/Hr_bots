@@ -1,0 +1,836 @@
+{
+  "welcomes": [
+    "منور رومك 👑🫦",
+    "اهلين فيك بروم 🌚👑",
+    "نورت يغالي 💎❤️"
+  ],
+  "welcome_enabled": true,
+  "goodbyes": [
+    "<#E6CCFF>𝑮<#D9B3FF>𝒐<#CC99FF>𝒐<#BF80FF>𝒅<#B366FF>𝒃<#A64DFF>𝒚<#9933FF>𝒆 <#8C1AFF>𝑼<#8000FF>𝒔<#7300E6>𝒆<#6600CC>𝒓 @username"
+  ],
+  "goodbyes_enabled": true,
+  "periodic_messages": [
+    "أهلاً بكم جميعاً في غرفتنا! استمتعوا بوقتكم 🌟",
+    "هل تبحث عن متعة؟ اكتب 'لو خيروك' أو 'ابدا' لبدء المسابقة التفاعلية! 🎮"
+  ],
+  "periodic_messages_enabled": false,
+  "periodic_interval": 60000,
+  "warp_points": {
+    "فوق": {
+      "x": 8.645641326904297,
+      "y": 8,
+      "z": 17.476482391357422,
+      "facing": "BackRight",
+      "perm": "a"
+    },
+    "فوق اخير": {
+      "x": 15.90060043334961,
+      "y": 16,
+      "z": 18.061016082763672,
+      "facing": "BackLeft",
+      "perm": "a"
+    },
+    "تحت": {
+      "x": 9.957595825195312,
+      "y": 1.1920928955078125e-7,
+      "z": 17.394485473632812,
+      "facing": "FrontRight",
+      "perm": "a"
+    },
+    "خروج": {
+      "x": 11.507071495056,
+      "y": 0,
+      "z": 16.992929458618
+    },
+    "الخروج": {
+      "x": 11.507071495056,
+      "y": 0,
+      "z": 16.992929458618
+    },
+    "vip": {
+      "x": 8.9929285049438,
+      "y": 14.25,
+      "z": 16.992929458618
+    },
+    "VIP": {
+      "x": 8.9929285049438,
+      "y": 14.25,
+      "z": 16.992929458618
+    },
+    "نقطتي": {
+      "x": 8.9929285049438,
+      "y": 14.25,
+      "z": 16.992929458618,
+      "facing": "BackRight",
+      "perm": "a"
+    }
+  },
+  "fetch_shortcuts": {},
+  "roles": {
+    "casa_wia": "vip",
+    "lolu523": "vip",
+    "ayoya_321": "vip",
+    "moldir62": "vip"
+  },
+  "vips": {
+    "casa_wia": true,
+    "lolu523": true,
+    "ayoya_321": true,
+    "moldir62": true
+  },
+  "custom_emotes": {
+    "1": "https://high.rs/item?id=idle_layingdown2&type=emote",
+    "2": "sit-idle-cute",
+    "3": "emote-ghost-idle",
+    "4": "idle-space",
+    "5": "dance-twerk",
+    "6": "dance-popularvibe",
+    "7": "idle-floorsleeping",
+    "8": "dance-floss",
+    "9": "dance-swagbounce",
+    "10": "idle-angry",
+    "11": "dance-ballet",
+    "12": "emote-shy2",
+    "13": "idle-floorsleeping2",
+    "14": "idle-uwu",
+    "15": "emote-teleporting",
+    "16": "dance-breakdance",
+    "17": "idle-loop-annoyed",
+    "18": "dance-tiktok9",
+    "19": "dance-duckwalk",
+    "20": "dance-pinguin",
+    "21": "emote-model",
+    "22": "dance-employee",
+    "23": "idle_singing",
+    "24": "idle-dance-swinging",
+    "27": "emote-threadexchange-star",
+    "30": "emote-adoringfans",
+    "34": "dance-fruity",
+    "40": "idle-hero",
+    "41": "emote-slap",
+    "43": "emote-gravity",
+    "44": "dance-metal",
+    "45": "idle-howl",
+    "46": "emote-snake",
+    "55": "emoji-punch",
+    "58": "emote-gangnam",
+    "59": "emoji-halo",
+    "61": "idle-posh",
+    "63": "emote-stargazer",
+    "68": "emote-gordonshuffle",
+    "90": "idle-lookup",
+    "91": "dance-shuffle",
+    "92": "emote-float",
+    "93": "emote-cute",
+    "96": "emote-pose10",
+    "97": "emote-frustrated",
+    "98": "emote-bunnyhop",
+    "99": "emote-greedy",
+    "100": "emoji-flex",
+    "101": "emote-hero",
+    "103": "emote-zombierun",
+    "104": "dance-russian",
+    "105": "emote-snowball",
+    "106": "emote-spiderman",
+    "107": "emote-sheephop",
+    "108": "emoji-gagging",
+    "109": "emote-hot",
+    "111": "emote-confused",
+    "112": "emoji-naughty",
+    "113": "emote-shrink",
+    "جلسة شاي": "https://high.rs/item?id=sit-idle-laidBack&type=emote",
+    "عنكبوت": "https://high.rs/item?id=emote-spiderman&type=emote",
+    "نجم": "https://high.rs/item?id=emote-threadexchange-star&type=emote",
+    "رقم 1": "emote-ghost-idle",
+    "رقم 2": "sit-idle-laidBack",
+    "رقم 3": "emote-sixseven",
+    "كيتار": "https://high.rs/item?id=emote-punkguitar&type=emote"
+  },
+  "custom_emotes_count": 209,
+  "math_enabled": true,
+  "suspended": false,
+  "notes": {},
+  "targetRoom67": null,
+  "exit_point": {
+    "x": 11.5,
+    "y": 0,
+    "z": 10.989999771118
+  },
+  "botHome": {
+    "x": 15.778697967529297,
+    "y": 1.1920928955078125e-7,
+    "z": 3.786998748779297,
+    "facing": "BackLeft"
+  },
+  "jails": {
+    "x": 9.5,
+    "y": 0,
+    "z": 2.5,
+    "facing": "FrontLeft"
+  },
+  "commands": {
+    "kick": "طرد",
+    "ban": "حظر",
+    "mute": "كتم",
+    "jail": "سجن",
+    "warp": "انتقل",
+    "get": "اجلب",
+    "swap": "تبديل",
+    "allHere": "الجميع_هنا",
+    "room67": "67",
+    "danceGroup": "رقصوا",
+    "stop": "كفوا",
+    "silent": "تسسوا",
+    "outfitRandom": "لبس_عشوائي",
+    "saveHome": "احفظ",
+    "copyOutfit": "انسخ",
+    "myPosition": "!موقع",
+    "test": "!اختبار",
+    "startTrivia": "ابدا",
+    "heartAll": "قلب",
+    "joke": "نكتة",
+    "wyr": "لو خيروك",
+    "fortune": "حظي",
+    "help": "!help",
+    "followMe": "اتبعني",
+    "stopFollow": "لا تتبعني"
+  },
+  "silent_mode": false,
+  "language": "ar",
+  "visual_effects_enabled": true,
+  "jokes": [],
+  "wyr": [],
+  "triviaQuestions": {},
+  "bot_name": "بوت مغرب صاحبت اية",
+  "targeted_welcomes": [],
+  "secondary_admins": {},
+  "dance_furniture": [],
+  "custom_dance_zones": [],
+  "stop_dance_spots": [
+    {
+      "x": 11.345169067382812,
+      "y": 1.1920928955078125e-7,
+      "z": 14.952346801757812,
+      "radius": 2
+    }
+  ],
+  "elevators": [],
+  "max_protection": {},
+  "visitors_log": [
+    {
+      "username": "mohamed_673",
+      "userId": "6a60efea4915cfea84a89adc",
+      "time": "٢‏/٨‏/٢٠٢٦ - ١١:٤٢ م",
+      "ts": 1785714145758
+    },
+    {
+      "username": "mohamed_673",
+      "userId": "6a60efea4915cfea84a89adc",
+      "time": "٢‏/٨‏/٢٠٢٦ - ١١:٤٢ م",
+      "ts": 1785714151290
+    },
+    {
+      "username": "thebeautyss",
+      "userId": "62c2ea43fa75971c2e163fa7",
+      "time": "٢‏/٨‏/٢٠٢٦ - ١١:٤٢ م",
+      "ts": 1785714155780
+    },
+    {
+      "username": "naima73",
+      "userId": "6a4b804f6fab1327e934805b",
+      "time": "٢‏/٨‏/٢٠٢٦ - ١١:٤٣ م",
+      "ts": 1785714184273
+    },
+    {
+      "username": "shamashimo",
+      "userId": "6a625a3e280083ccafa7302e",
+      "time": "٢‏/٨‏/٢٠٢٦ - ١١:٤٣ م",
+      "ts": 1785714198263
+    },
+    {
+      "username": "KRKTR_HR",
+      "userId": "638a767bf77173e1e5c62583",
+      "time": "٢‏/٨‏/٢٠٢٦ - ١١:٤٣ م",
+      "ts": 1785714223256
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٤٢ ص",
+      "ts": 1785750152220
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٤٦ ص",
+      "ts": 1785750377506
+    },
+    {
+      "username": "xX_M_Xx7",
+      "userId": "6a50f29807bc9e5971b46b7d",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٠ ص",
+      "ts": 1785750646856
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٢ ص",
+      "ts": 1785750727433
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠١ ص",
+      "ts": 1785751292183
+    },
+    {
+      "username": "casa_wia",
+      "userId": "69eb8cb3263db82b32b76e42",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٨ ص",
+      "ts": 1785751681917
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١٠ ص",
+      "ts": 1785751858484
+    },
+    {
+      "username": "saad_azam_",
+      "userId": "6a6a84e039b08c512bfaa5bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١٢ ص",
+      "ts": 1785751953967
+    },
+    {
+      "username": "LAM._",
+      "userId": "63eb70b75f02493c37c3f72f",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١٢ ص",
+      "ts": 1785751971464
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٢٣ ص",
+      "ts": 1785752583433
+    },
+    {
+      "username": "saad_azam_",
+      "userId": "6a6a84e039b08c512bfaa5bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٢٣ ص",
+      "ts": 1785752583435
+    },
+    {
+      "username": "casa_wia",
+      "userId": "69eb8cb3263db82b32b76e42",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٣١ ص",
+      "ts": 1785753102437
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٣٣ ص",
+      "ts": 1785753186921
+    },
+    {
+      "username": "KRKTR_HR",
+      "userId": "638a767bf77173e1e5c62583",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٣٣ ص",
+      "ts": 1785753194446
+    },
+    {
+      "username": "casa_wia",
+      "userId": "69eb8cb3263db82b32b76e42",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٣٤ ص",
+      "ts": 1785753255921
+    },
+    {
+      "username": "sifo.21",
+      "userId": "690a4d7a328d362d3c9fcdd3",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٣٥ ص",
+      "ts": 1785753311921
+    },
+    {
+      "username": "Baby_regina",
+      "userId": "6571c465cd278cd9cb7958e5",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٣٦ ص",
+      "ts": 1785753383919
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٣٧ ص",
+      "ts": 1785753479963
+    },
+    {
+      "username": "KRKTR_HR",
+      "userId": "638a767bf77173e1e5c62583",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٤٠ ص",
+      "ts": 1785753603446
+    },
+    {
+      "username": "No_or_Alh_uda",
+      "userId": "6653875b0256ef1e82c8fcdf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٤١ ص",
+      "ts": 1785753718973
+    },
+    {
+      "username": "Maro_671",
+      "userId": "6a3fe634518c5be82deae868",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٤٣ ص",
+      "ts": 1785753793428
+    },
+    {
+      "username": "saad_azam_",
+      "userId": "6a6a84e039b08c512bfaa5bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٤٧ ص",
+      "ts": 1785754050919
+    },
+    {
+      "username": "Saja_88",
+      "userId": "685e5a241f184cbabf37224e",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٠ ص",
+      "ts": 1785754248923
+    },
+    {
+      "username": "Yx.7_",
+      "userId": "68c556e12d4043a4ef303ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٣ ص",
+      "ts": 1785754410418
+    },
+    {
+      "username": "Yx.7_",
+      "userId": "68c556e12d4043a4ef303ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٤ ص",
+      "ts": 1785754460420
+    },
+    {
+      "username": "Yx.7_",
+      "userId": "68c556e12d4043a4ef303ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٥ ص",
+      "ts": 1785754513936
+    },
+    {
+      "username": "mohamed_673",
+      "userId": "6a60efea4915cfea84a89adc",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٦ ص",
+      "ts": 1785754561924
+    },
+    {
+      "username": "xX_M_Xx7",
+      "userId": "6a50f29807bc9e5971b46b7d",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٦ ص",
+      "ts": 1785754608420
+    },
+    {
+      "username": "KEVZ__7",
+      "userId": "68961c99ad7a11f971ab182f",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٦ ص",
+      "ts": 1785754619417
+    },
+    {
+      "username": "Yx.7_",
+      "userId": "68c556e12d4043a4ef303ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٧ ص",
+      "ts": 1785754652919
+    },
+    {
+      "username": "saad_azam_",
+      "userId": "6a6a84e039b08c512bfaa5bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٨ ص",
+      "ts": 1785754716955
+    },
+    {
+      "username": "lolyy73",
+      "userId": "6a6f65431a5a0b936c822ae7",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٩ ص",
+      "ts": 1785754775926
+    },
+    {
+      "username": "casa_wia",
+      "userId": "69eb8cb3263db82b32b76e42",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٥٩ ص",
+      "ts": 1785754786919
+    },
+    {
+      "username": "KEVZ__7",
+      "userId": "68961c99ad7a11f971ab182f",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٠١ ص",
+      "ts": 1785754864920
+    },
+    {
+      "username": "horo_dz",
+      "userId": "69e23abdf085a11fcead255d",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٠١ ص",
+      "ts": 1785754919419
+    },
+    {
+      "username": "horo_dz",
+      "userId": "69e23abdf085a11fcead255d",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٠٥ ص",
+      "ts": 1785755100941
+    },
+    {
+      "username": "casa_wia",
+      "userId": "69eb8cb3263db82b32b76e42",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٢١ ص",
+      "ts": 1785756085954
+    },
+    {
+      "username": "casa_wia",
+      "userId": "69eb8cb3263db82b32b76e42",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٢٢ ص",
+      "ts": 1785756144421
+    },
+    {
+      "username": "LAM._",
+      "userId": "63eb70b75f02493c37c3f72f",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٢٦ ص",
+      "ts": 1785756362926
+    },
+    {
+      "username": "vx_mok",
+      "userId": "6a4d344117570c4e7adeb2b6",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٢٩ ص",
+      "ts": 1785756557267
+    },
+    {
+      "username": "KRKTR_HR",
+      "userId": "638a767bf77173e1e5c62583",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣١ ص",
+      "ts": 1785756665944
+    },
+    {
+      "username": "KRKTR_HR",
+      "userId": "638a767bf77173e1e5c62583",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣١ ص",
+      "ts": 1785756667429
+    },
+    {
+      "username": "saad_azam_",
+      "userId": "6a6a84e039b08c512bfaa5bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣١ ص",
+      "ts": 1785756705439
+    },
+    {
+      "username": "saad_azam_",
+      "userId": "6a6a84e039b08c512bfaa5bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣١ ص",
+      "ts": 1785756706999
+    },
+    {
+      "username": "KRKTR_HR",
+      "userId": "638a767bf77173e1e5c62583",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣٢ ص",
+      "ts": 1785756755420
+    },
+    {
+      "username": "saad_azam_",
+      "userId": "6a6a84e039b08c512bfaa5bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣٧ ص",
+      "ts": 1785757053257
+    },
+    {
+      "username": "KRKTR_HR",
+      "userId": "638a767bf77173e1e5c62583",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣٧ ص",
+      "ts": 1785757069267
+    },
+    {
+      "username": "XZRZo_oBANX",
+      "userId": "63b7d984f9a6a9504638b59a",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١١:٣٨ ص",
+      "ts": 1785757109252
+    },
+    {
+      "username": "sara_18_9_00",
+      "userId": "6a5be7df7f23ecc7b5aa4e11",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٣٦ م",
+      "ts": 1785778589783
+    },
+    {
+      "username": "No_or_Alh_uda",
+      "userId": "6653875b0256ef1e82c8fcdf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٣٦ م",
+      "ts": 1785778610289
+    },
+    {
+      "username": "ba___01",
+      "userId": "69e1dd3ef09e7f2f1270f2ec",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٣٧ م",
+      "ts": 1785778643764
+    },
+    {
+      "username": "H.kakashi",
+      "userId": "630782f3454751080e705f2a",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٤٠ م",
+      "ts": 1785778857266
+    },
+    {
+      "username": "DeismChange",
+      "userId": "6a5ebb69d3de932e813a3f34",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٤٢ م",
+      "ts": 1785778961264
+    },
+    {
+      "username": "g_ogo2",
+      "userId": "6a2863dbbb6297d915d5132b",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٤٤ م",
+      "ts": 1785779044763
+    },
+    {
+      "username": "Le__king1",
+      "userId": "6a653bfd0f26863767f6e1bd",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٤٨ م",
+      "ts": 1785779300768
+    },
+    {
+      "username": "ayoya_321",
+      "userId": "6a217a96f42afed848f16731",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٤٩ م",
+      "ts": 1785779354763
+    },
+    {
+      "username": "No_or_Alh_uda",
+      "userId": "6653875b0256ef1e82c8fcdf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٤٩ م",
+      "ts": 1785779368263
+    },
+    {
+      "username": "DeismChange",
+      "userId": "6a5ebb69d3de932e813a3f34",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٥٠ م",
+      "ts": 1785779436261
+    },
+    {
+      "username": "BSMH3",
+      "userId": "6a64cbf3353e70014071e650",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٥٠ م",
+      "ts": 1785779452761
+    },
+    {
+      "username": "lolu523",
+      "userId": "69a76dd2c9d28f95340c6ebf",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٥٤ م",
+      "ts": 1785779655763
+    },
+    {
+      "username": "A_M_711",
+      "userId": "6967da5b5c7d68d3af129b41",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٥٤ م",
+      "ts": 1785779683762
+    },
+    {
+      "username": "M8A_",
+      "userId": "69b9ad714d0dfd8449207ca3",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٥٤ م",
+      "ts": 1785779697262
+    },
+    {
+      "username": "XZRZo_oBANX",
+      "userId": "63b7d984f9a6a9504638b59a",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٥٥ م",
+      "ts": 1785779741762
+    },
+    {
+      "username": "Sosoo2010",
+      "userId": "6a549155b15113b6d0e0a2c3",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٥:٥٦ م",
+      "ts": 1785779801262
+    },
+    {
+      "username": "LAM._",
+      "userId": "63eb70b75f02493c37c3f72f",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٦:٠٠ م",
+      "ts": 1785780000267
+    },
+    {
+      "username": "Maria3333336",
+      "userId": "6a57d6072c0fc7312db39075",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٦:١٠ م",
+      "ts": 1785780651766
+    },
+    {
+      "username": "ItsMe.D1",
+      "userId": "661c088cad5f791f3a3bf54c",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٦:١١ م",
+      "ts": 1785780665262
+    },
+    {
+      "username": "Vanessa_205",
+      "userId": "67561117c769375efe031a40",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٦:١٢ م",
+      "ts": 1785780772323
+    },
+    {
+      "username": "B.EDD",
+      "userId": "629b728f73d361ca0be4b783",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٦:١٣ م",
+      "ts": 1785780794771
+    },
+    {
+      "username": "a.af8",
+      "userId": "6a68c8fa2b5cbaa50058a752",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:١٦ م",
+      "ts": 1785791773830
+    },
+    {
+      "username": "XZRZo_oBANX",
+      "userId": "63b7d984f9a6a9504638b59a",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:١٦ م",
+      "ts": 1785791819766
+    },
+    {
+      "username": "Darren_dido",
+      "userId": "6a19de7192160eb344522926",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:١٧ م",
+      "ts": 1785791820833
+    },
+    {
+      "username": "XZRZo_oBANX",
+      "userId": "63b7d984f9a6a9504638b59a",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٣ م",
+      "ts": 1785794031827
+    },
+    {
+      "username": "Do1a",
+      "userId": "6a678fd930425f3c65ea86b5",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٤ م",
+      "ts": 1785794057341
+    },
+    {
+      "username": "2nd2ry",
+      "userId": "6a68d57886948decdd0053b3",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٦ م",
+      "ts": 1785794205326
+    },
+    {
+      "username": "ALHNOF5",
+      "userId": "6a710e5b1dbec273ee168493",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٨ م",
+      "ts": 1785794283335
+    },
+    {
+      "username": "Do1a",
+      "userId": "6a678fd930425f3c65ea86b5",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٨ م",
+      "ts": 1785794323332
+    },
+    {
+      "username": "_un1kn0wn_",
+      "userId": "6a6d3b519ed164450cfe26ca",
+      "time": "٣‏/٨‏/٢٠٢٦ - ٠٩:٥٩ م",
+      "ts": 1785794393869
+    },
+    {
+      "username": "XZRZo_oBANX",
+      "userId": "63b7d984f9a6a9504638b59a",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٠ م",
+      "ts": 1785794423827
+    },
+    {
+      "username": "abo_obaida",
+      "userId": "686b99d8cfaccf4880c6b9c4",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٠ م",
+      "ts": 1785794429326
+    },
+    {
+      "username": "Ayoostar71",
+      "userId": "68de513c7e76b132d53f5052",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠١ م",
+      "ts": 1785794468829
+    },
+    {
+      "username": "peekaa016",
+      "userId": "6a6a292e5d46d88c0462ad5e",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٣ م",
+      "ts": 1785794613327
+    },
+    {
+      "username": "Ceylon_",
+      "userId": "66b8ea964f437b0e0d87e6bc",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٣ م",
+      "ts": 1785794631826
+    },
+    {
+      "username": "Im_your_hell13",
+      "userId": "64e388df44f98e467220513e",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٤ م",
+      "ts": 1785794668833
+    },
+    {
+      "username": "ViperRolls",
+      "userId": "6a00bfbe06116798cf783921",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٦ م",
+      "ts": 1785794799835
+    },
+    {
+      "username": "a.af8",
+      "userId": "6a68c8fa2b5cbaa50058a752",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:٠٧ م",
+      "ts": 1785794824826
+    },
+    {
+      "username": "DeismChange",
+      "userId": "6a5ebb69d3de932e813a3f34",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١١ م",
+      "ts": 1785795092825
+    },
+    {
+      "username": "L_i_n_a._16",
+      "userId": "671be311241a239aac43304c",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١٤ م",
+      "ts": 1785795292945
+    },
+    {
+      "username": "Dode50",
+      "userId": "671187ec90978d0a523cf2a7",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١٦ م",
+      "ts": 1785795379340
+    },
+    {
+      "username": "peekaa016",
+      "userId": "6a6a292e5d46d88c0462ad5e",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١٦ م",
+      "ts": 1785795412826
+    },
+    {
+      "username": "DeismChange",
+      "userId": "6a5ebb69d3de932e813a3f34",
+      "time": "٣‏/٨‏/٢٠٢٦ - ١٠:١٧ م",
+      "ts": 1785795451831
+    },
+    {
+      "username": "moldir62",
+      "userId": "69fd14aa006cc4faff2f1b32",
+      "time": "٤‏/٨‏/٢٠٢٦ - ١١:١٣ ص",
+      "ts": 1785841994943
+    },
+    {
+      "username": "ayoya_321",
+      "userId": "6a217a96f42afed848f16731",
+      "time": "٤‏/٨‏/٢٠٢٦ - ١١:١٦ ص",
+      "ts": 1785842191199
+    },
+    {
+      "username": "XZRZo_oBANX",
+      "userId": "63b7d984f9a6a9504638b59a",
+      "time": "٤‏/٨‏/٢٠٢٦ - ١١:٢٤ ص",
+      "ts": 1785842659213
+    }
+  ],
+  "userXP": {
+    "ahmeed30": {
+      "username": "Ahmeed30",
+      "points": 10
+    }
+  },
+  "vip_zone": {
+    "x": 12.499858856201,
+    "y": 16,
+    "z": 18.009998321533
+  },
+  "vip_zone_guests": {},
+  "auto_kick_list": {},
+  "auto_kick_enabled": false,
+  "dance_limit": 112
+}

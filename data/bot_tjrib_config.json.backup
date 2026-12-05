@@ -1,0 +1,8 @@
+{
+  "extraSoulAdmins": [],
+  "respondInRoomChat": true,
+  "respondInWhisper": true,
+  "respondInDm": true,
+  "autoRestartModifiedBot": true,
+  "customTrainingNotes": ""
+}

@@ -1,0 +1,1353 @@
+{
+  "bot_name": "Bot_ROM_SWALIF",
+  "bot_id": "8t5bf7bxl",
+  "room_id": "6a8384f47274f12818f7d176",
+  "total_custom_emotes": 87,
+  "custom_emotes_formatted": {
+    "رقصة 1": {
+      "id": "idle_layingdown2",
+      "url": "https://high.rs/item?id=idle_layingdown2&type=emote"
+    },
+    "رقصة 2": {
+      "id": "dance-smoothwalk",
+      "url": "https://high.rs/item?id=dance-smoothwalk&type=emote"
+    },
+    "رقصة 3": {
+      "id": "dance-tiktok8",
+      "url": "https://high.rs/item?id=dance-tiktok8&type=emote"
+    },
+    "رقصة 4": {
+      "id": "dance-orangejustice",
+      "url": "https://high.rs/item?id=dance-orangejustice&type=emote"
+    },
+    "رقصة 5": {
+      "id": "emote-flexing",
+      "url": "https://high.rs/item?id=emote-flexing&type=emote"
+    },
+    "رقصة 6": {
+      "id": "emote-collab-tea-left",
+      "url": "https://high.rs/item?id=emote-collab-tea-left&type=emote"
+    },
+    "رقصة 7": {
+      "id": "idle-floorsleeping",
+      "url": "https://high.rs/item?id=idle-floorsleeping&type=emote"
+    },
+    "رقصة 8": {
+      "id": "idle-toilet",
+      "url": "https://high.rs/item?id=idle-toilet&type=emote"
+    },
+    "رقصة 9": {
+      "id": "sit-open",
+      "url": "https://high.rs/item?id=sit-open&type=emote"
+    },
+    "رقصة 10": {
+      "id": "idle-loop-sad",
+      "url": "https://high.rs/item?id=idle-loop-sad&type=emote"
+    },
+    "رقصة 11": {
+      "id": "dance-touch",
+      "url": "https://high.rs/item?id=dance-touch&type=emote"
+    },
+    "رقصة 12": {
+      "id": "idle-loop-happy",
+      "url": "https://high.rs/item?id=idle-loop-happy&type=emote"
+    },
+    "رقصة 13": {
+      "id": "dance-tiktok11",
+      "url": "https://high.rs/item?id=dance-tiktok11&type=emote"
+    },
+    "رقصة 14": {
+      "id": "idle-uwu",
+      "url": "https://high.rs/item?id=idle-uwu&type=emote"
+    },
+    "رقصة 15": {
+      "id": "emote-teleporting",
+      "url": "https://high.rs/item?id=emote-teleporting&type=emote"
+    },
+    "رقصة 16": {
+      "id": "emote-ascension",
+      "url": "https://high.rs/item?id=emote-ascension&type=emote"
+    },
+    "رقصة 17": {
+      "id": "idle-loop-annoyed",
+      "url": "https://high.rs/item?id=idle-loop-annoyed&type=emote"
+    },
+    "رقصة 18": {
+      "id": "dance-tiktok9",
+      "url": "https://high.rs/item?id=dance-tiktok9&type=emote"
+    },
+    "رقصة 19": {
+      "id": "dance-duckwalk",
+      "url": "https://high.rs/item?id=dance-duckwalk&type=emote"
+    },
+    "رقصة 20": {
+      "id": "dance-pinguin",
+      "url": "https://high.rs/item?id=dance-pinguin&type=emote"
+    },
+    "رقصة 21": {
+      "id": "emote-model",
+      "url": "https://high.rs/item?id=emote-model&type=emote"
+    },
+    "رقصة 22": {
+      "id": "dance-employee",
+      "url": "https://high.rs/item?id=dance-employee&type=emote"
+    },
+    "رقصة 23": {
+      "id": "idle_singing",
+      "url": "https://high.rs/item?id=idle_singing&type=emote"
+    },
+    "رقصة 24": {
+      "id": "emote-ascension-alt2",
+      "url": "https://high.rs/item?id=emote-ascension-alt2&type=emote"
+    },
+    "رقصة 27": {
+      "id": "emote-threadexchange-star",
+      "url": "https://high.rs/item?id=emote-threadexchange-star&type=emote"
+    },
+    "رقصة 30": {
+      "id": "emote-adoringfans",
+      "url": "https://high.rs/item?id=emote-adoringfans&type=emote"
+    },
+    "رقصة 33": {
+      "id": "emote-ascension-alt1",
+      "url": "https://high.rs/item?id=emote-ascension-alt1&type=emote"
+    },
+    "رقصة 34": {
+      "id": "dance-fruity",
+      "url": "https://high.rs/item?id=dance-fruity&type=emote"
+    },
+    "رقصة 40": {
+      "id": "idle-hero",
+      "url": "https://high.rs/item?id=idle-hero&type=emote"
+    },
+    "رقصة 41": {
+      "id": "emote-slap",
+      "url": "https://high.rs/item?id=emote-slap&type=emote"
+    },
+    "رقصة 43": {
+      "id": "emote-gravity",
+      "url": "https://high.rs/item?id=emote-gravity&type=emote"
+    },
+    "رقصة 44": {
+      "id": "dance-metal",
+      "url": "https://high.rs/item?id=dance-metal&type=emote"
+    },
+    "رقصة 45": {
+      "id": "idle-howl",
+      "url": "https://high.rs/item?id=idle-howl&type=emote"
+    },
+    "رقصة 46": {
+      "id": "emote-snake",
+      "url": "https://high.rs/item?id=emote-snake&type=emote"
+    },
+    "رقصة 55": {
+      "id": "emoji-punch",
+      "url": "https://high.rs/item?id=emoji-punch&type=emote"
+    },
+    "رقصة 58": {
+      "id": "emote-gangnam",
+      "url": "https://high.rs/item?id=emote-gangnam&type=emote"
+    },
+    "رقصة 59": {
+      "id": "emoji-halo",
+      "url": "https://high.rs/item?id=emoji-halo&type=emote"
+    },
+    "رقصة 61": {
+      "id": "idle-posh",
+      "url": "https://high.rs/item?id=idle-posh&type=emote"
+    },
+    "رقصة 63": {
+      "id": "emote-stargazer",
+      "url": "https://high.rs/item?id=emote-stargazer&type=emote"
+    },
+    "رقصة 68": {
+      "id": "emote-gordonshuffle",
+      "url": "https://high.rs/item?id=emote-gordonshuffle&type=emote"
+    },
+    "رقصة 78": {
+      "id": "idle-floorsleeping2",
+      "url": "https://high.rs/item?id=idle-floorsleeping2&type=emote"
+    },
+    "رقصة 90": {
+      "id": "idle-lookup",
+      "url": "https://high.rs/item?id=idle-lookup&type=emote"
+    },
+    "رقصة 91": {
+      "id": "dance-shuffle",
+      "url": "https://high.rs/item?id=dance-shuffle&type=emote"
+    },
+    "رقصة 92": {
+      "id": "emote-float",
+      "url": "https://high.rs/item?id=emote-float&type=emote"
+    },
+    "رقصة 93": {
+      "id": "emote-cute",
+      "url": "https://high.rs/item?id=emote-cute&type=emote"
+    },
+    "رقصة 96": {
+      "id": "emote-pose10",
+      "url": "https://high.rs/item?id=emote-pose10&type=emote"
+    },
+    "رقصة 97": {
+      "id": "emote-frustrated",
+      "url": "https://high.rs/item?id=emote-frustrated&type=emote"
+    },
+    "رقصة 98": {
+      "id": "emote-bunnyhop",
+      "url": "https://high.rs/item?id=emote-bunnyhop&type=emote"
+    },
+    "رقصة 99": {
+      "id": "emote-greedy",
+      "url": "https://high.rs/item?id=emote-greedy&type=emote"
+    },
+    "رقصة 100": {
+      "id": "emote-solo-tea-left",
+      "url": "https://high.rs/item?id=emote-solo-tea-left&type=emote"
+    },
+    "رقصة 101": {
+      "id": "emote-solo-tea-right",
+      "url": "https://high.rs/item?id=emote-solo-tea-right&type=emote"
+    },
+    "رقصة 103": {
+      "id": "emote-wink-star",
+      "url": "https://high.rs/item?id=emote-wink-star&type=emote"
+    },
+    "رقصة 104": {
+      "id": "dance-russian",
+      "url": "https://high.rs/item?id=dance-russian&type=emote"
+    },
+    "رقصة 105": {
+      "id": "emote-snowball",
+      "url": "https://high.rs/item?id=emote-snowball&type=emote"
+    },
+    "رقصة 106": {
+      "id": "emote-spiderman",
+      "url": "https://high.rs/item?id=emote-spiderman&type=emote"
+    },
+    "رقصة 107": {
+      "id": "emote-sheephop",
+      "url": "https://high.rs/item?id=emote-sheephop&type=emote"
+    },
+    "رقصة 108": {
+      "id": "emoji-gagging",
+      "url": "https://high.rs/item?id=emoji-gagging&type=emote"
+    },
+    "رقصة 109": {
+      "id": "emote-hot",
+      "url": "https://high.rs/item?id=emote-hot&type=emote"
+    },
+    "رقصة 111": {
+      "id": "emote-confused",
+      "url": "https://high.rs/item?id=emote-confused&type=emote"
+    },
+    "رقصة 112": {
+      "id": "emoji-naughty",
+      "url": "https://high.rs/item?id=emoji-naughty&type=emote"
+    },
+    "رقصة 113": {
+      "id": "emote-shrink",
+      "url": "https://high.rs/item?id=emote-shrink&type=emote"
+    },
+    "رقصة 114": {
+      "id": "idle-enthusiastic",
+      "url": "https://high.rs/item?id=idle-enthusiastic&type=emote"
+    },
+    "رقصة 115": {
+      "id": "emote-modelwalk",
+      "url": "https://high.rs/item?id=emote-modelwalk&type=emote"
+    },
+    "رقصة 116": {
+      "id": "emote-scuba-dance",
+      "url": "https://high.rs/item?id=emote-scuba-dance&type=emote"
+    },
+    "رقصة 117": {
+      "id": "emote-hairsweep",
+      "url": "https://high.rs/item?id=emote-hairsweep&type=emote"
+    },
+    "رقصة 200": {
+      "id": "dance-true-heart",
+      "url": "https://high.rs/item?id=dance-true-heart&type=emote"
+    },
+    "رقصة 400": {
+      "id": "emote-theatrical",
+      "url": "https://high.rs/item?id=emote-theatrical&type=emote"
+    },
+    "رقصة جلسة شاي": {
+      "id": "sit-idle-laidBack",
+      "url": "https://high.rs/item?id=sit-idle-laidBack&type=emote"
+    },
+    "رقصة عنكبوت": {
+      "id": "emote-spiderman",
+      "url": "https://high.rs/item?id=emote-spiderman&type=emote"
+    },
+    "رقصة نجم": {
+      "id": "emote-threadexchange-star",
+      "url": "https://high.rs/item?id=emote-threadexchange-star&type=emote"
+    },
+    "رقصة رقم 1": {
+      "id": "emote-ghost-idle",
+      "url": "https://high.rs/item?id=emote-ghost-idle&type=emote"
+    },
+    "رقصة رقم 2": {
+      "id": "sit-idle-laidBack",
+      "url": "https://high.rs/item?id=sit-idle-laidBack&type=emote"
+    },
+    "رقصة رقم 3": {
+      "id": "emote-sixseven",
+      "url": "https://high.rs/item?id=emote-sixseven&type=emote"
+    },
+    "رقصة كيتار": {
+      "id": "emote-punkguitar",
+      "url": "https://high.rs/item?id=emote-punkguitar&type=emote"
+    },
+    "رقصة ارنب": {
+      "id": "emote-bunnyhop",
+      "url": "https://high.rs/item?id=emote-bunnyhop&type=emote"
+    },
+    "رقصة موديل": {
+      "id": "emote-modelwalk",
+      "url": "https://high.rs/item?id=emote-modelwalk&type=emote"
+    },
+    "رقصة سكوبا": {
+      "id": "emote-scuba-dance",
+      "url": "https://high.rs/item?id=emote-scuba-dance&type=emote"
+    },
+    "رقصة : 20": {
+      "id": "sit-idle-laidBack",
+      "url": "https://high.rs/item?id=sit-idle-laidBack&type=emote"
+    },
+    "رقصة : Scuba dance": {
+      "id": "emote-scuba-dance",
+      "url": "https://high.rs/item?id=emote-scuba-dance&type=emote"
+    },
+    "رقصة جلسة": {
+      "id": "emote-collab-tea-left",
+      "url": "https://high.rs/item?id=emote-collab-tea-left&type=emote"
+    },
+    "رقصة ريست": {
+      "id": "sit-open",
+      "url": "https://high.rs/item?id=sit-open&type=emote"
+    },
+    "رقصة ريلاكس": {
+      "id": "idle-floorsleeping2",
+      "url": "https://high.rs/item?id=idle-floorsleeping2&type=emote"
+    },
+    "رقصة : 5": {
+      "id": "sit-idle-cute",
+      "url": "https://high.rs/item?id=sit-idle-cute&type=emote"
+    },
+    "رقصة : 2": {
+      "id": "sit-idle-cute",
+      "url": "https://high.rs/item?id=sit-idle-cute&type=emote"
+    },
+    "رقصة : : 2": {
+      "id": "sit-idle-cute",
+      "url": "https://high.rs/item?id=sit-idle-cute&type=emote"
+    },
+    "رقصة : rest": {
+      "id": "sit-idle-cute",
+      "url": "https://high.rs/item?id=sit-idle-cute&type=emote"
+    },
+    "رقصة rest": {
+      "id": "sit-idle-laidBack",
+      "url": "https://high.rs/item?id=sit-idle-laidBack&type=emote"
+    }
+  },
+  "all_dances_1_to_199": {
+    "رقصة 1": {
+      "id": "idle_layingdown2",
+      "url": "https://high.rs/item?id=idle_layingdown2&type=emote",
+      "is_custom": true
+    },
+    "رقصة 2": {
+      "id": "dance-smoothwalk",
+      "url": "https://high.rs/item?id=dance-smoothwalk&type=emote",
+      "is_custom": true
+    },
+    "رقصة 3": {
+      "id": "dance-tiktok8",
+      "url": "https://high.rs/item?id=dance-tiktok8&type=emote",
+      "is_custom": true
+    },
+    "رقصة 4": {
+      "id": "dance-orangejustice",
+      "url": "https://high.rs/item?id=dance-orangejustice&type=emote",
+      "is_custom": true
+    },
+    "رقصة 5": {
+      "id": "emote-flexing",
+      "url": "https://high.rs/item?id=emote-flexing&type=emote",
+      "is_custom": true
+    },
+    "رقصة 6": {
+      "id": "emote-collab-tea-left",
+      "url": "https://high.rs/item?id=emote-collab-tea-left&type=emote",
+      "is_custom": true
+    },
+    "رقصة 7": {
+      "id": "idle-floorsleeping",
+      "url": "https://high.rs/item?id=idle-floorsleeping&type=emote",
+      "is_custom": true
+    },
+    "رقصة 8": {
+      "id": "idle-toilet",
+      "url": "https://high.rs/item?id=idle-toilet&type=emote",
+      "is_custom": true
+    },
+    "رقصة 9": {
+      "id": "sit-open",
+      "url": "https://high.rs/item?id=sit-open&type=emote",
+      "is_custom": true
+    },
+    "رقصة 10": {
+      "id": "idle-loop-sad",
+      "url": "https://high.rs/item?id=idle-loop-sad&type=emote",
+      "is_custom": true
+    },
+    "رقصة 11": {
+      "id": "dance-touch",
+      "url": "https://high.rs/item?id=dance-touch&type=emote",
+      "is_custom": true
+    },
+    "رقصة 12": {
+      "id": "idle-loop-happy",
+      "url": "https://high.rs/item?id=idle-loop-happy&type=emote",
+      "is_custom": true
+    },
+    "رقصة 13": {
+      "id": "dance-tiktok11",
+      "url": "https://high.rs/item?id=dance-tiktok11&type=emote",
+      "is_custom": true
+    },
+    "رقصة 14": {
+      "id": "idle-uwu",
+      "url": "https://high.rs/item?id=idle-uwu&type=emote",
+      "is_custom": true
+    },
+    "رقصة 15": {
+      "id": "emote-teleporting",
+      "url": "https://high.rs/item?id=emote-teleporting&type=emote",
+      "is_custom": true
+    },
+    "رقصة 16": {
+      "id": "emote-ascension",
+      "url": "https://high.rs/item?id=emote-ascension&type=emote",
+      "is_custom": true
+    },
+    "رقصة 17": {
+      "id": "idle-loop-annoyed",
+      "url": "https://high.rs/item?id=idle-loop-annoyed&type=emote",
+      "is_custom": true
+    },
+    "رقصة 18": {
+      "id": "dance-tiktok9",
+      "url": "https://high.rs/item?id=dance-tiktok9&type=emote",
+      "is_custom": true
+    },
+    "رقصة 19": {
+      "id": "dance-duckwalk",
+      "url": "https://high.rs/item?id=dance-duckwalk&type=emote",
+      "is_custom": true
+    },
+    "رقصة 20": {
+      "id": "dance-pinguin",
+      "url": "https://high.rs/item?id=dance-pinguin&type=emote",
+      "is_custom": true
+    },
+    "رقصة 21": {
+      "id": "emote-model",
+      "url": "https://high.rs/item?id=emote-model&type=emote",
+      "is_custom": true
+    },
+    "رقصة 22": {
+      "id": "dance-employee",
+      "url": "https://high.rs/item?id=dance-employee&type=emote",
+      "is_custom": true
+    },
+    "رقصة 23": {
+      "id": "idle_singing",
+      "url": "https://high.rs/item?id=idle_singing&type=emote",
+      "is_custom": true
+    },
+    "رقصة 24": {
+      "id": "emote-ascension-alt2",
+      "url": "https://high.rs/item?id=emote-ascension-alt2&type=emote",
+      "is_custom": true
+    },
+    "رقصة 25": {
+      "id": "emote-model",
+      "url": "https://high.rs/item?id=emote-model&type=emote",
+      "is_custom": false
+    },
+    "رقصة 26": {
+      "id": "emote-celebrate",
+      "url": "https://high.rs/item?id=emote-celebrate&type=emote",
+      "is_custom": false
+    },
+    "رقصة 27": {
+      "id": "emote-threadexchange-star",
+      "url": "https://high.rs/item?id=emote-threadexchange-star&type=emote",
+      "is_custom": true
+    },
+    "رقصة 28": {
+      "id": "emote-float",
+      "url": "https://high.rs/item?id=emote-float&type=emote",
+      "is_custom": false
+    },
+    "رقصة 29": {
+      "id": "emote-telekinesis",
+      "url": "https://high.rs/item?id=emote-telekinesis&type=emote",
+      "is_custom": false
+    },
+    "رقصة 30": {
+      "id": "emote-adoringfans",
+      "url": "https://high.rs/item?id=emote-adoringfans&type=emote",
+      "is_custom": true
+    },
+    "رقصة 31": {
+      "id": "emote-gravity",
+      "url": "https://high.rs/item?id=emote-gravity&type=emote",
+      "is_custom": false
+    },
+    "رقصة 32": {
+      "id": "emote-fail3",
+      "url": "https://high.rs/item?id=emote-fail3&type=emote",
+      "is_custom": false
+    },
+    "رقصة 33": {
+      "id": "emote-ascension-alt1",
+      "url": "https://high.rs/item?id=emote-ascension-alt1&type=emote",
+      "is_custom": true
+    },
+    "رقصة 34": {
+      "id": "dance-fruity",
+      "url": "https://high.rs/item?id=dance-fruity&type=emote",
+      "is_custom": true
+    },
+    "رقصة 35": {
+      "id": "emote-heartfingers",
+      "url": "https://high.rs/item?id=emote-heartfingers&type=emote",
+      "is_custom": false
+    },
+    "رقصة 36": {
+      "id": "emote-heartshape",
+      "url": "https://high.rs/item?id=emote-heartshape&type=emote",
+      "is_custom": false
+    },
+    "رقصة 37": {
+      "id": "emote-cute",
+      "url": "https://high.rs/item?id=emote-cute&type=emote",
+      "is_custom": false
+    },
+    "رقصة 38": {
+      "id": "emote-peace",
+      "url": "https://high.rs/item?id=emote-peace&type=emote",
+      "is_custom": false
+    },
+    "رقصة 39": {
+      "id": "emote-panic",
+      "url": "https://high.rs/item?id=emote-panic&type=emote",
+      "is_custom": false
+    },
+    "رقصة 40": {
+      "id": "idle-hero",
+      "url": "https://high.rs/item?id=idle-hero&type=emote",
+      "is_custom": true
+    },
+    "رقصة 41": {
+      "id": "emote-slap",
+      "url": "https://high.rs/item?id=emote-slap&type=emote",
+      "is_custom": true
+    },
+    "رقصة 42": {
+      "id": "emoji-thumbsup",
+      "url": "https://high.rs/item?id=emoji-thumbsup&type=emote",
+      "is_custom": false
+    },
+    "رقصة 43": {
+      "id": "emote-gravity",
+      "url": "https://high.rs/item?id=emote-gravity&type=emote",
+      "is_custom": true
+    },
+    "رقصة 44": {
+      "id": "dance-metal",
+      "url": "https://high.rs/item?id=dance-metal&type=emote",
+      "is_custom": true
+    },
+    "رقصة 45": {
+      "id": "idle-howl",
+      "url": "https://high.rs/item?id=idle-howl&type=emote",
+      "is_custom": true
+    },
+    "رقصة 46": {
+      "id": "emote-snake",
+      "url": "https://high.rs/item?id=emote-snake&type=emote",
+      "is_custom": true
+    },
+    "رقصة 47": {
+      "id": "dance-tiktok2",
+      "url": "https://high.rs/item?id=dance-tiktok2&type=emote",
+      "is_custom": false
+    },
+    "رقصة 48": {
+      "id": "dance-tiktok8",
+      "url": "https://high.rs/item?id=dance-tiktok8&type=emote",
+      "is_custom": false
+    },
+    "رقصة 49": {
+      "id": "dance-tiktok10",
+      "url": "https://high.rs/item?id=dance-tiktok10&type=emote",
+      "is_custom": false
+    },
+    "رقصة 50": {
+      "id": "dance-blackpink",
+      "url": "https://high.rs/item?id=dance-blackpink&type=emote",
+      "is_custom": false
+    },
+    "رقصة 51": {
+      "id": "dance-shoppingcart",
+      "url": "https://high.rs/item?id=dance-shoppingcart&type=emote",
+      "is_custom": false
+    },
+    "رقصة 52": {
+      "id": "dance-russian",
+      "url": "https://high.rs/item?id=dance-russian&type=emote",
+      "is_custom": false
+    },
+    "رقصة 53": {
+      "id": "dance-handsup",
+      "url": "https://high.rs/item?id=dance-handsup&type=emote",
+      "is_custom": false
+    },
+    "رقصة 54": {
+      "id": "dance-pennywise",
+      "url": "https://high.rs/item?id=dance-pennywise&type=emote",
+      "is_custom": false
+    },
+    "رقصة 55": {
+      "id": "emoji-punch",
+      "url": "https://high.rs/item?id=emoji-punch&type=emote",
+      "is_custom": true
+    },
+    "رقصة 56": {
+      "id": "emote-superpose",
+      "url": "https://high.rs/item?id=emote-superpose&type=emote",
+      "is_custom": false
+    },
+    "رقصة 57": {
+      "id": "dance-macarena",
+      "url": "https://high.rs/item?id=dance-macarena&type=emote",
+      "is_custom": false
+    },
+    "رقصة 58": {
+      "id": "emote-gangnam",
+      "url": "https://high.rs/item?id=emote-gangnam&type=emote",
+      "is_custom": true
+    },
+    "رقصة 59": {
+      "id": "emoji-halo",
+      "url": "https://high.rs/item?id=emoji-halo&type=emote",
+      "is_custom": true
+    },
+    "رقصة 60": {
+      "id": "dance-orangejustice",
+      "url": "https://high.rs/item?id=dance-orangejustice&type=emote",
+      "is_custom": false
+    },
+    "رقصة 61": {
+      "id": "idle-posh",
+      "url": "https://high.rs/item?id=idle-posh&type=emote",
+      "is_custom": true
+    },
+    "رقصة 62": {
+      "id": "dance-smoothwalk",
+      "url": "https://high.rs/item?id=dance-smoothwalk&type=emote",
+      "is_custom": false
+    },
+    "رقصة 63": {
+      "id": "emote-stargazer",
+      "url": "https://high.rs/item?id=emote-stargazer&type=emote",
+      "is_custom": true
+    },
+    "رقصة 64": {
+      "id": "dance-popularvibe",
+      "url": "https://high.rs/item?id=dance-popularvibe&type=emote",
+      "is_custom": false
+    },
+    "رقصة 65": {
+      "id": "dance-freshprince",
+      "url": "https://high.rs/item?id=dance-freshprince&type=emote",
+      "is_custom": false
+    },
+    "رقصة 66": {
+      "id": "emote-frollicking",
+      "url": "https://high.rs/item?id=emote-frollicking&type=emote",
+      "is_custom": false
+    },
+    "رقصة 67": {
+      "id": "dance-ballet",
+      "url": "https://high.rs/item?id=dance-ballet&type=emote",
+      "is_custom": false
+    },
+    "رقصة 68": {
+      "id": "emote-gordonshuffle",
+      "url": "https://high.rs/item?id=emote-gordonshuffle&type=emote",
+      "is_custom": true
+    },
+    "رقصة 69": {
+      "id": "emote-hero",
+      "url": "https://high.rs/item?id=emote-hero&type=emote",
+      "is_custom": false
+    },
+    "رقصة 70": {
+      "id": "dance-twerk",
+      "url": "https://high.rs/item?id=dance-twerk&type=emote",
+      "is_custom": false
+    },
+    "رقصة 71": {
+      "id": "dance-shuffle",
+      "url": "https://high.rs/item?id=dance-shuffle&type=emote",
+      "is_custom": false
+    },
+    "رقصة 72": {
+      "id": "dance-griddy",
+      "url": "https://high.rs/item?id=dance-griddy&type=emote",
+      "is_custom": false
+    },
+    "رقصة 73": {
+      "id": "dance-minedance",
+      "url": "https://high.rs/item?id=dance-minedance&type=emote",
+      "is_custom": false
+    },
+    "رقصة 74": {
+      "id": "dance-floss",
+      "url": "https://high.rs/item?id=dance-floss&type=emote",
+      "is_custom": false
+    },
+    "رقصة 75": {
+      "id": "emote-cursing",
+      "url": "https://high.rs/item?id=emote-cursing&type=emote",
+      "is_custom": false
+    },
+    "رقصة 76": {
+      "id": "emote-knockingscreen",
+      "url": "https://high.rs/item?id=emote-knockingscreen&type=emote",
+      "is_custom": false
+    },
+    "رقصة 77": {
+      "id": "emote-headball",
+      "url": "https://high.rs/item?id=emote-headball&type=emote",
+      "is_custom": false
+    },
+    "رقصة 78": {
+      "id": "idle-floorsleeping2",
+      "url": "https://high.rs/item?id=idle-floorsleeping2&type=emote",
+      "is_custom": true
+    },
+    "رقصة 79": {
+      "id": "dance-spiritual",
+      "url": "https://high.rs/item?id=dance-spiritual&type=emote",
+      "is_custom": false
+    },
+    "رقصة 80": {
+      "id": "emote-flex",
+      "url": "https://high.rs/item?id=emote-flex&type=emote",
+      "is_custom": false
+    },
+    "رقصة 81": {
+      "id": "dance-breakdance",
+      "url": "https://high.rs/item?id=dance-breakdance&type=emote",
+      "is_custom": false
+    },
+    "رقصة 82": {
+      "id": "emote-graceful",
+      "url": "https://high.rs/item?id=emote-graceful&type=emote",
+      "is_custom": false
+    },
+    "رقصة 83": {
+      "id": "dance-woah",
+      "url": "https://high.rs/item?id=dance-woah&type=emote",
+      "is_custom": false
+    },
+    "رقصة 84": {
+      "id": "emote-blowkisses",
+      "url": "https://high.rs/item?id=emote-blowkisses&type=emote",
+      "is_custom": false
+    },
+    "رقصة 85": {
+      "id": "emote-martialartist",
+      "url": "https://high.rs/item?id=emote-martialartist&type=emote",
+      "is_custom": false
+    },
+    "رقصة 86": {
+      "id": "emote-threadpose",
+      "url": "https://high.rs/item?id=emote-threadpose&type=emote",
+      "is_custom": false
+    },
+    "رقصة 87": {
+      "id": "emote-springsun",
+      "url": "https://high.rs/item?id=emote-springsun&type=emote",
+      "is_custom": false
+    },
+    "رقصة 88": {
+      "id": "emote-phonetext",
+      "url": "https://high.rs/item?id=emote-phonetext&type=emote",
+      "is_custom": false
+    },
+    "رقصة 89": {
+      "id": "emote-layingphone",
+      "url": "https://high.rs/item?id=emote-layingphone&type=emote",
+      "is_custom": false
+    },
+    "رقصة 90": {
+      "id": "idle-lookup",
+      "url": "https://high.rs/item?id=idle-lookup&type=emote",
+      "is_custom": true
+    },
+    "رقصة 91": {
+      "id": "dance-shuffle",
+      "url": "https://high.rs/item?id=dance-shuffle&type=emote",
+      "is_custom": true
+    },
+    "رقصة 92": {
+      "id": "emote-float",
+      "url": "https://high.rs/item?id=emote-float&type=emote",
+      "is_custom": true
+    },
+    "رقصة 93": {
+      "id": "emote-cute",
+      "url": "https://high.rs/item?id=emote-cute&type=emote",
+      "is_custom": true
+    },
+    "رقصة 94": {
+      "id": "emote-thought",
+      "url": "https://high.rs/item?id=emote-thought&type=emote",
+      "is_custom": false
+    },
+    "رقصة 95": {
+      "id": "emote-rifle",
+      "url": "https://high.rs/item?id=emote-rifle&type=emote",
+      "is_custom": false
+    },
+    "رقصة 96": {
+      "id": "emote-pose10",
+      "url": "https://high.rs/item?id=emote-pose10&type=emote",
+      "is_custom": true
+    },
+    "رقصة 97": {
+      "id": "emote-frustrated",
+      "url": "https://high.rs/item?id=emote-frustrated&type=emote",
+      "is_custom": true
+    },
+    "رقصة 98": {
+      "id": "emote-bunnyhop",
+      "url": "https://high.rs/item?id=emote-bunnyhop&type=emote",
+      "is_custom": true
+    },
+    "رقصة 99": {
+      "id": "emote-greedy",
+      "url": "https://high.rs/item?id=emote-greedy&type=emote",
+      "is_custom": true
+    },
+    "رقصة 100": {
+      "id": "emote-solo-tea-left",
+      "url": "https://high.rs/item?id=emote-solo-tea-left&type=emote",
+      "is_custom": true
+    },
+    "رقصة 101": {
+      "id": "emote-solo-tea-right",
+      "url": "https://high.rs/item?id=emote-solo-tea-right&type=emote",
+      "is_custom": true
+    },
+    "رقصة 102": {
+      "id": "emote-coolguy",
+      "url": "https://high.rs/item?id=emote-coolguy&type=emote",
+      "is_custom": false
+    },
+    "رقصة 103": {
+      "id": "emote-wink-star",
+      "url": "https://high.rs/item?id=emote-wink-star&type=emote",
+      "is_custom": true
+    },
+    "رقصة 104": {
+      "id": "dance-russian",
+      "url": "https://high.rs/item?id=dance-russian&type=emote",
+      "is_custom": true
+    },
+    "رقصة 105": {
+      "id": "emote-snowball",
+      "url": "https://high.rs/item?id=emote-snowball&type=emote",
+      "is_custom": true
+    },
+    "رقصة 106": {
+      "id": "emote-spiderman",
+      "url": "https://high.rs/item?id=emote-spiderman&type=emote",
+      "is_custom": true
+    },
+    "رقصة 107": {
+      "id": "emote-sheephop",
+      "url": "https://high.rs/item?id=emote-sheephop&type=emote",
+      "is_custom": true
+    },
+    "رقصة 108": {
+      "id": "emoji-gagging",
+      "url": "https://high.rs/item?id=emoji-gagging&type=emote",
+      "is_custom": true
+    },
+    "رقصة 109": {
+      "id": "emote-hot",
+      "url": "https://high.rs/item?id=emote-hot&type=emote",
+      "is_custom": true
+    },
+    "رقصة 110": {
+      "id": "dance-nova",
+      "url": "https://high.rs/item?id=dance-nova&type=emote",
+      "is_custom": false
+    },
+    "رقصة 111": {
+      "id": "emote-confused",
+      "url": "https://high.rs/item?id=emote-confused&type=emote",
+      "is_custom": true
+    },
+    "رقصة 112": {
+      "id": "emoji-naughty",
+      "url": "https://high.rs/item?id=emoji-naughty&type=emote",
+      "is_custom": true
+    },
+    "رقصة 113": {
+      "id": "emote-shrink",
+      "url": "https://high.rs/item?id=emote-shrink&type=emote",
+      "is_custom": true
+    },
+    "رقصة 114": {
+      "id": "idle-enthusiastic",
+      "url": "https://high.rs/item?id=idle-enthusiastic&type=emote",
+      "is_custom": true
+    },
+    "رقصة 115": {
+      "id": "emote-modelwalk",
+      "url": "https://high.rs/item?id=emote-modelwalk&type=emote",
+      "is_custom": true
+    },
+    "رقصة 116": {
+      "id": "emote-scuba-dance",
+      "url": "https://high.rs/item?id=emote-scuba-dance&type=emote",
+      "is_custom": true
+    },
+    "رقصة 117": {
+      "id": "emote-hairsweep",
+      "url": "https://high.rs/item?id=emote-hairsweep&type=emote",
+      "is_custom": true
+    },
+    "رقصة 118": {
+      "id": "emote-stormgroove",
+      "url": "https://high.rs/item?id=emote-stormgroove&type=emote",
+      "is_custom": false
+    },
+    "رقصة 119": {
+      "id": "emote-sugarsun",
+      "url": "https://high.rs/item?id=emote-sugarsun&type=emote",
+      "is_custom": false
+    },
+    "رقصة 120": {
+      "id": "dance-boogieswing",
+      "url": "https://high.rs/item?id=dance-boogieswing&type=emote",
+      "is_custom": false
+    },
+    "رقصة 121": {
+      "id": "emote-pose13",
+      "url": "https://high.rs/item?id=emote-pose13&type=emote",
+      "is_custom": false
+    },
+    "رقصة 122": {
+      "id": "dance-tiktok6",
+      "url": "https://high.rs/item?id=dance-tiktok6&type=emote",
+      "is_custom": false
+    },
+    "رقصة 123": {
+      "id": "emote-outfit2",
+      "url": "https://high.rs/item?id=emote-outfit2&type=emote",
+      "is_custom": false
+    },
+    "رقصة 124": {
+      "id": "emote-pose12",
+      "url": "https://high.rs/item?id=emote-pose12&type=emote",
+      "is_custom": false
+    },
+    "رقصة 125": {
+      "id": "emote-pose11",
+      "url": "https://high.rs/item?id=emote-pose11&type=emote",
+      "is_custom": false
+    },
+    "رقصة 126": {
+      "id": "emote-rest",
+      "url": "https://high.rs/item?id=emote-rest&type=emote",
+      "is_custom": false
+    },
+    "رقصة 127": {
+      "id": "emote-ghost",
+      "url": "https://high.rs/item?id=emote-ghost&type=emote",
+      "is_custom": false
+    },
+    "رقصة 128": {
+      "id": "emote-sleepy",
+      "url": "https://high.rs/item?id=emote-sleepy&type=emote",
+      "is_custom": false
+    },
+    "رقصة 129": {
+      "id": "dance-fruity",
+      "url": "https://high.rs/item?id=dance-fruity&type=emote",
+      "is_custom": false
+    },
+    "رقصة 130": {
+      "id": "emote-cheer",
+      "url": "https://high.rs/item?id=emote-cheer&type=emote",
+      "is_custom": false
+    },
+    "رقصة 131": {
+      "id": "dance-magnetic",
+      "url": "https://high.rs/item?id=dance-magnetic&type=emote",
+      "is_custom": false
+    },
+    "رقصة 132": {
+      "id": "emote-fairytwirl",
+      "url": "https://high.rs/item?id=emote-fairytwirl&type=emote",
+      "is_custom": false
+    },
+    "رقصة 133": {
+      "id": "emote-fairyfloat",
+      "url": "https://high.rs/item?id=emote-fairyfloat&type=emote",
+      "is_custom": false
+    },
+    "رقصة 134": {
+      "id": "dance-karma",
+      "url": "https://high.rs/item?id=dance-karma&type=emote",
+      "is_custom": false
+    },
+    "رقصة 135": {
+      "id": "emote-moonlithowl",
+      "url": "https://high.rs/item?id=emote-moonlithowl&type=emote",
+      "is_custom": false
+    },
+    "رقصة 136": {
+      "id": "emote-howl",
+      "url": "https://high.rs/item?id=emote-howl&type=emote",
+      "is_custom": false
+    },
+    "رقصة 137": {
+      "id": "emote-trampoline",
+      "url": "https://high.rs/item?id=emote-trampoline&type=emote",
+      "is_custom": false
+    },
+    "رقصة 138": {
+      "id": "emote-launch",
+      "url": "https://high.rs/item?id=emote-launch&type=emote",
+      "is_custom": false
+    },
+    "رقصة 139": {
+      "id": "emote-stargazing",
+      "url": "https://high.rs/item?id=emote-stargazing&type=emote",
+      "is_custom": false
+    },
+    "رقصة 140": {
+      "id": "emote-hotcocoa",
+      "url": "https://high.rs/item?id=emote-hotcocoa&type=emote",
+      "is_custom": false
+    },
+    "رقصة 141": {
+      "id": "emote-mittens",
+      "url": "https://high.rs/item?id=emote-mittens&type=emote",
+      "is_custom": false
+    },
+    "رقصة 142": {
+      "id": "dance-monestdance",
+      "url": "https://high.rs/item?id=dance-monestdance&type=emote",
+      "is_custom": false
+    },
+    "رقصة 143": {
+      "id": "emote-thinkfloating",
+      "url": "https://high.rs/item?id=emote-thinkfloating&type=emote",
+      "is_custom": false
+    },
+    "رقصة 144": {
+      "id": "dance-justvibe",
+      "url": "https://high.rs/item?id=dance-justvibe&type=emote",
+      "is_custom": false
+    },
+    "رقصة 145": {
+      "id": "emote-stop",
+      "url": "https://high.rs/item?id=emote-stop&type=emote",
+      "is_custom": false
+    },
+    "رقصة 146": {
+      "id": "emote-groundsit",
+      "url": "https://high.rs/item?id=emote-groundsit&type=emote",
+      "is_custom": false
+    },
+    "رقصة 147": {
+      "id": "emote-coolstand",
+      "url": "https://high.rs/item?id=emote-coolstand&type=emote",
+      "is_custom": false
+    },
+    "رقصة 148": {
+      "id": "emote-gothpose1",
+      "url": "https://high.rs/item?id=emote-gothpose1&type=emote",
+      "is_custom": false
+    },
+    "رقصة 149": {
+      "id": "emote-gothpose2",
+      "url": "https://high.rs/item?id=emote-gothpose2&type=emote",
+      "is_custom": false
+    },
+    "رقصة 150": {
+      "id": "emote-gothpose3",
+      "url": "https://high.rs/item?id=emote-gothpose3&type=emote",
+      "is_custom": false
+    },
+    "رقصة 151": {
+      "id": "emote-bloompose1",
+      "url": "https://high.rs/item?id=emote-bloompose1&type=emote",
+      "is_custom": false
+    },
+    "رقصة 152": {
+      "id": "dance-jinglebell",
+      "url": "https://high.rs/item?id=dance-jinglebell&type=emote",
+      "is_custom": false
+    },
+    "رقصة 153": {
+      "id": "emote-nervous",
+      "url": "https://high.rs/item?id=emote-nervous&type=emote",
+      "is_custom": false
+    },
+    "رقصة 154": {
+      "id": "emote-toilet",
+      "url": "https://high.rs/item?id=emote-toilet&type=emote",
+      "is_custom": false
+    },
+    "رقصة 155": {
+      "id": "emote-attention",
+      "url": "https://high.rs/item?id=emote-attention&type=emote",
+      "is_custom": false
+    },
+    "رقصة 156": {
+      "id": "emote-astronaut",
+      "url": "https://high.rs/item?id=emote-astronaut&type=emote",
+      "is_custom": false
+    },
+    "رقصة 157": {
+      "id": "dance-zombie",
+      "url": "https://high.rs/item?id=dance-zombie&type=emote",
+      "is_custom": false
+    },
+    "رقصة 158": {
+      "id": "emote-ghost",
+      "url": "https://high.rs/item?id=emote-ghost&type=emote",
+      "is_custom": false
+    },
+    "رقصة 159": {
+      "id": "emote-hearteyes",
+      "url": "https://high.rs/item?id=emote-hearteyes&type=emote",
+      "is_custom": false
+    },
+    "رقصة 160": {
+      "id": "emote-swordfight",
+      "url": "https://high.rs/item?id=emote-swordfight&type=emote",
+      "is_custom": false
+    },
+    "رقصة 161": {
+      "id": "emote-timejump",
+      "url": "https://high.rs/item?id=emote-timejump&type=emote",
+      "is_custom": false
+    },
+    "رقصة 162": {
+      "id": "emote-snake",
+      "url": "https://high.rs/item?id=emote-snake&type=emote",
+      "is_custom": false
+    },
+    "رقصة 163": {
+      "id": "emote-hug",
+      "url": "https://high.rs/item?id=emote-hug&type=emote",
+      "is_custom": false
+    },
+    "رقصة 164": {
+      "id": "emote-eyeroll",
+      "url": "https://high.rs/item?id=emote-eyeroll&type=emote",
+      "is_custom": false
+    },
+    "رقصة 165": {
+      "id": "emote-embarrassed",
+      "url": "https://high.rs/item?id=emote-embarrassed&type=emote",
+      "is_custom": false
+    },
+    "رقصة 166": {
+      "id": "emote-puppet",
+      "url": "https://high.rs/item?id=emote-puppet&type=emote",
+      "is_custom": false
+    },
+    "رقصة 167": {
+      "id": "emote-fighteridle",
+      "url": "https://high.rs/item?id=emote-fighteridle&type=emote",
+      "is_custom": false
+    },
+    "رقصة 168": {
+      "id": "dance-penguindance",
+      "url": "https://high.rs/item?id=dance-penguindance&type=emote",
+      "is_custom": false
+    },
+    "رقصة 169": {
+      "id": "emote-sleigh",
+      "url": "https://high.rs/item?id=emote-sleigh&type=emote",
+      "is_custom": false
+    },
+    "رقصة 170": {
+      "id": "emote-singing",
+      "url": "https://high.rs/item?id=emote-singing&type=emote",
+      "is_custom": false
+    },
+    "رقصة 171": {
+      "id": "emote-frog",
+      "url": "https://high.rs/item?id=emote-frog&type=emote",
+      "is_custom": false
+    },
+    "رقصة 172": {
+      "id": "dance-tiktok9",
+      "url": "https://high.rs/item?id=dance-tiktok9&type=emote",
+      "is_custom": false
+    },
+    "رقصة 173": {
+      "id": "dance-weird",
+      "url": "https://high.rs/item?id=dance-weird&type=emote",
+      "is_custom": false
+    },
+    "رقصة 174": {
+      "id": "emote-pose7",
+      "url": "https://high.rs/item?id=emote-pose7&type=emote",
+      "is_custom": false
+    },
+    "رقصة 175": {
+      "id": "emote-pose8",
+      "url": "https://high.rs/item?id=emote-pose8&type=emote",
+      "is_custom": false
+    },
+    "رقصة 176": {
+      "id": "dance-casual",
+      "url": "https://high.rs/item?id=dance-casual&type=emote",
+      "is_custom": false
+    },
+    "رقصة 177": {
+      "id": "emote-pose1",
+      "url": "https://high.rs/item?id=emote-pose1&type=emote",
+      "is_custom": false
+    },
+    "رقصة 178": {
+      "id": "emote-pose3",
+      "url": "https://high.rs/item?id=emote-pose3&type=emote",
+      "is_custom": false
+    },
+    "رقصة 179": {
+      "id": "emote-pose5",
+      "url": "https://high.rs/item?id=emote-pose5&type=emote",
+      "is_custom": false
+    },
+    "رقصة 180": {
+      "id": "emote-cutey",
+      "url": "https://high.rs/item?id=emote-cutey&type=emote",
+      "is_custom": false
+    },
+    "رقصة 181": {
+      "id": "dance-punkguitar",
+      "url": "https://high.rs/item?id=dance-punkguitar&type=emote",
+      "is_custom": false
+    },
+    "رقصة 182": {
+      "id": "emote-zombierun",
+      "url": "https://high.rs/item?id=emote-zombierun&type=emote",
+      "is_custom": false
+    },
+    "رقصة 183": {
+      "id": "emote-fashionista",
+      "url": "https://high.rs/item?id=emote-fashionista&type=emote",
+      "is_custom": false
+    },
+    "رقصة 184": {
+      "id": "dance-icecream",
+      "url": "https://high.rs/item?id=dance-icecream&type=emote",
+      "is_custom": false
+    },
+    "رقصة 185": {
+      "id": "dance-wrong",
+      "url": "https://high.rs/item?id=dance-wrong&type=emote",
+      "is_custom": false
+    },
+    "رقصة 186": {
+      "id": "emote-uwu",
+      "url": "https://high.rs/item?id=emote-uwu&type=emote",
+      "is_custom": false
+    },
+    "رقصة 187": {
+      "id": "dance-tiktok4",
+      "url": "https://high.rs/item?id=dance-tiktok4&type=emote",
+      "is_custom": false
+    },
+    "رقصة 188": {
+      "id": "emote-advancedshy",
+      "url": "https://high.rs/item?id=emote-advancedshy&type=emote",
+      "is_custom": false
+    },
+    "رقصة 189": {
+      "id": "dance-anime",
+      "url": "https://high.rs/item?id=dance-anime&type=emote",
+      "is_custom": false
+    },
+    "رقصة 190": {
+      "id": "dance-kawaii",
+      "url": "https://high.rs/item?id=dance-kawaii&type=emote",
+      "is_custom": false
+    },
+    "رقصة 191": {
+      "id": "emote-scritchy",
+      "url": "https://high.rs/item?id=emote-scritchy&type=emote",
+      "is_custom": false
+    },
+    "رقصة 192": {
+      "id": "emote-iceskating",
+      "url": "https://high.rs/item?id=emote-iceskating&type=emote",
+      "is_custom": false
+    },
+    "رقصة 193": {
+      "id": "emote-surprisebig",
+      "url": "https://high.rs/item?id=emote-surprisebig&type=emote",
+      "is_custom": false
+    },
+    "رقصة 194": {
+      "id": "dance-celebrationstep",
+      "url": "https://high.rs/item?id=dance-celebrationstep&type=emote",
+      "is_custom": false
+    },
+    "رقصة 195": {
+      "id": "emote-creepycute",
+      "url": "https://high.rs/item?id=emote-creepycute&type=emote",
+      "is_custom": false
+    },
+    "رقصة 196": {
+      "id": "emote-frustrated",
+      "url": "https://high.rs/item?id=emote-frustrated&type=emote",
+      "is_custom": false
+    },
+    "رقصة 197": {
+      "id": "emote-pose10",
+      "url": "https://high.rs/item?id=emote-pose10&type=emote",
+      "is_custom": false
+    },
+    "رقصة 198": {
+      "id": "emote-sitrelaxed",
+      "url": "https://high.rs/item?id=emote-sitrelaxed&type=emote",
+      "is_custom": false
+    },
+    "رقصة 199": {
+      "id": "emote-laidback",
+      "url": "https://high.rs/item?id=emote-laidback&type=emote",
+      "is_custom": false
+    }
+  }
+}

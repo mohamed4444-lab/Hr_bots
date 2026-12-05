@@ -1,0 +1,18 @@
+{
+  "welcomeMessageEnabled": true,
+  "welcomeMessage": "<#FFD700>✦ أهْلًا بِڪ في صَانِع البُوتَات 👑\n\n<#FFFFFF>للبدء في استخدام صانع البوتات، يُرجى اتباع التعليمات التالية بعناية:\n\n<#FFD700>◈ إعداد البوت:\n<#FFFFFF>• أنشئ بوتًا جديدًا من خلال الرابط التالي:\n<#87CEFA>https://create.highrise.game/dashboard/credentials/api-keys\n\n• للحصول على Token البوت، اتبع الشرح:\n<#87CEFA>https://high.rs/post?id=6afef497376d92ad8389b53b\n\n• للحصول على ID الغُرفة أو رابطها، اتبع الشرح:\n<#87CEFA>https://high.rs/post?id=6b00d7ea023a736244bbf59d\n\n• ادخل إلى الغُرفة واجعل البوت مشرفًا (Moderator) ومصممًا للغُرفة (Room Designer).\n\n<#FFD700>◈ ربط البوت بالغُرفة:\n<#FFFFFF>بعد إتمام الخطوات السابقة، انسخ Token البوت وID الغُرفة، ثم أرسل البيانات التالية في رسالة واحدة:\n\n<#87CEFA>Token:\n<#FFFFFF>(توڪن البوت)\n\n<#87CEFA>id:\n<#FFFFFF>(رابط الغُرفة أو ID)\n\n<#FFD700>◈ ملاحظات مهمة:\n<#FFFFFF>• سيخبرك البوت ما إذا تم الاتصال بنجاح أم لا.\n• الخدمة قيد التطوير، وقد تحدث بعض الأخطاء أثناء الاستخدام.",
+  "successMessage": "<#00FF00>✓ تم الاتصال بالبوت بنجاح!\nاكتب \" اوامر \" للمعرفة كل اقسام 🛠️\n<#FFFFFF>تمت إضافة أوامر جديدة للتحكم ببوتك مباشرة من خلال: <#D9C3A5>@BOT_MAKER555 👑\n\n<#F2E6D5>• \"توقيف بوت\"\n<#BFA58A>إيقاف البوت مؤقتًا.\n\n<#D9C3A5>• \"تشغيل بوت\"\n<#A68B72>إعادة تشغيل البوت بعد توقيفه.\n\n<#F2E6D5>• \"غرفة URL\"\n<#BFA58A>نقل البوت إلى غرفة أخرى.\n<#FFFFFF>مثال:\n<#D9C3A5>غرفة https://high.rs/world?id=6894bd39e3e4a405517cb530&ownedRoomId=6462069fe4ad70d5c14053d2&invite_id=6b055d3919a0d1974b47d34b\n\n<#F2E6D5>• \"حذف بوت\"\n<#BFA58A>حذف البوت نهائيًا من نظامنا. 👑",
+  "failMessage": "<#FF6B6B>✖ فشل الاتصال بالبوت!\n<#FFFFFF>يرجى التواصل مع @XZRZo_oBANX للحصول على المساعدة.\n• تأكد من كتابة امر اتصال بشكل صحيح تحت بعض وليس مع بعض او جمب بعض 👑",
+  "alreadyCreatedMessage": "<#D3D3D3>✖ لا يمكنك الحصول على بوت آخر، لقد حصلت بالفعل على بوت الى ان كنت موظف بنظام . ⚒️⚒️",
+  "duplicateTokenMessage": "<#FF6B6B>✖ فشل الاتصال بالبوت!\n<#FFFFFF>يرجى التواصل مع @XZRZo_oBANX \n• مشكلة بالتوكن \n• بوتك ليس مشرف+ مصمم\n• مشكلة في رابط غرفة \n• مشكلة في طريقة كتابة ",
+  "roomAlreadyHasBotMessage": "<#FFFFFF>عذرًا <#E6F7FF>لكن <#CCF0FF>الغرفة <#B3E8FF>بالفعل <#99E0FF>فيها <#80D8FF>بوت <#66D0FF>من <#4DC8FF>نظامنا، <#33C0FF>لا <#1AB8FF>يمكن <#FFFFFF>إنشاء <#E6F7FF>بوتك <#CCF0FF>فيها! ⚙️",
+  "processingMessage": "<#87CEFA>⏳ جاري التحقق من التوكن والغرفة والاتصال بالبوت...",
+  "processingMessageEnabled": false,
+  "commandsDmEnabled": true,
+  "allowDirectUnlabeledFormat": true,
+  "allowLabeledFlexibleFormat": true,
+  "enforceOneBotPerUser": true,
+  "autoStartCreatedBot": true,
+  "updatedAt": "2026-11-30T13:17:11.712Z",
+  "allowFusedTokenUrlFormat": true
+}
